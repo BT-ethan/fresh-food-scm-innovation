@@ -3485,7 +3485,7 @@ Use case: product-mockup. Create a photorealistic editorial product photograph f
 (()=>{
   const root=document.getElementById('s-markdown'),$=s=>root.querySelector(s),id=s=>$('#md-'+s);
   const video=$('.md-film'),hero=id('hero'),customer=id('customer'),screen=id('screen'),fallback=id('backup'),shade=id('cover'),end=id('final'),alert=id('alert'),modal=$('.md-modal'),cap=window.DeckUtil.CAP;
-  const atlas=new Image();atlas.src='assets/markdown-3d/atlas.webp';const mdxApples=new Image();mdxApples.src='assets/markdown-3d/apples.webp';const mdxSalad=new Image();mdxSalad.src='assets/markdown-3d/salad-pack.webp';
+  const atlas=new Image();atlas.src='assets/markdown-3d/atlas.webp';const mdxApples=new Image();mdxApples.src='assets/markdown-3d/apples.webp';const mdxSalad=new Image();mdxSalad.src='assets/markdown-3d/salad-pack.webp';const mdxBowl=new Image();mdxBowl.src='assets/markdown-3d/salad-bowl.webp';const mdxLettuce=new Image();mdxLettuce.src='assets/markdown-3d/lettuce.webp';
   function loadMarket(){
     if(window.createMarket)return Promise.resolve();
     return new Promise((resolve,reject)=>{
@@ -3673,7 +3673,7 @@ Use case: product-mockup. Create a photorealistic editorial product photograph f
   async function init(){
     try{
      await Promise.all([atlas.decode(),document.fonts.ready,hero.firstChild.decode(),customer.firstChild.decode()]);
-     try{await Promise.all([mdxApples.decode(),mdxSalad.decode()]);window.MDX={apples:mdxApples,salad:mdxSalad}}catch(e){console.warn('3D 사진 질감 로드 실패',e)}
+     try{await Promise.all([mdxApples.decode(),mdxSalad.decode(),mdxBowl.decode(),mdxLettuce.decode()]);window.MDX={apples:mdxApples,salad:mdxSalad,bowl:mdxBowl,lettuce:mdxLettuce}}catch(e){console.warn('3D 사진 질감 로드 실패',e)}
      const gl=window.location.search.includes('video=1')?null:screen.getContext('webgl2',{alpha:true,antialias:true,powerPreference:'high-performance'});
      const dbg=gl&&gl.getExtension('WEBGL_debug_renderer_info');
      if(!gl||dbg&&/llvmpipe|swiftshader|basic render/i.test(gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL)))useFallback();
