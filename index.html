@@ -281,6 +281,88 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 .as-arrow{display:flex;align-items:center;justify-content:center;color:var(--slate);font-size:18px}
 .as-detail.sw .as-d{animation:rise .4s both}
 
+/* 발주 체험과 일자별 배정 보조 설명 */
+#s-game .src,#s-stock .src,#s-asis .src{font-size:13px;color:#536780}
+#s-game .gm-q{width:120px;font-size:48px}
+#s-game .gm-row{font-size:16px}
+#s-game .gm-peek{font-size:14px;color:#52647b}
+#s-game .gm-quick{display:flex;gap:9px;align-items:center;margin:12px 0;color:#465a73;font-weight:600;font-size:15px}
+#s-game .gm-quick button{min-width:78px;font-size:15px;height:33px}
+#s-game .gm-quick button[aria-pressed=true]{background:var(--hi);color:var(--royal);border-color:var(--royal)}
+#s-game .gm-quick span{margin-left:auto;font-weight:700}
+#s-game .gm-days{margin-top:1px;gap:9px}
+#s-game .gm-day{padding:12px 10px;opacity:.66;transform:none}
+#s-game .gm-day.on{opacity:1}
+#s-game .gm-day.wait{visibility:hidden}
+#s-game .gm-day h5{font-size:18px}
+#s-game .gm-day h5 small{font-size:13.5px;color:#425977}
+#s-game .gm-day dl{margin-top:9px;font-size:15.5px;row-gap:6px;font-variant-numeric:tabular-nums}
+#s-game .gm-day dd.r{color:#b92323}
+#s-game .gm-verdict{padding:12px 18px;line-height:1.48;font-size:17px}
+#s-game .gm-verdict.idle{color:#485a72}
+#s-game .gm-verdict strong{font-size:18px;display:block;margin-bottom:5px;color:var(--navy)}
+#s-game .gm-verdict.warn b{color:#935100}
+#s-game .gm-verdict.bad b{color:#ab1e1e}
+#s-game #gmRange:focus-visible{outline:2px solid var(--royal);outline-offset:9px}
+#s-stock .st-cap small,#s-stock .st-zone:not(.z3) p{color:#53657c}
+#s-stock .st-cap small,#s-stock .st-zone p{font-size:14.5px}
+#s-stock .st-steps button{font-size:14.5px}
+#s-stock .st-steps button:not(.on){color:#415774}
+#s-stock .st-text{font-size:17.5px;min-height:98px;line-height:1.5;display:flex;align-items:center}
+#s-stock .st-side{gap:12px;min-width:0}
+#s-stock .st-cmp{display:flex;flex-direction:column;justify-content:center;opacity:1;gap:11px}
+#s-stock .st-step-fig{padding:4px 6px}
+#s-stock .st-step-fig .st-count{display:flex;justify-content:space-between;align-items:baseline;font-size:18px;color:var(--ink2);font-weight:650;margin:14px 0 6px}
+#s-stock .st-step-fig .st-count b{font-size:22px;color:var(--navy)}
+#s-stock .st-units{display:grid;grid-template-columns:repeat(13,1fr);gap:5px}
+#s-stock .st-units i,.st-minibox i{height:29px;border-radius:5px;background:#94a7c1}
+#s-stock .st-units i.sale,.st-minibox i.sale{background:var(--royal)}
+#s-stock .st-units i.old{background:#d53236}
+#s-stock .st-units i.good{background:#008783}
+#s-stock .st-units i.gap,.st-minibox i.gap{border:2px dashed #d52f35;background:#fff6f6}
+#s-stock .st-units i.reserve,.st-minibox i.reserve{background:#008878}
+#s-stock .st-step-fig p{color:#415774;font-size:16px;line-height:1.47;margin-top:17px}
+#s-stock .st-cmp h4{font-size:18px;color:var(--navy)}
+#s-stock .st-matrix{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+#s-stock .st-matrix th,#s-stock .st-matrix td{padding:10px 8px;text-align:right;border-bottom:1px solid #d9e1ed;font-size:17px;white-space:nowrap}
+#s-stock .st-matrix thead th{background:#f2f5fa;color:#425472;font-size:15px}
+#s-stock .st-matrix th:first-child{text-align:left}
+#s-stock .st-matrix td{font-weight:750}
+#s-stock .st-matrix .loss{color:#b62228}
+#s-stock .st-matrix .surplus{color:#007058}
+#s-stock .st-matrix .best{background:#e8f8f3}
+#s-stock .st-minibox{display:flex;align-items:center;gap:4px}
+#s-stock .st-minibox i{height:21px;width:21px;border-radius:4px}
+#s-stock .st-minibox i:last-child{margin-left:6px}
+#s-stock .st-minibox i.none{background:#fff;border:1.5px solid #bdc9dc}
+#s-stock .st-legend{display:flex;gap:15px;align-items:center;color:#3c526e;font-size:14.5px;font-weight:650}
+#s-stock .st-legend span{display:flex;align-items:center;gap:5px}
+#s-stock .st-legend i{width:14px;height:14px;border-radius:3px}
+#s-stock .st-legend i.sale{background:var(--royal)}
+#s-stock .st-legend i.gap{border:2px dashed #d52f35;background:#fff6f6}
+#s-stock .st-legend i.reserve{background:#008878}
+#s-stock .st-actions{display:flex;gap:10px}
+#s-stock .st-actions .btn{height:40px;font-size:16px}
+#s-stock #stNext{flex:1}
+#s-stock .st-stage:not(.resolved) .st-eq,#s-stock .st-stage:not(.resolved) .st-short{visibility:hidden;opacity:0}
+#s-stock .st-stage.s3 .st-zone.z3,#s-stock .st-stage.s4 .st-zone.z3{background:#fff1ef}
+#s-stock .st-zone.zw h6{left:165px}
+#s-stock .st-zone.zw p{left:165px;font-size:13px}
+#s-stock .st-rule span{font-size:14px}
+#s-stock .st-box{font-size:13px}
+#s-stock .st-stage.s3 .st-box.w,#s-stock .st-stage.s4 .st-box.w{opacity:1;background:#fff4f4;color:#ab2429;border:1.5px solid #cd3134}
+#s-asis .hd{position:relative}
+#s-asis #asPlay{position:absolute;right:0;bottom:2px}
+#s-asis .as-c{font-size:15px;min-height:51px}
+#s-asis .as-res{font-size:15px;min-height:51px}
+#s-asis .as-d small{color:#4c607c;font-size:16px}
+#s-asis .as-d p{font-size:22px}
+#s-asis .as-d p{text-wrap:balance;min-height:2.8em}
+#s-stock .st-text span,#s-stock .st-step-fig p,#s-game .gm-verdict span{text-wrap:pretty}
+#s-game button:focus-visible,#s-stock button:focus-visible,#s-asis button:focus-visible{outline:3px solid #143b7a;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){#s-stock .st-box,#s-game .gm-day,#s-asis .as-d{transition:none!important;animation:none!important}}
+
+
 /* ---------- 사례 카드 ---------- */
 #s-cases .body{flex-direction:column;gap:0}
 .cs-grid{flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;perspective:1600px}
@@ -503,6 +585,119 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 .ex-ins li::before{content:"•";position:absolute;left:0;color:var(--vivid)}
 .ex-leg{border-radius:12px;background:var(--card);padding:12px 16px;font-size:13px;line-height:1.6;color:var(--ink2);font-weight:600}
 .ex-leg b{color:var(--ink)}
+
+
+/* Simulation, outcome and sensitivity displays. */
+#s-design .ds-wrap{grid-template-columns:535px 1fr}
+#s-design .ds-pol{justify-content:flex-start;padding-top:26px}
+#s-design .ds-pol small{font-size:14px;line-height:1.35;color:#455b74;margin-top:5px}
+#s-design .ds-pol span{font-size:16px}
+#s-design .ds-s{grid-template-columns:190px 1fr}
+#s-design .ds-s p{font-size:14px}
+#s-design .ds-cond .chip{font-size:13.5px}
+#s-design .src,#s-score .src,#s-explore .src{color:#536780;font-size:13px}
+#s-sim .sim-board{height:418px}
+#s-sim .sim-jumps{display:flex;align-items:center;gap:8px;margin:1px 0 8px;font-size:14px;flex:none}
+#s-sim .sim-jumps b{color:var(--navy);margin-right:4px}
+#s-sim .sim-jumps button{font-size:14px}
+#s-sim .sim-jumps button[aria-current=true]{background:var(--royal);color:white;border-color:var(--royal)}
+#simPauseEvents{margin-left:auto;color:#52667e;background:var(--card);border-color:transparent}
+#simPauseEvents[aria-pressed=true]{color:#006b55;background:#def5ed}
+#s-sim .sim-tl i.unseen{border-bottom:3px solid #506c93}
+#s-sim .sim-tl i.unseen.now{outline:2px solid #fff;outline-offset:-2px;border-bottom:0}
+#s-sim .sim-tl i.unseen::before{height:0}
+#s-sim .lane{grid-template-columns:130px 104px 344px 144px 77px 1fr;gap:6px}
+#s-sim .ln-boxes{gap:3px}
+#s-sim .ln-boxes .box{width:24px;height:24px}
+#s-sim .ln-kpi{grid-template-columns:1.18fr 1.18fr 1fr 1fr 1fr}
+#s-sim .ln-kpi small{font-size:12.5px;white-space:nowrap;letter-spacing:-.04em;color:#536780}
+#s-sim .ln-kpi b{font-variant-numeric:tabular-nums;font-size:17px}
+#s-sim .ln-cust.wait{justify-content:center;gap:8px}
+#s-sim .ln-cust.wait .ln-faces{display:none}
+#s-sim .ln-cust.wait .st{font-size:13px;color:#536780}
+#s-sim .sim-nar{font-size:16px;height:46px;white-space:normal;line-height:1.3;gap:12px}
+#s-sim .sim-nar b{flex:none}
+#s-sim .sim-ctl{margin-top:10px}
+#s-sim .sim-ctl input{min-width:120px}
+#s-sim .sim-ctl input:focus-visible{outline:2px solid var(--royal);outline-offset:6px}
+#s-sim .sim-leg{gap:8px}
+#s-score .sc-options{display:flex;align-items:center;gap:12px;margin-top:5px}
+#s-score .sc-options p{margin:0}
+#s-score .sc-options .seg{margin-left:auto}
+#s-score .sc-card{padding:15px 13px}
+#s-score .sc-t{grid-template-columns:34px 1.25fr 1fr 1fr 1.14fr 1fr;gap:8px 4px}
+#s-score .sc-t .v{font-variant-numeric:tabular-nums;font-size:16px;height:54px}
+#s-score .sc-t .th{font-size:14px;color:#536780}
+#s-score .sc-focus .sc-t{grid-template-columns:39px repeat(3,1fr);column-gap:8px}
+#s-score .sc-focus .sc-t .v{font-size:21px}
+#s-score .sc-focus .sc-t .th{font-size:16px}
+#s-score .sc-focus .sc-t>:nth-child(6n+2),#s-score .sc-focus .sc-t>:nth-child(6n+5){display:none}
+#s-score .sc-d p{font-size:16px;gap:8px;min-height:35px;line-height:1.26}
+#s-score .sc-d p.key{color:var(--royal);background:var(--hi);font-weight:800}
+#s-score .sc-d p.late{color:#b71920;background:#fff0f0}
+#s-score .sc-ver{gap:10px;font-size:14px}
+#s-explore .ex-ctl{gap:8px}
+#s-explore .ex-ctl .seg button{padding:0 11px}
+#s-explore .ex-ctl label{color:#536780}
+#exReset{margin-left:auto;color:var(--royal)}
+#s-explore .ex-out{grid-template-columns:minmax(0,1fr) 360px}
+#s-explore .ex-bar i{min-height:0}
+#s-explore .ex-ins{display:flex;flex-direction:column;font-size:15px;line-height:1.42}
+#s-explore .ex-ins h5{font-size:16px}
+#s-explore .ex-ins ul{gap:9px;margin-top:10px}
+#s-explore .ex-m h5{font-size:17px}
+#s-explore .ex-bars,#s-explore .ex-x{gap:6px}
+#s-explore .ex-bar,#s-explore .ex-x span{width:39px}
+#s-explore .ex-bar b{font-size:17px}
+#s-explore .ex-fast{display:flex;align-items:center;gap:6px;font-size:13.5px;color:var(--navy);margin-top:auto;padding-top:8px}
+#s-explore .ex-fast span{margin-right:auto}
+#s-explore .ex-fast button[aria-pressed=true]{color:#fff;background:var(--royal);border-color:var(--royal)}
+#s-explore .ex-pair{display:flex;align-items:baseline;justify-content:space-between;color:var(--navy);border-bottom:1px solid #c8ddf7;padding:1px 0 7px}
+#s-explore .ex-pair span{font-size:15px;font-weight:700}
+#s-explore .ex-pair b{font-size:24px;margin-left:5px;color:var(--royal)}
+#s-explore .ex-pair b.alert{color:#b71920}
+#s-explore .ex-leg{font-size:14px;line-height:1.55}
+/* ---------- 경제성 및 시범운영 ---------- */
+#s-bep .calc-in{gap:9px;padding:16px 18px}
+#s-bep .calc-note,#s-invest .calc-note{gap:4px;line-height:1.45;font-size:15px}
+#s-bep .calc-note.neutral{background:var(--card);border-color:var(--line)}
+#s-bep .seg{align-self:stretch}
+#s-bep .seg button{flex:1;padding:0 8px}
+#s-bep .fixg div,#s-invest .fixg div{color:#53657d}
+#s-bep .sl small,#s-invest .sl small{color:#54677e;font-size:13px}
+#s-bep .bp-presets,#s-invest .iv-presets,#s-gate .gt-presets{display:flex;gap:6px;align-items:center}
+#s-bep .bp-presets button,#s-invest .iv-presets button{flex:1;padding:0 6px;white-space:nowrap}
+#s-bep .bp-presets button[aria-pressed=true],#s-invest .iv-presets button[aria-pressed=true],#s-gate .gt-presets button[aria-pressed=true]{color:var(--royal);background:var(--hi);border-color:var(--vivid)}
+#s-bep input:focus-visible,#s-invest input:focus-visible{outline:2px solid var(--royal);outline-offset:6px}
+#s-bep .tile.neutral{border:1.5px solid var(--line)}
+#s-invest .calc-in{gap:10px}
+#s-invest .iv-presets{margin-top:-2px}
+#s-invest .iv-presets .btn{font-size:13.5px}
+#s-invest .iv-hint{font-size:13px;color:#526581;font-weight:650}
+#s-tree .tr-res .ev{color:#c6d6ef}
+#s-roadmap .rm-ctl p{color:#4c617c;font-size:14px}
+#s-roadmap .rm-st.ex.on small{color:#fff}
+#s-roadmap .rm-ctl .btn{white-space:nowrap}
+#s-roadmap #rmReview{background:var(--navy);color:white;border-color:var(--navy)}
+#s-roadmap .rm-st.ex.on{background:#007d7d}
+#s-gate .body{flex-direction:column;gap:12px}
+#s-gate .gt-presets{gap:8px}
+#s-gate .gt-presets .btn{font-size:14px;height:32px}
+#s-gate .gt-presets .gt-ex-title{font-weight:700;font-size:15px;color:var(--navy);margin-right:4px}
+#s-gate .gt-presets #gtClear{margin-left:auto}
+#s-gate .gt{grid-template-columns:36px 68px 1fr auto;gap:10px}
+#s-gate .gt p{font-size:15px}
+#s-gate .gt-res{padding:18px 20px}
+#s-gate .gt-res.halt{background:#831e2b}
+#s-gate .gt-res.halt small,#s-gate .gt-res.halt li{color:#fff}
+#s-gate .gt-res .gt-example{margin-top:auto;font-size:15px;color:white;padding:12px 0;line-height:1.5}
+#s-gate .gt-res .gt-example strong{color:#92f4e3;display:block;margin-bottom:8px}
+#s-gate .gt-res .gt-example b{white-space:nowrap}
+#s-gate .gt-kpi{padding-top:12px;border-top:1px solid rgba(255,255,255,.25);margin-top:6px}
+#s-gate .gt-kpi .title{display:block;flex-basis:100%;font-size:13px;color:white;margin-bottom:3px}
+#s-gate .gt-res li{font-size:15px}
+#s-gate .gt-res li b{color:#ffda7b}
+#s-gate .gt-res.go .gt-example strong{color:#fff}
 
 /* ---------- 계산기 공통 ---------- */
 .calc{flex:1;display:grid;grid-template-columns:400px minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:16px;min-height:0}
@@ -784,33 +979,198 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 
 
 </style>
+<style>
+/* 발표 시연과 비교 화면 */
+.slide [hidden]{display:none!important}
+.slide:not(.active){pointer-events:none}
+button:focus-visible,[role=button]:focus-visible,a:focus-visible,input[type=range]:focus-visible{outline:3px solid #dd9100;outline-offset:2px}
+.src{color:#607189}
+.cv-meta{gap:0;align-items:baseline;flex-direction:column;margin-top:28px}
+.cv-meta span:first-child{font-style:italic;font-size:16px}
+.cv-start{margin-top:30px}
+.team-line{display:flex;align-items:baseline;gap:19px;font-size:19px;letter-spacing:-.02em;color:white;margin-top:12px}
+.team-line small{font-weight:500;font-size:.85em;color:#bdd2ef;font-variant-numeric:tabular-nums}
+.thanks .team-line{font-size:22px;gap:30px}
+.cv-cap{color:#c0d1ea;font-size:16px}
+#s-hook .tri{min-height:72px;align-items:stretch}
+#s-hook .tri:not(.revealed){display:flex;gap:18px;align-items:center}
+#s-hook .tri:not(.revealed) div{display:none}
+#s-hook .tri.revealed button{display:none}
+#s-hook .tri button{height:44px;font-size:16px;border-radius:9px;padding:0 22px}
+.ag-list li{padding:20px 28px}
+.ag-list .ag-extra{margin-top:6px;background:#123a50}
+.ag-list .ag-extra b{font-family:var(--font);font-size:21px}
+.ag-extra span{font-size:22px}
+.dv-chips span[role=button]:hover{border-color:#7ce0e6;cursor:pointer;color:white;background:#134f76}
+#s-diff header{position:relative}
+#compareGoods{position:absolute;right:0;top:34px;color:var(--royal)}
+#s-diff #chDemo{display:grid;grid-template-columns:501px 1fr;gap:34px;min-height:0;margin-top:10px;margin-bottom:13px}
+.ch-product{display:flex;flex-direction:column;min-height:0;overflow:hidden;border-radius:15px;background:var(--navy);color:white}
+.ch-product img{width:100%;flex:1;object-fit:cover;min-height:0;display:block}
+.ch-product figcaption{padding:19px 24px 23px;flex:none}
+.ch-product figcaption div,.ch-title{display:flex;align-items:center;justify-content:space-between}
+.ch-product figcaption div{font-size:22px;font-weight:750}
+.ch-product figcaption small{color:#9fdedb;font-size:16px;font-weight:600;letter-spacing:.08em}
+.ch-product figcaption p{font-size:17px;color:#e7f1ff;margin-top:10px}
+.ch-product figcaption b{font-size:24px;margin-left:8px;color:#88ebd5}
+.ch-title h3{font-size:21px;letter-spacing:-.035em}
+.ch-right{display:flex;flex-direction:column;justify-content:space-between;--chcolor:#007764}
+.ch-right.fail{--chcolor:#b53327}
+#chHold[aria-pressed=true]{background:#fff2ee;color:#ad351a;border-color:#dd6b45}
+#chChoice{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#chChoice button{height:81px;text-align:left;border:1.5px solid #c2d2e6;border-radius:10px;font-size:18px;line-height:1.45;font-weight:750;padding:9px 18px;color:var(--ink2)}
+#chChoice button small{display:block;font-size:15px;font-weight:530}
+#chChoice button[aria-pressed=true]{background:#0057b9;border-color:#0057b9;color:white}
+#chChoice button:hover{border-color:var(--royal)}
+.ch-metric{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:12px}
+.ch-metric>div{font-size:16px;color:#4c5b74;text-align:center;font-weight:600}
+.ch-metric b{display:block;font-size:44px;font-weight:810;color:var(--ink);line-height:1.3;letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+.ch-metric small{font-size:20px;margin-left:5px}
+.ch-metric i{font-size:30px;color:var(--slate);font-style:normal}
+#chKey b{color:var(--chcolor)}
+.ch-axis{padding-top:23px;position:relative;display:flex;justify-content:space-between;color:#50617a;font-size:14px}
+.ch-line{position:absolute;left:0;right:0;top:0;height:13px;border-radius:4px;background:#e6ecf4}
+.ch-line span{display:block;height:100%;border-radius:4px;width:100%;background:var(--chcolor);transition:width .48s ease,background .2s}
+.ch-line:after{content:'';height:23px;position:absolute;left:66.666667%;top:-5px;width:3px;background:#092748}
+.ch-result{padding:20px 22px;border-left:5px solid var(--chcolor);background:#e5f6f0;border-radius:0 10px 10px 0;min-height:114px;display:flex;flex-direction:column;justify-content:center}
+.fail .ch-result{background:#fff1eb}
+.ch-result b{font-size:23px;color:var(--chcolor);letter-spacing:-.025em}
+.ch-result p{font-size:17px;line-height:1.45;margin-top:7px;font-weight:540}
+#chCompare .df-mt{display:none}
+#chCompare .tag{margin-top:auto}
+#chCompare .df-card{padding:28px 21px}
+#chCompare .df-card p{line-height:1.55}
+.cs-grid .cs-card:last-child .cs-f{background:#e7f6f0;box-shadow:inset 0 0 0 1px #97d4c5}
+.cs-grid .cs-card:last-child .kpi,.cs-grid .cs-card:last-child .kl{color:#007264}
+.cs-grid .cs-card .act{font-size:16px;font-weight:575}
+.cs-grid .cs-card .sr{font-size:13px;color:#46576a}
+.cs-grid .cs-card .tip{font-size:14px}
+#s-sys .body{flex-direction:column;gap:10px}
+.sy-wrap{width:100%;padding:13px 17px}
+.sy-step small{font-size:14px}
+.sy-box{padding:9px 12px}
+.sy-box span{font-size:13.5px}
+.sys-demo{display:flex;align-items:center;gap:12px;padding:12px 15px;background:#eef4fb;border-radius:12px}
+.sys-demo .seg{flex:none;background:#dce7f2}
+.sys-demo .seg button{color:#3e5471;font-size:15px}
+.sys-demo .seg .on{color:var(--royal)}
+.sys-demo p{font-size:16px;font-weight:660;line-height:1.4;flex:1;text-align:left;color:#173963}
+.sy-wrap.stopped .sy-step:not(:first-of-type){opacity:.6}
+.sy-wrap.stopped .sy-step.on,.sy-wrap.stopped .sy-pipe i{background:#bc4034}
+.sy-wrap.stopped .sy-pipe:nth-child(4) i{animation:none;opacity:0}
+.sy-wrap.stopped .sy-box:last-child:not(.sy-col:first-child .sy-box){background:#fff0e8}
+.sy-wrap.stopped .out .sy-box:last-child b{color:#aa3326}
+.sy-wrap.stopped .out .sy-box:not(:last-child){opacity:.5}
+.sy-wrap.stopped+.sys-demo p{color:#9d3124}
+.sy-wrap.paused .sy-pipe i{animation-play-state:paused}
+.sy-step[role=button]{cursor:pointer}
+.sy-step[role=button]:hover{outline:1px solid #95e5eb}
+.cn-card ul{font-size:17px}
+.cn-card .ev{font-size:15.5px}
+.cn-card .h{font-size:19px}
+#s-markdown .hd h2{font-size:29px}
+#md-calc{position:absolute;right:254px;top:33px;height:42px;background:var(--navy);color:white;border-radius:10px;padding:0 14px;font-size:15px;font-weight:700}
+#md-calc:hover{background:var(--royal)}
+#md-case{width:243px;justify-content:center;height:42px;padding:0 8px;white-space:nowrap}
+#md-case strong{font-size:15px}
+#md-math{width:1100px;padding:31px 35px 25px}
+.mathClose{position:absolute;right:21px;top:18px;font-size:32px;width:42px;height:42px;color:var(--steel);background:#f2f6f9;border-radius:50%}
+#md-math h3{font-size:29px;letter-spacing:-.03em;margin:10px 0}
+#md-math p{font-size:16.5px;line-height:1.55;color:#344961}
+.m-controls{display:grid;grid-template-columns:1fr 1fr;gap:32px;background:#f0f5fc;margin:19px 0;border-radius:10px;padding:13px 22px 19px}
+.m-controls label{display:flex;align-items:center;justify-content:space-between;font-size:16px;font-weight:700}
+.m-controls label b{font-size:20px;color:var(--royal)}
+.m-controls input{width:100%;margin:18px 0 5px}
+#md-math table{width:100%;border-collapse:collapse;border-top:2px solid var(--navy);font-size:16px;text-align:right;font-variant-numeric:tabular-nums}
+#md-math th,#md-math td{padding:12px 11px;border-bottom:1px solid #d5dfed}
+#md-math th{font-size:14px;background:#f5f7fa}
+#md-math th:first-child,#md-math td:first-child{text-align:left;font-weight:750}
+#md-math tbody tr:last-child{background:#ebf4ff}
+#md-delta{padding:15px 18px;font-size:17px;font-weight:660;line-height:1.45;background:var(--navy);color:white;border-radius:8px;margin:16px 0 12px}
+#md-delta b{color:#93ede0}
+#md-math .m-small{font-size:14.5px}
+#md-math .src{font-size:13px}
+.qa-a .ft{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.qa-a li{font-size:18.5px}
+.qa-a ol{gap:12px}
+.qa-a .ft button{font-size:14px;font-weight:700}
+.qa-a .ft .btn{background:#194879;color:#eaf8ff;border-color:#6ea3cd}
+#qaReturn{position:absolute;right:22px;top:19px;z-index:9;border:1px solid #b4cbdf;color:#143d74;background:#f0f6ff;border-radius:9px;font-weight:750;padding:6px 14px;font-size:14px}
+.th-src{font-size:14px;line-height:1.8;max-width:1080px;color:#c1d3ed;column-gap:45px}
+.th-src a{color:#c7e0ff;text-decoration:underline;text-decoration-color:#6686af;text-underline-offset:3px}
+.th-src a:hover{color:#7ce0e6}
+.th-src>div{break-inside:avoid}
+.th-src b{color:white;font-size:16px}
+#toc li{align-items:center}
+#toc li.sec.cur{color:white}
+@media(prefers-reduced-motion:reduce){.slide *,.slide{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important;animation-delay:0s!important}}
+
+</style>
+<!-- 6장 이미지 제작 기록 / built-in image_gen / salad-s07.png
+Use case: product-mockup. Create a photorealistic editorial product photograph for a Korean grocery supply chain demonstration, horizontal 3:2 frame. One pristine rectangular transparent sealed PET clamshell of fresh ready-to-eat salad, vibrant green and purple leaves, cucumber, corn, cherry tomatoes, naturally arranged inside. Realistic slight moisture on inside, sleek clear ridged lid. A narrow white logistics sticker on the right edge of the lid has ONLY a simple black barcode and the accurately printed text “LOT S-07”, no other text. The tray sits at a small angle on a very pale cool gray refrigerated packing counter lit by broad daylight from one side. Three-quarter overhead view from 65 degrees, tactile lens detail and very soft shadow. The entire single pack is visible large but centered with a little margin on all edges. Clean neutral background. No hands, no other packages, no utensils, no dates, no logos, no overlay or captions.
+-->
+<style>
+/* 26. 보완 제안 ① 납품약속 관리 */
+#s-promise .body{gap:16px}
+#s-promise .pm-main{flex:1.55;min-width:0;display:flex;flex-direction:column;gap:14px;padding:18px 20px}
+#s-promise .pm-top{display:flex;align-items:center;gap:14px}
+#s-promise .pm-top>b{font-size:15px;font-weight:800;color:var(--ink)}
+#s-promise .pm-flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+#s-promise .pm-flow li{position:relative;display:flex;flex-direction:column;gap:3px;padding:12px 14px;border-radius:12px;background:var(--card);border:1.5px solid var(--line);transition:background .25s,border-color .25s}
+#s-promise .pm-flow li+li::before{content:'▶';position:absolute;left:-18px;top:50%;transform:translateY(-50%);font-size:11px;color:var(--slate)}
+#s-promise .pm-flow b{font-size:13px;font-weight:800;color:var(--mute)}
+#s-promise .pm-flow span{font-size:16.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+#s-promise .pm-flow small{font-size:13.5px;font-weight:700;color:var(--slate)}
+#s-promise .pm-flow li.ok{background:#E3F4F0;border-color:#9ED6C8}
+#s-promise .pm-flow li.ok small{color:var(--green)}
+#s-promise .pm-flow li.late{background:#FDECEC;border-color:#F2A3A3}
+#s-promise .pm-flow li.late small{color:var(--red)}
+#s-promise .pm-flow li.chain{background:#FEF3DC;border-color:#F3CF86}
+#s-promise .pm-flow li.chain small{color:#B26B00}
+#s-promise .pm-card{flex:1;min-height:0;border-radius:12px;background:var(--navy);color:#fff;padding:16px 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 18px;align-content:center}
+#s-promise .pm-card div small{display:block;font-size:13px;font-weight:800;color:#7CE0E6}
+#s-promise .pm-card div b{display:block;margin-top:5px;font-size:19px;line-height:1.35;font-weight:800}
+#s-promise .pm-card p{grid-column:1/-1;margin:2px 0 0;padding-top:10px;border-top:1px solid rgba(255,255,255,.18);font-size:15px;line-height:1.5;color:#DCE7F6;font-weight:600}
+#s-promise .pm-card p.pm-wait{border-top:0;padding-top:0;margin:0;font-size:16px;color:#C9D7EC;font-weight:700;text-align:center}
+#s-promise .pm-alert{flex:none;margin:0;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:10px;background:var(--hi);font-size:15px;font-weight:700;color:var(--ink)}
+#s-promise .pm-alert i{font-style:normal}
+#s-promise .pm-alert small{margin-left:auto;font-size:12.5px;color:var(--royal);font-weight:700;white-space:nowrap}
+#s-promise .pm-side{flex:1;min-width:0;display:flex;flex-direction:column;gap:10px;padding:18px 20px}
+#s-promise .pm-side h4{margin:0;font-size:15px;font-weight:800;color:var(--ink2)}
+#s-promise .pm-side dl{flex:1;margin:0;display:flex;flex-direction:column;gap:10px}
+#s-promise .pm-side dl>div{flex:1;display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:12px;background:var(--card)}
+#s-promise .pm-side dt{flex:none;width:50px;height:50px;border-radius:50%;background:var(--grad);color:#fff;font-size:15px;font-weight:800;display:grid;place-items:center}
+#s-promise .pm-side dd{margin:0;font-size:14px;line-height:1.5;color:var(--ink2);font-weight:600}
+#s-promise .pm-side dd b{display:block;margin-bottom:2px;font-size:17px;font-weight:800;color:var(--ink)}
+</style>
 </head>
 <body>
 <div id="prog"><i></i></div>
 <div id="stage">
 <!-- 1. 표지 -->
+<button id="qaReturn" hidden data-goto="s-qa">질문으로 돌아가기</button>
 <section class="slide dark cover" id="s-cover" data-title="표지">
   <div class="cv-tag rise">물류 및 SCM 컨설팅 기말 발표</div>
   <h1 class="rise" style="--i:1"><span>잔여 판매가능기간으로 설계하는</span><br>신선식품 SCM 및 물류 혁신</h1>
   <p class="cv-sub rise" style="--i:2">수요예측과 잔여 판매가능기간을 반영한 발주·재고관리 및 선택적 보충주기 개선</p>
-  <div class="cv-meta rise" style="--i:3"><span>2026. 12. 19</span><span>박은비 · 정건욱 · 신성훈</span></div>
+  <div class="cv-meta rise" style="--i:3"><span>2026. 12. 19</span><span class="team-line"><b>박은비 <small>(202551017)</small></b><b>정건욱 <small>(202652004)</small></b><b>신성훈 <small>(202653003)</small></b></span></div>
   <div class="cv-start rise" style="--i:4"><button class="btn pri" data-nav="next">발표 시작 →</button><span>← → 키로 이동 · T 목차 · F 전체화면</span></div>
   <div class="cv-shelf" aria-hidden="true" id="cvShelf"></div>
-  <div class="cv-cap" aria-hidden="true">재고는 수량만이 아니라<br>판매할 수 있는 시간입니다</div>
+  <div class="cv-cap" aria-hidden="true">재고를 셀 때는 판매할 수 있는<br>시간도 함께 확인합니다</div>
 </section>
 
 <!-- 2. 오늘의 질문 -->
 <section class="slide hook" id="s-hook" data-title="오늘의 질문">
   <div><span class="kick rise">오늘의 질문</span></div>
-  <h2 class="big rise" style="--i:1">매장에 샐러드가 <em>120개</em> 있습니다.<br>앞으로 3일간 하루 40개씩 팔린다면,<br><em>오늘 발주는 몇 개</em>가 필요할까요?</h2>
+  <h2 class="big rise" style="--i:1">매장에 샐러드가 <em>120개</em> 있습니다.<br>앞으로 3일간 하루 40개씩 팔리고,<br><em>완충재고 10개</em>를 남기려면<br><em>오늘 발주는 몇 개</em>가 필요할까요?</h2>
   <div class="hk-row rise" style="--i:2">
     <div class="hk-shelf" id="hkShelf"></div>
-    <div class="hk-eq">재고 120개 <i>vs</i> 3일 수요 120개</div>
+    <div class="hk-eq">재고 120개 <i>vs</i> 3일 수요 120개 + 완충재고 10개</div>
   </div>
-  <div class="tri rise" style="--i:3">
-    <div><i>🧮</i><span><b>장부만 보면</b> 완충재고 10개만 더하면 충분해 보입니다.</span></div>
-    <div><i>⏰</i><span><b>그런데</b> 상자마다 판매할 수 있는 기한이 서로 다릅니다.</span></div>
-    <div><i>🎮</i><span><b>잠시 후</b> 직접 발주하고 4일 뒤의 결과를 확인합니다.</span></div>
+  <div class="tri rise" style="--i:3"><button class="btn pri">발주에 필요한 정보 보기</button>
+    <div><i>🧮</i><span><b>완충재고</b>는 이틀 뒤 판매를 마치고 10개를 남기는 것이 목표입니다.</span></div>
+    <div><i>⏰</i><span><b>판매기한</b>은 같은 상품이라도 입고한 묶음마다 다릅니다.</span></div>
+    <div><i>🎮</i><span><b>입고 시점</b>은 발주 다음 날 아침입니다. 이틀마다 발주를 검토합니다.</span></div>
   </div>
 </section>
 
@@ -821,6 +1181,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     <li class="rise" style="--i:1" data-goto="s-div1"><b>Ⅰ</b><span>수량과 시간이 함께 줄어드는 신선식품 공급망</span><small>거래 현황 · 발주 체험 · 문제 구조</small></li>
     <li class="rise" style="--i:2" data-goto="s-div2"><b>Ⅱ</b><span>판매가능재고 기반 발주·보충 설계와 검증</span><small>사례 · TO-BE · 28일 모의실험 · 경제성</small></li>
     <li class="rise" style="--i:3" data-goto="s-div3"><b>Ⅲ</b><span>90일 시범운영과 단계적 확대 방향</span><small>정책 선택 · 로드맵 · 확대 기준</small></li>
+    <li class="rise ag-extra" style="--i:4" data-goto="s-promise"><b>부록</b><span>납품약속 관리, 부진재고 마크다운과 할인 손익</span><small>단계별 시각 · 별도 시연 · 예상 질문과 답변</small></li>
   </ol>
 </section>
 
@@ -829,7 +1190,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   <div class="dv-no rise">Ⅰ</div>
   <div class="dv-tag rise" style="--i:1">문제 진단</div>
   <h2 class="rise" style="--i:2">수량과 시간이 함께 줄어드는<br>신선식품 공급망</h2>
-  <div class="dv-chips rise" style="--i:3"><span>📈 온라인 식품 거래 현황</span><span>🥗 일반 상품과의 차이</span><span>🎮 발주 담당자 체험</span><span>📦 120개의 진실</span><span>🧩 AS-IS 문제 구조</span></div>
+  <div class="dv-chips rise" style="--i:3"><span>📈 온라인 식품 거래 현황</span><span>🥗 매장과 배송 조건 비교</span><span>🎮 발주 담당자 체험</span><span>📦 120개의 진실</span><span>🧩 AS-IS 문제 구조</span></div>
 </section>
 
 <!-- 5. 거래 현황 -->
@@ -837,7 +1198,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   <header class="hd">
     <span class="kick">Animation · 온라인 식품 거래액</span>
     <h2>온라인 식품 거래액은 2년 만에 <em>41.2조 → 52.7조원</em>으로 확대</h2>
-    <p class="lead">온라인 식품 판매 접점이 확대되면서 약속한 배송 시점의 품질을 지키는 운영이 중요해지고 있습니다.</p>
+    <p class="lead">가공식품을 포함한 온라인 식품 전체의 거래액입니다. 신선식품 수요량의 변화는 이 통계만으로 알 수 없습니다.</p>
   </header>
   <div class="body">
     <div class="panel mk-chart" data-shot="market">
@@ -848,25 +1209,47 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     <div class="mk-side">
       <div class="mk-stat rise"><small>2023년 → 2025년 식품 거래액 증가율</small><strong id="mkGrow">+27.9%</strong><p>41조 1,711억원 → 52조 6,536억원</p></div>
       <div class="mk-stat plain rise" style="--i:1"><small>2026년 10월 잠정 거래액</small><strong>4조 7,677억원</strong><p>전년 동월 대비 +13.5%</p></div>
-      <div class="mk-note rise" style="--i:2"><span>성장률 자체보다 <b>고객에게 약속한 시점의 판매 적격성</b>을 관리해야 한다는 과제로 연결됩니다.</span></div>
+      <div class="mk-note rise" style="--i:2"><span>온라인에서는 <b>고객이 받을 때</b>를 기준으로 판매기한이 얼마나 남는지 확인해야 합니다.</span></div>
     </div>
   </div>
   <footer class="src">※ 출처 : 국가데이터처, 「2026년 10월 온라인쇼핑동향」(2026. 12. 1) · 식품 전체의 온라인 거래 지표이며 신선식품만의 시장 규모가 아님 · 증가율은 공표 수치로 계산</footer>
 </section>
 
 <!-- 6. 일반 상품 vs 신선식품 -->
-<section class="slide" id="s-diff" data-title="일반 상품과 신선식품의 차이">
+<section class="slide" id="s-diff" data-title="샐러드의 매장 판매와 온라인 배송 조건">
   <header class="hd">
-    <span class="kick">Interactive · 일반 상품 vs 신선식품</span>
-    <h2>신선식품은 <em>수량과 시간</em>이 동시에 줄어듭니다</h2>
-    <p class="lead">동일한 수량이라도 어느 시점까지 판매할 수 있는지에 따라 공급능력이 달라집니다.</p>
+    <span class="kick">판매 시점과 배송 시점</span>
+    <h2>지금 매장에서 팔 수 있는 샐러드, <em>내일 배송해도 될까요?</em></h2>
+    <p class="lead">온라인 고객에게는 도착할 때 판매 가능 시간이 24시간 이상 남은 상품을 보낸다고 가정합니다.</p>
+    <button id="compareGoods" class="btn">상품별 운영 비교</button>
   </header>
-  <div class="body">
-    <div class="df-top"><div class="seg" id="dfSeg"><button data-v="gen" class="on">🥫 장기보관 가능 상품</button><button data-v="fresh">🥗 신선식품</button></div></div>
-    <div class="df-cards" id="dfCards" data-shot="diff"></div>
-    <div class="callout" style="margin-top:0">신선식품의 재고는 <em>&nbsp;수량 × 남은 판매가능기간&nbsp;</em>으로 관리해야 합니다</div>
+  <div id="chDemo" class="body">
+    <figure class="ch-product">
+      <img src="assets/salad-s07.webp" alt="로트 번호 S-07을 붙인 포장 샐러드 예시">
+      <figcaption><div>포장 샐러드 <small>LOT S-07</small></div><p>현재 남은 판매 가능 시간 <b>36시간</b></p></figcaption>
+    </figure>
+    <div class="ch-right">
+      <div class="ch-title"><h3>판매 경로를 선택하세요</h3><button class="btn sm" type="button" id="chHold" aria-pressed="false">품질보류 적용</button></div>
+      <div id="chChoice" role="group" aria-label="판매 경로와 소요 시간">
+        <button data-hour="0">매장 판매<small>지금 바로</small></button>
+        <button data-hour="12">당일 배송<small>12시간 후</small></button>
+        <button data-hour="24">다음 날 배송<small>24시간 후</small></button>
+      </div>
+      <div class="ch-metric"><div>현재 잔여시간<b>36<small>시간</small></b></div>
+        <i>−</i><div>소요 시간<b><span id="chHours">0</span><small>시간</small></b></div>
+        <i>=</i><div id="chKey"><span id="chWhen">판매 시 남은 시간</span><b><span id="chLeft">36</span><small>시간</small></b></div>
+      </div>
+      <div class="ch-axis"><div class="ch-line"><span></span></div><b>0시간</b><b>12시간</b><b>24시간</b><b>36시간</b></div>
+      <div class="ch-result" id="chDecision" aria-live="polite"><b></b><p></p></div>
+    </div>
   </div>
-  <footer class="src">※ 일반 상품에도 기한·품질 제약이 있을 수 있으며, 신선식품에서 시간 제약이 더 강하게 작용한다는 운영상의 차이를 비교</footer>
+  <div class="body" id="chCompare" hidden>
+    <div class="df-top"><div class="seg" id="dfSeg"><button data-v="gen" class="on">장기보관 가능 상품</button><button data-v="fresh">신선식품</button></div></div>
+    <div class="df-cards" id="dfCards" data-shot="diff"></div>
+    <div class="callout" style="margin-top:0">로트별로 남은 판매기간을 확인하고, 판매할 수 있는 재고만 날짜별 예상 수요에 배정합니다.</div>
+  </div>
+  <footer class="src" id="chFoot">※ 배송 약속과 시간은 채널별 배정 원리를 보여 주는 가정입니다. 28일 매장 실험과 별개입니다. 샐러드는 AI 생성 예시 이미지입니다.</footer>
+
 </section>
 
 <!-- 7. 미니 게임 -->
@@ -874,7 +1257,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   <header class="hd">
     <span class="kick">Mini Game · 발주 담당자 체험</span>
     <h2>오늘은 여러분이 <em>발주 담당자</em>입니다</h2>
-    <p class="lead">D0 아침 상황판을 확인하고 오늘의 발주량을 정한 뒤 4일간의 결과를 확인합니다.</p>
+    <p class="lead">오늘(D0) 주문할 수량만 직접 고릅니다. 이틀 뒤(D2)부터는 판매기한을 반영한 정책 B가 발주량을 자동으로 계산합니다.</p>
   </header>
   <div class="body" data-shot="game">
     <div class="panel gm-left">
@@ -884,66 +1267,72 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
         <div class="gm-boxes" id="gmBoxes"></div>
         <div class="gm-peek" id="gmPeekTxt">상자 1개 = 10개</div>
       </div>
-      <div class="gm-row"><i>🛒</i>일별 예측 수요<b>40개</b></div>
-      <div class="gm-row"><i>🔁</i>발주 검토<b>2일에 1회 (D0·D2)</b></div>
+      <div class="gm-row"><i>🛒</i>하루 예측 수요<b>40개</b></div>
+      <div class="gm-row"><i>🔁</i>발주 검토<b>이틀마다 (D0, D2)</b></div>
       <div class="gm-row"><i>🚚</i>입고 시점<b>발주 다음 날 아침</b></div>
-      <div class="gm-row"><i>🛡️</i>완충재고 목표<b>10개</b></div>
+      <div class="gm-row"><i>🛡️</i>D2 마감 완충재고 목표<b>10개 (1상자)</b></div>
     </div>
     <div class="panel gm-right">
-      <h3>✍️ 오늘(D0) 몇 개를 발주하시겠습니까?</h3>
+      <h3>오늘 샐러드를 몇 개 발주하시겠습니까?</h3>
       <div class="gm-ask">
         <div class="gm-q"><span id="gmQ">10</span><small>개</small></div>
         <input type="range" id="gmRange" min="0" max="100" step="10" value="10" aria-label="발주량">
         <button class="btn pri" id="gmGo">발주 확정 ▶</button>
         <button class="btn" id="gmReset">다시 하기</button>
       </div>
+
+      <div class="gm-quick" id="gmQuick" role="group" aria-label="발주 수량별 결과 바로 보기">
+        바로 비교
+        <button class="btn sm" data-gm="10" aria-pressed="false">10개</button>
+        <button class="btn sm" data-gm="30" aria-pressed="false">30개</button>
+        <button class="btn sm" data-gm="40" aria-pressed="false">40개</button>
+        <span>단위(개)</span>
+      </div>
       <div class="gm-days" id="gmDays"></div>
-      <div class="gm-verdict idle" id="gmVerdict"><i>🤔</i><span>발주량을 정하고 [발주 확정]을 누르면 D0~D3의 결과가 순서대로 나타납니다.</span></div>
+      <div class="gm-verdict idle" id="gmVerdict" role="status" aria-live="polite" aria-atomic="true"></div>
     </div>
   </div>
-  <footer class="src">※ 정상수요 실험 조건의 초기 4일 재현 · D0 발주량만 선택하고 D2 발주는 기한 반영 규칙으로 자동 계산</footer>
+  <footer class="src">※ 기말보고서 4.3절과 표 13의 정상수요 조건을 적용한 4일 체험입니다. 첫날 10개를 골라도 D2 발주에는 정책 B를 적용합니다.</footer>
 </section>
 
 <!-- 8. 120개의 진실 -->
-<section class="slide" id="s-stock" data-title="장부 재고 120개와 유효 공급량 90개">
+<section class="slide" id="s-stock" data-title="샐러드 120개의 일자별 배정">
   <header class="hd">
     <span class="kick">Animation · 120개의 진실</span>
-    <h2>장부 재고 120개 중 유효 공급량은 <em>90개</em></h2>
-    <p class="lead">총재고가 충분해 보여도 먼저 만료되는 로트는 미래 수요를 충족하지 못합니다.</p>
+    <h2 id="stTitle">지금 있는 샐러드 120개 중 <em>사흘 동안 몇 개</em>를 팔 수 있을까요?</h2>
+    <p class="lead">하루 수요는 40개입니다. 기한이 먼저 끝나는 상자부터 오늘(D0), 내일(D1), 모레(D2)의 수요에 배정합니다.</p>
   </header>
   <div class="body">
     <div class="panel st-stage s1" id="stStage" data-shot="stock">
       <div class="st-cap" id="stCap">매장 재고 120개<small>상자 1개 = 10개</small></div>
       <div class="st-cap c2">앞으로 3일 수요 120개<small>일별 예측 40개</small></div>
-      <div class="st-rule"><span class="r"><i></i>D0 종료 시 만료 70개<b>D0 수요에만 사용</b></span><span class="g"><i></i>D3 종료 시 만료 50개<b>D0~D2 수요에 사용</b></span></div>
+      <div class="st-rule"><span class="r"><i></i>오늘 만료 70개<b>D0에만 판매 가능</b></span><span class="g"><i></i>D3 만료 50개<b>D3까지 판매 가능</b></span></div>
       <div class="st-br r"><span>D0 종료 시 만료 70개</span></div>
       <div class="st-br g"><span>D3 종료 시 만료 50개</span></div>
       <div class="st-zone z1"><h6>D0 수요 40개</h6><p></p></div>
       <div class="st-zone z2"><h6>D1 수요 40개</h6><p></p></div>
       <div class="st-zone z3"><h6>D2 수요 40개</h6><p></p></div>
       <div class="st-zone zw"><h6>D0 종료 폐기 30개</h6><p>이후 수요에 사용 불가</p></div>
-      <div class="st-short">D2 부족 30개 + 완충 10개<b>발주 필요 40개</b></div>
+      <div class="st-short"><span id="stNeed"></span><b id="stNeedQ"></b></div>
       <div class="st-eq">유효 공급량 <s>=</s> D0 40 <s>+</s> D1 40 <s>+</s> D2 10 <s>=</s> <b>90개</b> <s>(장부 120개)</s></div>
     </div>
     <div class="st-side">
       <div class="st-steps" id="stSteps"><button data-s="1" class="on">① 장부 재고</button><button data-s="2">② 기한 확인</button><button data-s="3">③ 일자별 배정</button><button data-s="4">④ 발주량 비교</button></div>
-      <div class="st-text" id="stText"></div>
-      <div class="st-cmp" id="stCmp" data-shot="stockcmp">
-        <div class="st-pol a"><h5><span>A</span>수량 중심 발주</h5><div class="f">목표 130 − 장부 120</div><div class="q">10개 발주</div><div class="r">→ D2 재고 20개, 20개 품절</div></div>
-        <div class="st-pol b"><h5><span>B</span>기한 반영 발주</h5><div class="f">D1~D2 부족 30 + 완충 10</div><div class="q">40개 발주</div><div class="r">→ D2 품절 0개, 완충 10개 유지</div></div>
-      </div>
-      <div style="display:flex;gap:8px"><button class="btn pri" id="stPlay">▶ 자동 재생</button><button class="btn" id="stNext">다음 단계</button></div>
+      <div class="st-text" id="stText" aria-live="polite"></div>
+      <div class="st-cmp" id="stCmp" data-shot="stockcmp"></div>
+      <div class="st-actions"><button class="btn pri" id="stNext">다음 단계</button><button class="btn" id="stPlay" aria-pressed="false">▶ 자동 재생</button></div>
     </div>
   </div>
-  <footer class="src">※ 90개는 본 실험의 초기 조건(D0 만료 70개 + D3 만료 50개, 일별 예측 40개)에서 계산한 값이며 모든 기한 구성에 적용되는 산식이 아님</footer>
+  <footer class="src">※ 기말보고서 그림 5와 표 13. 상자 한 개는 샐러드 10개입니다. 기존 재고로 충족할 수 있는 수량은 날짜별 수요와 각 상자의 판매기한에 따라 달라집니다.</footer>
 </section>
 
 <!-- 9. AS-IS 구조 -->
 <section class="slide" id="s-asis" data-title="AS-IS 문제 발생 구조">
   <header class="hd">
     <span class="kick">Interactive · 문제 발생 구조</span>
-    <h2>과잉재고와 품절이 <em>함께</em> 발생하는 AS-IS 구조</h2>
-    <p class="lead">예측·기한·납품 정보가 발주 의사결정에 연결되지 않아 폐기와 결품이 동시에 발생하고 있습니다.</p>
+    <h2>오늘 재고가 남아도 <em>모레 품절</em>될 수 있습니다</h2>
+    <p class="lead">판매기한이 짧은 재고와 늦게 도착하는 물량까지 발주량에서 빼면, 정작 필요한 날에 상품이 부족해집니다.</p>
+    <button class="btn" id="asPlay" aria-pressed="false">▶ 자동 재생</button>
   </header>
   <div class="body">
     <div class="panel as-flow" data-shot="asis">
@@ -956,7 +1345,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       <div class="as-d fx"><i>🛠️</i><small>개선 연결점</small><p id="asF"></p></div>
     </div>
   </div>
-  <footer class="src">※ 번호를 누르면 근본 원인별 경로 확인 · FEFO를 수행하더라도 발주 계산에 기한이 없으면 과잉재고와 품절이 함께 발생</footer>
+  <footer class="src">※ 기말보고서 표 5. 번호를 누르면 원인별 영향을 볼 수 있습니다. 선기한선출(FEFO)은 판매기한이 먼저 끝나는 상품부터 출고하는 방식입니다.</footer>
 </section>
 
 <!-- 10. 구분 Ⅱ -->
@@ -972,11 +1361,11 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   <header class="hd">
     <span class="kick">Interactive · 선도 사례 카드</span>
     <h2>선도 기업은 <em>예측·기한 데이터</em>를 현장 의사결정에 연결</h2>
-    <p class="lead">카드를 누르면 사례별 해석 한계와 본 제안의 시사점을 확인할 수 있습니다.</p>
+    <p class="lead">세 해외 사례는 폐기가 줄어든 비율을, 컬리는 총거래액에서 폐기가 차지하는 비율을 보여 줍니다.</p>
   </header>
   <div class="body">
     <div class="cs-grid" id="csGrid" data-shot="cases"></div>
-    <div class="callout">발표된 개선율은 설계 근거이며 <em>&nbsp;본 제안의 보장효과가 아닙니다</em></div>
+    <div class="callout">각 사례를 눌러 <em>&nbsp;적용 조건과 한계&nbsp;</em>를 확인하세요. 측정 대상과 기간이 달라 숫자를 직접 비교하기 어렵습니다.</div>
   </div>
   <footer class="src">※ 출처 : RELEX Solutions(2025), PCFWC(2022), GS1 Australia(2022), 컬리 기술 블로그(2023)·Company Presentation 2Q24(2024) · 사례별 대상·기간·분모 상이</footer>
 </section>
@@ -986,14 +1375,14 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   <header class="hd">
     <span class="kick">Interactive · AS-IS ↔ TO-BE</span>
     <h2>발주 기준을 총수량에서 <em>판매가능재고</em>로 전환</h2>
-    <p class="lead">판매 적격성 판단, 미래 수요 배정, 발주량·주기 선택을 분리하여 기존 시스템에 연결합니다.</p>
+    <p class="lead">기한순 출고(FEFO)는 오늘 먼저 판매할 상품을 정합니다. 기한을 반영한 발주는 앞으로 언제 몇 개가 부족할지 계산합니다.</p>
   </header>
   <div class="body">
     <div class="tb-head"><div class="h0"></div><div class="h1">AS-IS</div><div></div><div class="h2">TO-BE</div></div>
     <div class="tb-rows" id="tbRows" data-shot="tobe"></div>
     <div class="tb-foot">
       <span class="chip">B = 발주량 계산 변경</span><span class="chip">C = 발주주기 변경</span>
-      <span class="chip gray">신규 발명이 아닌 기존 기능의 통합·품목별 선택·현장 검증</span>
+      <span class="chip gray">기존 시스템에서 지원하는 기능은 그대로 활용합니다</span>
       <span class="sp"></span><button class="btn sm" id="tbReplay">↻ 다시 보기</button>
     </div>
   </div>
@@ -1003,8 +1392,8 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 <section class="slide" id="s-sys" data-title="시스템·데이터 연계 방안">
   <header class="hd">
     <span class="kick">Animation · 추천 발주 생성 흐름</span>
-    <h2>기존 시스템 위에 <em>의사결정 모듈</em>만 추가</h2>
-    <p class="lead">ERP·WMS·OMS·POS와 예측 서비스를 재사용하고 검증·배정·추천·승인 기능만 보완합니다.</p>
+    <h2>기존 시스템을 점검하고 <em>부족한 발주 기능만</em> 보완합니다</h2>
+    <p class="lead">기존 시스템의 판매·재고·구매 정보를 연결합니다. 기한 정보가 빠졌다면 담당자가 확인할 때까지 자동 발주를 유보합니다.</p>
   </header>
   <div class="body">
     <div class="panel sy-wrap" data-shot="sys">
@@ -1017,7 +1406,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       </div>
       <div class="sy-pipe"><i></i><i></i><i></i></div>
       <div class="sy-mod" id="syMod">
-        <h4>추가 의사결정 모듈</h4>
+        <h4>발주 의사결정 과정</h4>
         <div class="sy-step"><b>1</b><span>입력 검증</span><small>누락·단위·원천시각 확인</small></div>
         <div class="sy-step"><b>2</b><span>적격성 판정</span><small>판매·도착 시점의 잔여기간·품질보류</small></div>
         <div class="sy-step"><b>3</b><span>일자별 배정</span><small>기한이 빠른 로트부터 예측수요에 배정</small></div>
@@ -1033,6 +1422,10 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
         <div class="sy-box"><b>예외 처리</b><span>기한 누락·품질보류·ETA 지연 시 자동확정 중단</span></div>
       </div>
     </div>
+    <div class="sys-demo">
+      <div class="seg" id="sysMode"><button data-v="ok" class="on">정상 입고</button><button data-v="missing">기한 누락</button></div>
+      <button class="btn sm" id="sysAuto">자동 재생</button><p id="sysStatus" aria-live="polite"></p>
+    </div>
   </div>
   <footer class="src">※ 가상 기업의 설계안이며 실제 시스템 점검 결과가 아님 · 보유 솔루션이 지원하는 기능은 설정을 우선하고 미지원 기능만 추가</footer>
 </section>
@@ -1041,25 +1434,25 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 <section class="slide" id="s-design" data-title="모의실험 설계">
   <header class="hd">
     <span class="kick">Simulation · 실험 설계</span>
-    <h2>같은 예측, 다른 발주: <em>정책 4종 × 상황 3종</em></h2>
-    <p class="lead">발주 계산 방식과 검토주기만 바꾸어 28일간의 서비스·폐기·재고·발주횟수를 비교합니다.</p>
+    <h2>하루 40개로 수요 예측을 고정하고 <em>발주 정책 4종</em>을 비교합니다</h2>
+    <p class="lead">먼저 A, B, C를 세 가지 상황에서 비교합니다. 이어서 D와 C를 비교해 매일 발주를 검토할 때도 기한 정보가 필요한지 확인합니다</p>
   </header>
   <div class="body" style="flex-direction:column;gap:0">
     <div class="ds-wrap" data-shot="design">
       <div class="panel ds-mx">
         <div class="hx c0"></div><div class="hx">2일 주기</div><div class="hx">1일 주기</div>
         <div class="hx">총수량<br>중심</div>
-        <div class="ds-pol"><b>A</b><span>현행 방식</span><small>목표재고 − 총수량 − 입고예정</small></div>
-        <div class="ds-pol"><b>D</b><span>추가 비교정책</span><small>계산 방식·주기 효과 구분용</small></div>
+        <div class="ds-pol"><b>A</b><span>현행 방식</span><small>목표 130개에서 보유량과 입고 예정량을 뺍니다.</small></div>
+        <div class="ds-pol"><b>D</b><span>추가 비교 대상</span><small>A와 같은 방식으로 매일 계산합니다. 목표는 90개입니다.</small></div>
         <div class="hx">기한별<br>미래 배정</div>
-        <div class="ds-pol hi"><b>B</b><span>기본체계 제안</span><small>일자별 배정 후 부족량 + 완충</small></div>
-        <div class="ds-pol hi"><b>C</b><span>선택 적용 제안</span><small>B와 같은 규칙, 매일 검토</small></div>
+        <div class="ds-pol hi"><b>B</b><span>기본 정책</span><small>새 주문 입고 후의 예상 부족량에 완충재고 부족분을 더합니다.</small></div>
+        <div class="ds-pol hi"><b>C</b><span>선택 적용 정책</span><small>B와 같은 방식으로 매일 계산합니다.</small></div>
       </div>
       <div class="ds-scn" id="dsScn"></div>
     </div>
     <div class="ds-cond" id="dsCond"></div>
   </div>
-  <footer class="src">※ 가상 조건을 결정적으로 계산한 비교이며 통계적 유의성이나 실제 기업 도입 효과를 추정한 것이 아님</footer>
+  <footer class="src">보고서 표 18, 19, 23. 가상의 매장에 동일한 조건을 적용한 모의실험입니다. 실제 기업의 도입 효과나 통계적 유의성은 검증하지 않았습니다.</footer>
 </section>
 
 <!-- 15. 시뮬레이터 -->
@@ -1068,6 +1461,15 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     <div><span class="kick">Simulation · 28일 매장 시뮬레이터</span><h2>같은 매장, 같은 수요, <em>다른 발주 정책</em></h2></div>
     <div class="seg" id="simScn"><button data-v="normal" class="on">정상수요</button><button data-v="drop">수요감소</button><button data-v="delay">납품지연</button></div>
   </header>
+
+  <div class="sim-jumps" id="simJumps" role="group" aria-label="핵심 장면으로 이동">
+    <b>핵심 장면</b>
+    <button class="btn sm" data-sim-jump="normal" data-day="2">정상 D2</button>
+    <button class="btn sm" data-sim-jump="drop" data-day="9">수요감소 D9</button>
+    <button class="btn sm" data-sim-jump="delay" data-day="7">납품지연 D7</button>
+    <button class="btn sm" data-sim-jump="current" data-day="27">현재 상황 D27 마감</button>
+    <button class="btn sm" id="simPauseEvents" aria-pressed="true">주요 장면 자동 정지 켜짐</button>
+  </div>
   <div class="sim-board" id="simBoard" data-shot="sim">
     <div class="sim-top">
       <div class="sim-day" id="simDay">D0</div>
@@ -1081,13 +1483,13 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   </div>
   <div class="sim-nar" id="simNar"></div>
   <div class="sim-ctl">
-    <button class="btn sm" id="simFirst" title="처음으로">⏮</button>
+    <button class="btn sm" id="simFirst" aria-label="첫날 입고 단계로" title="처음으로">⏮</button>
     <button class="btn sm" id="simBack">◀ 하루 전</button>
     <button class="btn pri" id="simPlay" style="width:104px">▶ 재생</button>
     <button class="btn sm" id="simStep">한 단계 ▶</button>
     <div class="seg" id="simSpd"><button data-v="1" class="on">1×</button><button data-v="2">2×</button><button data-v="4">4×</button></div>
     <input type="range" id="simRange" min="0" max="27" step="1" value="0" aria-label="일자">
-    <div class="sim-leg"><span><i class="box d0"></i>오늘 만료</span><span><i class="box d1"></i>내일 만료</span><span><i class="box d2"></i>2일 이상</span><span>숫자 = 남은 일수 · 상자 1개 = 10개</span></div>
+    <div class="sim-leg"><span><i class="box d0"></i>오늘 만료</span><span><i class="box d1"></i>내일 만료</span><span><i class="box d2"></i>2일 이상</span><span>숫자는 만료까지 남은 일수, 한 상자는 10개</span></div>
   </div>
 </section>
 
@@ -1095,14 +1497,15 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 <section class="slide" id="s-score" data-title="28일 모의실험 종합 결과">
   <header class="hd">
     <span class="kick">Animation · 28일 결과 스코어보드</span>
-    <h2>기한 반영은 <em>결품</em>을, 주기 단축은 <em>수요감소 시 폐기</em>를 개선</h2>
-    <p class="lead">기한 반영, 수요 변화 대응, 공급 신뢰도 관리는 각각 다른 문제를 해결합니다.</p>
+    <h2>B는 A보다 <em>미충족이 20개</em>, 수요 감소 때 C는 B보다 <em>폐기가 70개</em> 줄었습니다</h2>
+    <div class="sc-options"><p class="lead">A는 총수량으로, B는 기한을 반영해 이틀마다 검토합니다. C는 B와 같은 방식으로 매일 검토합니다</p>
+      <div class="seg" id="scView" aria-label="결과표 지표 선택"><button class="on" data-v="focus" aria-pressed="true">핵심 지표</button><button data-v="all" aria-pressed="false">전체 지표</button></div></div>
   </header>
   <div class="body">
-    <div class="sc-grid" id="scGrid" data-shot="score"></div>
-    <div class="sc-ver"><b>검증</b><span>결과 대조 63건</span><span>일별 수량 보존 252건</span><span>기간말 보존 9건</span><span>경계조건 3건</span><span class="sp"></span><b>오류 0건</b></div>
+    <div class="sc-grid sc-focus" id="scGrid" data-shot="score"></div>
+    <div class="sc-ver"><b>보고서 검증</b><span>A, B, C 총 9개 조합</span><span>결과 대조 63건</span><span>일별 수량 보존 252건</span><span>기간말 보존 9건</span><span>경계조건 3건</span><span class="sp"></span><b>오류 0건</b></div>
   </div>
-  <footer class="src">※ 충족률 = 총판매 ÷ 총수요 · 평균재고 = 28일 기말 매장재고의 평균 · 검증 건수는 보고서의 독립 재현 결과이며 본 화면은 같은 규칙으로 다시 계산한 값</footer>
+  <footer class="src">보고서 표 20~22. 충족률은 총판매량을 총수요로 나눈 비율입니다. 평균재고는 28일간 매일 마감 후 매장에 남은 수량의 평균이며, 이번 손익 계산에서는 재고 감소를 금액으로 환산하지 않았습니다.</footer>
 </section>
 
 <!-- 17. 민감도 탐색기 -->
@@ -1110,39 +1513,47 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   <header class="hd">
     <span class="kick">Interactive · 정책 D·민감도 탐색기</span>
     <h2>조건이 달라지면 <em>기한정보의 가치</em>도 달라집니다</h2>
-    <p class="lead">수량 중심·1일 주기 정책 D를 추가하고 한 번에 한 조건만 바꾸어 정책별 결과를 비교합니다.</p>
+    <p class="lead">C와 D는 모두 매일 발주를 검토합니다. C는 기한별로 재고를 배정하고, D는 총수량으로 발주량을 계산합니다</p>
   </header>
   <div class="body">
     <div class="ex-ctl">
       <label>바꿀 조건</label><div class="seg" id="exFac"></div>
       <label style="margin-left:6px">수준</label><div class="seg" id="exLev"></div>
+      <button class="btn sm" id="exReset">기본 조건 복원</button>
     </div>
     <div class="ex-out" data-shot="explore">
       <div class="panel ex-chart" id="exChart"></div>
       <div class="ex-side">
-        <div class="ex-ins"><h5>이 조건에서 읽을 점</h5><ul id="exIns"></ul></div>
+        <div class="ex-ins"><h5>매일 검토할 때의 미충족 수량</h5><div class="ex-pair" id="exPair"></div>
+        <ul id="exIns"></ul><div class="ex-fast" aria-label="수요감소 시 초기 만료량 비교"><span>수요감소 시 당일 만료 재고</span><button class="btn sm" data-near="2">70개</button><button class="btn sm" data-near="3">100개</button></div>
+        </div>
         <div class="ex-leg"><b>A</b> 수량 중심·2일 &nbsp; <b>B</b> 기한 반영·2일<br><b>C</b> 기한 반영·1일 &nbsp; <b>D</b> 수량 중심·1일<br><span id="exBase"></span></div>
       </div>
     </div>
   </div>
-  <footer class="src">※ 민감도는 수요감소 시나리오 기준의 단일요인 결정적 시험 · 여러 요인의 동시 조합이나 최적 매개변수를 추정한 분석이 아님</footer>
+  <footer class="src">보고서 표 24, 25. 민감도 분석에서는 수요감소 상황에서 한 번에 한 조건만 바꿉니다. 다음 손익 계산에는 초기 당일 만료분 70개 등 처음 설정한 실험 조건을 적용합니다.</footer>
 </section>
 
 <!-- 18. 손익분기 계산기 -->
 <section class="slide" id="s-bep" data-title="증분 경제성과 손익분기">
   <header class="hd">
     <span class="kick">Calculator · 다빈도 보충 손익분기</span>
-    <h2>1일 주기는 <em>폐기 절감이 추가 비용을 넘을 때</em>만 선택</h2>
-    <p class="lead">수요감소 시 C의 손익분기점은 추가 발주 1회당 약 10,769원입니다.</p>
+    <h2>매일 발주하면 <em>추가 비용을 감당할 수 있을까요?</em></h2>
+    <p class="lead" id="bpLead" aria-live="polite"></p>
   </header>
   <div class="body">
     <div class="calc" data-shot="bep">
       <div class="panel calc-in">
-        <h4>상황 선택</h4>
-        <div class="seg" id="bpScn" style="align-self:flex-start"><button data-v="normal">정상수요</button><button data-v="drop" class="on">수요감소</button><button data-v="delay">납품지연</button></div>
-        <div class="sl"><div class="t">회당 추가 발주·입고 처리비<b id="bpFeeV"></b></div><input type="range" id="bpFee" min="0" max="20000" step="100" value="500"><small>기본 가정 500원 · SKU 단위 증분 작업비(차량 운송비 전체가 아님)</small></div>
-        <div class="sl"><div class="t">개당 매입원가<b id="bpCostV"></b></div><input type="range" id="bpCost" min="1000" max="4000" step="100" value="2000"><small>기본 가정 2,000원</small></div>
-        <div class="fixg"><div>C−B 폐기 감소<b id="bpCut"></b></div><div>C−B 추가 발주<b id="bpAdd"></b></div><div>B−A 추가 판매<b id="bpSale"></b></div><div>B−A 증분 순편익<b id="bpBA"></b></div></div>
+        <h4>기준 실험 재고 120개 중 당일 만료 70개</h4>
+        <div class="seg" id="bpScn" aria-label="수요와 납품 상황"><button data-v="normal">정상수요</button><button data-v="drop" class="on">수요감소</button><button data-v="delay">납품지연</button></div>
+        <div class="sl"><div class="t">회당 추가 발주·입고 처리비<b id="bpFeeV"></b></div><input type="range" id="bpFee" aria-label="발주와 입고의 회당 추가 처리비, 원" min="0" max="25000" step="100" value="500"><small>한 품목의 발주·입고 작업비만 반영합니다.</small></div>
+        <div class="sl"><div class="t">개당 매입원가<b id="bpCostV"></b></div><input type="range" id="bpCost" aria-label="개당 매입원가, 원" min="1000" max="4000" step="100" value="2000"></div>
+        <div class="bp-presets" aria-label="회당 처리비 비교">
+          <button class="btn sm" data-bp-fee="10000">회당 10,000원</button>
+          <button class="btn sm" data-bp-fee="11000">회당 11,000원</button>
+          <button class="btn sm" id="bpReset">기본 조건 복원</button>
+        </div>
+        <div class="fixg"><div>C의 폐기 감소량 (B 대비)<b id="bpCut"></b></div><div>C의 추가 발주 (B 대비)<b id="bpAdd"></b></div><div>B의 추가 판매 (A 대비)<b id="bpSale"></b></div><div>B의 순편익 (A 대비)<b id="bpBA"></b></div></div>
         <div class="calc-note" id="bpNote"></div>
       </div>
       <div class="calc-out">
@@ -1152,55 +1563,60 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       </div>
     </div>
   </div>
-  <footer class="src">※ 단위 : 원/28일 · 매장 1곳 · SKU 1종 · 추가 판매 기여이익 1,000원/개 가정 · 실측 단가가 아닌 정책 차이를 금액으로 읽기 위한 가정</footer>
+  <footer class="src">※ 보고서 표 26의 28일 기준 실험(매장 1곳, 품목 1종). 추가 판매 기여이익은 개당 1,000원으로 가정했습니다. 민감도 분석에서 변경한 재고와 수요는 적용하지 않습니다.</footer>
 </section>
 
 <!-- 19. 투자 계산기 -->
 <section class="slide" id="s-invest" data-title="20개 매장 투자 시나리오">
   <header class="hd">
     <span class="kick">Calculator · 20개 매장 투자 시나리오</span>
-    <h2><em>감소율 × 실현율 &gt; 12%</em>가 투자 회수의 조건</h2>
-    <p class="lead">단일 SKU 결과를 확대하지 않고 별도의 가상 사업규모를 입력하여 투자 조건을 검토합니다.</p>
+    <h2>폐기비용 감소율과 매입절감 실현율의 곱이 <em>12%를 넘어야</em> 투자를 회수합니다</h2>
+    <p class="lead">20개 매장을 운영하는 별도의 가상 투자안입니다. 매월 폐기원가 1억원 중 실제 구매를 줄여 절약한 금액이 추가 운영비 1,200만원을 넘어야 합니다.</p>
   </header>
   <div class="body">
     <div class="calc" data-shot="invest">
       <div class="panel calc-in">
-        <h4>입력 (슬라이더로 조정)</h4>
-        <div class="sl"><div class="t">폐기비용 감소율<b id="ivCutV"></b></div><input type="range" id="ivCut" min="0" max="40" step="1" value="20"></div>
-        <div class="sl"><div class="t">매입절감 실현율<b id="ivReaV"></b></div><input type="range" id="ivRea" min="40" max="100" step="5" value="100"><small>감소한 폐기비용 중 실제 구매 감소로 실현되는 비율</small></div>
-        <div style="display:flex;gap:6px;flex-wrap:wrap"><button class="btn sm" data-iv="20,100">기준 20%×100%</button><button class="btn sm" data-iv="20,80">실현율 80%</button><button class="btn sm" data-iv="20,60">실현율 60%</button></div>
+        <h4>투자 가정</h4>
+        <div class="sl"><div class="t">폐기비용 감소율<b id="ivCutV"></b></div><input type="range" id="ivCut" aria-label="폐기비용 감소율, 퍼센트" min="0" max="40" step="1" value="20"></div>
+        <div class="sl"><div class="t">매입절감 실현율<b id="ivReaV"></b></div><input type="range" id="ivRea" aria-label="매입절감 실현율, 퍼센트" min="40" max="100" step="5" value="100"><small>감소한 폐기비용 중 실제 구매 감소로 실현되는 비율</small></div>
+        <div class="iv-hint">폐기비용 감소율 × 매입절감 실현율</div>
+        <div class="iv-presets">
+          <button class="btn sm" data-iv="20,100">기본 20% × 100%</button>
+          <button class="btn sm" data-iv="20,80">20% × 80%</button>
+          <button class="btn sm" data-iv="20,60">20% × 60%</button>
+        </div>
         <h4 style="margin-top:2px">고정 가정</h4>
         <div class="fixg"><div>대상<b>센터 1곳·20개 매장</b></div><div>월 매입액<b>20억원</b></div><div>기존 폐기비율<b>5% (월 1억원)</b></div><div>월 추가 운영비<b>1,200만원</b></div><div>초기 투자<b>4,000만원</b></div><div>회수기간 산식<b>투자 ÷ 월 순편익</b></div></div>
         <div class="calc-note" id="ivNote"></div>
       </div>
       <div class="calc-out">
-        <div class="tiles"><div class="tile"><small>월 폐기절감 편익</small><b id="ivT1"></b></div><div class="tile hi" id="ivT2w"><small>월 순편익</small><b id="ivT2"></b></div><div class="tile" id="ivT3w"><small>단순 회수기간</small><b id="ivT3"></b></div></div>
+        <div class="tiles"><div class="tile"><small>월 매입절감액</small><b id="ivT1"></b></div><div class="tile hi" id="ivT2w"><small>월 순편익</small><b id="ivT2"></b></div><div class="tile" id="ivT3w"><small>안정화 후 단순 회수기간</small><b id="ivT3"></b></div></div>
         <div class="panel plot"><svg id="ivSvg" viewBox="0 0 720 262" preserveAspectRatio="none"></svg></div>
         <div class="formula" id="ivFormula"></div>
       </div>
     </div>
   </div>
-  <footer class="src">※ 작성자 가정이며 실제 견적·실측이 아님 · 구축기간·세금·자금 시간가치·초기 램프업 손실을 제외한 단순 회수기간</footer>
+  <footer class="src">※ 보고서 표 27의 가상 투자안입니다. 운영 안정화 이후의 월 순편익으로 계산하며, 구축 기간과 초기 운영 손실, 세금, 자금의 시간가치는 제외했습니다.</footer>
 </section>
 
 <!-- 20. 퀴즈 -->
 <section class="slide" id="s-quiz" data-title="O/X 퀴즈">
   <header class="hd">
     <span class="kick">Quiz Game · O/X 5문항</span>
-    <h2>실험 결과를 <em>제대로 읽었는지</em> 확인합니다</h2>
+    <h2>어떤 조건에서 <em>발주 정책의 효과</em>가 달라질까요?</h2>
   </header>
   <div class="body">
     <div class="panel qz-main">
       <div class="qz-prog" id="qzProg"></div>
       <div class="qz-q" id="qzQ"></div>
       <div class="qz-btns" id="qzBtns"><button class="o" data-a="O">O</button><button class="x" data-a="X">X</button></div>
-      <div class="qz-exp" id="qzExp"><i></i><span></span></div>
+      <div class="qz-exp" id="qzExp" aria-live="polite"><i></i><span></span></div>
     </div>
     <div class="qz-side">
       <div class="qz-score"><small>맞힌 문제</small><b id="qzScore">0 / 5</b><p id="qzMsg">O 또는 X를 눌러 답해 주세요.</p></div>
       <button class="btn pri" id="qzNext" disabled>다음 문제 ▶</button>
       <button class="btn" id="qzReset">처음부터 다시</button>
-      <div class="qz-tip">모든 문항은 28일 모의실험과 추가 민감도 결과에서 출제하였습니다. 틀린 문항은 시뮬레이터에서 다시 확인할 수 있습니다.</div>
+      <div class="qz-tip">기준 실험에서는 샐러드 120개 중 70개가 당일 만료됩니다. 마지막 문제에서는 당일 만료 수량만 100개로 바꿉니다.</div>
     </div>
   </div>
 </section>
@@ -1208,8 +1624,8 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 <!-- 21. 구분 Ⅲ -->
 <section class="slide dark divider" id="s-div3" data-title="Ⅲ. 90일 시범운영과 단계적 확대 방향" data-sec="3">
   <div class="dv-no rise">Ⅲ</div>
-  <div class="dv-tag rise" style="--i:1">실행 계획 · 성과 관리</div>
-  <h2 class="rise" style="--i:2">90일 시범운영과<br>단계적 확대 방향</h2>
+  <div class="dv-tag rise" style="--i:1">90일 시범운영과 단계별 확대 심의</div>
+  <h2 class="rise" style="--i:2">어떤 점포에서 얼마 동안<br>효과를 검증할까요?</h2>
   <div class="dv-chips rise" style="--i:3"><span>🧭 품목별 정책 선택</span><span>🗓️ 90일 로드맵</span><span>🚦 확대 판단 게이트</span><span>🏁 최종 제안</span><span>💬 예상 질문</span></div>
 </section>
 
@@ -1217,13 +1633,13 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 <section class="slide" id="s-tree" data-title="품목별 정책 선택 기준">
   <header class="hd">
     <span class="kick">Interactive · 품목별 정책 선택</span>
-    <h2><em>데이터 → 공급 → 비용편익</em> 순으로 정책을 선택</h2>
-    <p class="lead">세 가지 질문에 답하면 해당 품목의 우선 정책과 대응 방향을 확인할 수 있습니다.</p>
+    <h2><em>품목별로</em> 매일 발주할지 결정합니다</h2>
+    <p class="lead">기한과 수요 데이터를 신뢰할 수 있고 제때 공급할 수 있는 품목에 한해 비용과 편익을 비교합니다.</p>
   </header>
   <div class="body">
     <div class="tr-wrap" data-shot="tree">
       <div class="tr-qs" id="trQs"></div>
-      <div class="tr-res" id="trRes"></div>
+      <div class="tr-res" id="trRes" aria-live="polite"></div>
     </div>
   </div>
   <footer class="src">※ 임계값은 현장 기준선으로 정하며 외부 표준처럼 고정하지 않음 · 정책 분류는 행사·날씨·납품 신뢰도에 따라 주기적으로 재검토</footer>
@@ -1233,8 +1649,8 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 <section class="slide" id="s-roadmap" data-title="90일 시범운영 로드맵">
   <header class="hd">
     <span class="kick">Animation · 90일 시범운영 로드맵</span>
-    <h2><em>4개 → 8개 → 20개</em> 매장으로 단계적 확대</h2>
-    <p class="lead">데이터 신뢰 확보, 모의발주, 제한 실행, 확대 판단의 순서로 단계별 통과 조건을 둡니다.</p>
+    <h2><em>4개 점포에서 90일간</em> 시범운영한 뒤 확대 여부를 심의합니다</h2>
+    <p class="lead">비슷한 점포끼리 두 쌍을 구성합니다. 각 쌍에서 한 곳은 새 정책을 실행하고 한 곳은 기존 방식을 유지합니다. 점포별 후보 품목은 20~40개입니다.</p>
   </header>
   <div class="body">
     <div class="rm-tl" id="rmTl"></div>
@@ -1242,7 +1658,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       <div class="panel rm-det" id="rmDet"></div>
       <div class="panel rm-stores"><h5>참여 매장 <b id="rmCnt"></b><span id="rmCntT" style="color:var(--mute);font-size:13px"></span></h5><div class="rm-grid" id="rmGrid"></div><div class="rm-leg"><span>실행</span><span class="c">비교</span><span class="p">준비·모의운영</span></div></div>
     </div>
-    <div class="rm-ctl"><button class="btn pri" id="rmPlay">▶ 자동 재생</button><button class="btn sm" id="rmPrev">◀ 이전</button><button class="btn sm" id="rmNext">다음 ▶</button><span class="sp"></span><p>4개 점포는 검정력으로 산정한 표본이 아닌 초기 관리 범위 · 4→8→20은 승인 단계의 제안</p></div>
+    <div class="rm-ctl"><button class="btn pri" id="rmPlay">▶ 90일 자동 재생</button><button class="btn sm" id="rmPrev">◀ 이전</button><button class="btn sm" id="rmNext">다음 ▶</button><button class="btn sm" id="rmReview" data-goto="s-gate">확대 심의 열기</button><span class="sp"></span><p>90일째 심의에서 재생이 멈춥니다. 8곳과 20곳으로의 확대는 각각 승인이 필요합니다.</p></div>
   </div>
 </section>
 
@@ -1250,45 +1666,85 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 <section class="slide" id="s-gate" data-title="성과 측정과 확대 판단 기준">
   <header class="hd">
     <span class="kick">Interactive · 확대 판단 게이트</span>
-    <h2><em>다섯 가지 조건</em>을 모두 통과한 범위만 확대</h2>
-    <p class="lead">폐기 감소만으로 성공을 선언하지 않고 서비스·품질을 유지한 실제 순편익을 확인합니다.</p>
+    <h2><em>다섯 조건</em>을 모두 충족한 품목과 점포만 확대합니다</h2>
+    <p class="lead">시범운영 결과를 가정해 확대 여부를 판단합니다. 품질 위반이 한 건이라도 있으면 순편익과 관계없이 해당 출고를 중단합니다.</p>
   </header>
   <div class="body">
+    <div class="gt-presets" role="group" aria-label="가상 심의 사례">
+      <span class="gt-ex-title">가상 사례</span>
+      <button class="btn sm" data-gt-example="quality">품질 위반 1건</button>
+      <button class="btn sm" data-gt-example="short">관측 부족</button>
+      <button class="btn sm" data-gt-example="cost">순편익 적자</button>
+      <button class="btn sm" data-gt-example="pass">모두 충족</button>
+      <button class="btn sm" id="gtClear">직접 판정하기</button>
+    </div>
     <div class="gt-wrap" data-shot="gate">
       <div class="gt-list" id="gtList"></div>
-      <div class="gt-res" id="gtRes"></div>
+      <div class="gt-res" id="gtRes" aria-live="polite"></div>
     </div>
   </div>
-  <footer class="src">※ 99%와 −0.5%p는 외부 표준이 아닌 시범운영 착수 시 협의할 예시 · 품질 기준은 비용편익을 이유로 완화하지 않음</footer>
+  <footer class="src">※ 보고서 표 33. 완전성 99%와 충족률 변화 −0.5%p는 사전 합의할 예시 기준입니다. 충족률 변화는 실행군의 도입 전후 변화에서 비교군의 도입 전후 변화를 뺀 값입니다.</footer>
 </section>
 
 <!-- 25. 결론 -->
 <section class="slide" id="s-concl" data-title="최종 제안">
   <header class="hd">
     <span class="kick">최종 제안</span>
-    <h2><em>연결 → 선택 → 확대</em>의 3단계 추진 전략</h2>
-    <p class="lead">기한정보의 발주 반영을 우선 도입하고 보충주기 단축은 품목별 순편익이 확인된 경우에 선택합니다.</p>
+    <h2><em>4개 점포에서 90일간</em> 기한 반영 발주를 검증하겠습니다</h2>
+    <p class="lead">운영 조건이 비슷한 점포끼리 두 쌍을 구성합니다. 각 쌍에서 한 곳만 새 발주 방식을 적용하고 나머지 한 곳과 비교합니다.</p>
   </header>
   <div class="body">
     <div class="cn-steps" data-shot="concl">
-      <div class="cn-card rise"><div class="h">Step 1 · 연결</div><div class="c"><div class="ico">🔗</div><h4>기한 반영 발주 B를<br>기본체계로 검증</h4><ul><li>로트·기한·품질·수요·입고예정 데이터 연결</li><li>판매가능재고 기준의 일자별 배정·발주</li></ul><div class="ev">B−A 미충족 20개 감소 (3개 상황 공통)</div></div></div>
+      <div class="cn-card rise"><div class="h">Step 1 · 연결</div><div class="c"><div class="ico">🔗</div><h4>2개 점포에서 먼저<br>기한 반영 발주 B를 시험</h4><ul><li>로트·기한·품질·수요·입고예정 데이터 연결</li><li>판매가능재고 기준의 일자별 배정·발주</li></ul><div class="ev">B−A 미충족 20개 감소 (3개 상황 공통)</div></div></div>
       <div class="cn-ar">▶</div>
-      <div class="cn-card rise" style="--i:2"><div class="h">Step 2 · 선택</div><div class="c"><div class="ico">🎚️</div><h4>일별 보충 C는<br>대상을 제한하여 시험</h4><ul><li>수요감소 위험이 높은 품목 우선 비교</li><li>폐기절감 편익과 추가 실행비용 대사</li></ul><div class="ev">C−B 수요감소 +133,500원 · 정상·지연 −6,500원</div></div></div>
+      <div class="cn-card rise" style="--i:2"><div class="h">Step 2 · 선택</div><div class="c"><div class="ico">🎚️</div><h4>수요감소 위험이 크면<br>매일 검토하는 C와 비교</h4><ul><li>수요감소 위험이 높은 품목 우선 비교</li><li>실제 매입 절감액과 추가 비용 비교</li></ul><div class="ev">C−B 수요감소 +133,500원 · 정상·지연 −6,500원</div></div></div>
       <div class="cn-ar">▶</div>
-      <div class="cn-card last rise" style="--i:4"><div class="h">Step 3 · 확대</div><div class="c"><div class="ico">🚀</div><h4>검증된 범위부터<br>단계적 확대</h4><ul><li>지연·채널배정·배송경로 제약 별도 검증</li><li>서비스·품질·순편익 동시 충족 범위 확대</li></ul><div class="ev">4개 → 8개 → 20개 매장</div></div></div>
+      <div class="cn-card last rise" style="--i:4"><div class="h">Step 3 · 확대</div><div class="c"><div class="ico">🚀</div><h4>검증된 범위부터<br>단계적 확대</h4><ul><li>지연·채널배정·배송경로 제약 별도 검증</li><li>효과가 불확실하면 관측 기간 연장</li></ul><div class="ev">8곳까지 확대 심의 후 20곳 순차 검토</div></div></div>
     </div>
-    <div class="cn-ban rise" style="--i:6"><p>기업이 우선 승인할 것은 제한된 품목·점포에서 기한정보를 발주와 연결하는 시범운영입니다.</p><b>“전면 시스템 교체”가 아니라 <em>“90일 운영 검증”</em>입니다.</b></div>
+    <div class="cn-ban rise" style="--i:6"><p>서비스와 품질을 지키고 추가 비용을 뺀 순편익이 확인된 품목부터 확대하겠습니다.</p><b>오늘 요청드리는 결정은 <em>4개 점포의 90일 시범운영 승인</em>입니다.</b></div>
   </div>
-  <footer class="src">※ 단일 SKU·매장 1곳·28일의 결정적 실험과 가상 투자 가정에 기반하며 실제 기업 도입의 확정 효과가 아님</footer>
+  <footer class="src">※ 28일 실험은 매장 한 곳의 샐러드 한 품목을 대상으로 했습니다. 투자 가정과 실제 도입 성과는 현장에서 검증해야 합니다.</footer>
 </section>
 
-<!-- 26. 보완 제안 -->
-<section class="slide" id="s-markdown" data-title="부진재고 마크다운">
+<!-- 26. 보완 제안 ① -->
+<section class="slide" id="s-promise" data-title="부록. 납품약속 관리와 단계별 시각">
   <header class="hd">
-    <span class="kick">보완 제안 · 부진재고 마크다운</span>
+    <span class="kick">보완 제안 ① · 납품약속 관리</span>
+    <h2>납품지연은 <em>단계별 시각</em>으로 원인과 책임을 가립니다</h2>
+    <p class="lead">28일 실험의 납품지연 상황에서 B와 C 모두 미충족 60개가 남았습니다. 발주 계산 밖에서 생기는 문제는 공급사·센터·운송을 잇는 납품약속으로 관리합니다.</p>
+  </header>
+  <div class="body">
+    <div class="panel pm-main">
+      <div class="pm-top"><b>지연이 시작된 단계</b><div class="seg" id="pmSeg" role="group" aria-label="지연이 시작된 단계"><button data-v="sup" aria-pressed="false">공급사 출고</button><button data-v="dc" aria-pressed="false">센터 입고·검수</button><button data-v="tr" aria-pressed="false">매장 운송</button></div></div>
+      <ol class="pm-flow" id="pmFlow">
+        <li><b>①</b><span>발주 확정</span><small></small></li>
+        <li><b>②</b><span>공급사 출고</span><small></small></li>
+        <li><b>③</b><span>센터 입고·검수</span><small></small></li>
+        <li><b>④</b><span>매장 도착·진열</span><small></small></li>
+      </ol>
+      <div class="pm-card" id="pmCard" aria-live="polite"></div>
+      <p class="pm-alert"><i aria-hidden="true">🔔</i><span>확약된 도착 예정일이 바뀌면 B가 부족한 날을 다시 계산하고 경보합니다.</span><small>12쪽 납품 지연 · 13쪽 자동확정 중단과 연결</small></p>
+    </div>
+    <div class="panel pm-side">
+      <h4>정건욱 제안을 매장 보충에 옮기면</h4>
+      <dl>
+        <div><dt>약속</dt><dd><b>동적 ATP</b>공급사와 센터가 확약한 납품 시각만 날짜별 재고 배정에 반영합니다.</dd></div>
+        <div><dt>추적</dt><dd><b>단계별 시각 기록</b>발주·출고·입고·도착 시각을 남겨 지연이 시작된 단계를 찾습니다.</dd></div>
+        <div><dt>합의</dt><dd><b>프로모션 전 S&amp;OP</b>월 단위로 행사·매입·용량 계획을 맞춥니다. B의 일자별 계산과는 별개입니다.</dd></div>
+      </dl>
+    </div>
+  </div>
+  <footer class="src">※ 단계·지표·조치는 정건욱의 제안을 신선식품 매장 보충에 옮긴 예시이며, 모의실험으로 검증한 효과가 아닙니다. 출처: 정건욱, 「이커머스 풀필먼트 SCM 구조 비교 및 고도화 전략 분석」 Ⅳ-1·Ⅳ-2</footer>
+</section>
+
+<!-- 27. 보완 제안 ② -->
+<section class="slide" id="s-markdown" data-title="부록. 부진재고 마크다운과 할인 손익">
+  <header class="hd">
+    <span class="kick">보완 제안 ② · 부진재고 마크다운</span>
     <h2>판매기한 안에 다 팔기 어려운 재고는 <em>단계적으로 할인합니다</em></h2>
     <p class="lead">판매가능기간을 잘못 추정했거나 수요가 급감하면, 남은 기간의 예상 판매량과 실제 재고를 다시 비교합니다.</p>
-    <button id="md-case" aria-haspopup="dialog"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 17h16M4 13V9m6 4V6m6 7V3"/></svg>기존 사례 <strong>55% → 45%</strong><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3l5 5-5 5"/></svg></button>
+    <button id="md-calc" aria-haspopup="dialog">할인 손익 비교</button>
+    <button id="md-case" aria-haspopup="dialog"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 17h16M4 13V9m6 4V6m6 7V3"/></svg>평균 할인율 <strong>55% → 45%</strong><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3l5 5-5 5"/></svg></button>
   </header>
   <div class="md-film">
     <div id="md-picture" role="img" aria-label="신선식품 진열부터 단계별 할인, 결제, 재진열까지 보여 주는 3D 매장 시연">
@@ -1302,8 +1758,8 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       <div id="md-shade"></div>
       <div id="md-final">
         <div>폐기를 줄이기 위한 보완 제안</div>
-        <h3>발주 후에도 남을 재고는<br><em>팔 수 있을 때 할인합니다</em></h3>
-        <p>박은비의 잔여 판매가능기간 기반 발주·재고관리에<br>신성훈의 부진재고 마크다운을 더하는 방안입니다.</p>
+        <h3>남은 판매기간에 맞춰 발주량을 정하고,<br><em>판매 속도에 따라 할인 시점을 결정합니다</em></h3>
+        <p>박은비의 잔여 판매가능기간 기반 발주·재고관리에<br>정건욱의 납품약속 관리와 신성훈의 부진재고 마크다운을 더하는 방안입니다.</p>
       </div>
     </div>
     <button class="md-expand" title="장면 크게 보기" aria-label="장면 크게 보기"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
@@ -1324,6 +1780,21 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   <div id="md-chapters" role="group" aria-label="시연 장면 선택"></div>
   <footer class="src">※ 신선식품 할인율과 완판은 시연 예시입니다. 품질 이상 또는 판매기한 경과 상품은 할인 대상에서 제외합니다.</footer>
   <div class="md-modal" hidden>
+ <div id="md-math" class="md-ref" hidden role="dialog" aria-modal="true" aria-labelledby="md-mathHead">
+  <button class="mathClose" aria-label="할인 손익 비교 닫기">×</button>
+  <span class="kick">추가 모의실험 · 샐러드 30개</span>
+  <h3 id="md-mathHead">할인 판매로 <em>샐러드 30개의 매입원가</em>를 회수할 수 있을까요?</h3>
+  <p>매입원가 2,000원, 정상가 3,000원으로 가정합니다. 정상가로 10개 판매한 뒤 남은 20개를 할인합니다.</p>
+  <div class="m-controls">
+   <div><label for="md-rate">남은 재고 할인율 <b id="md-rateOut"></b></label><input id="md-rate" type="range" min="10" max="90" step="5" value="30"></div>
+   <div><label for="md-sold">일부 판매 시 할인 판매량 <b id="md-soldOut"></b></label><input id="md-sold" type="range" min="0" max="19" value="12"></div>
+  </div>
+  <table><thead><tr><th>판매 시나리오</th><th>정상 판매</th><th>할인 판매</th><th>폐기</th><th>매출</th><th>할인액</th><th>판매 매출총이익</th><th>폐기 반영 손익</th></tr></thead><tbody id="md-rows"></tbody></table>
+  <div id="md-delta" aria-live="polite"></div>
+  <p class="m-small">판매 매출총이익은 매출에서 판매분의 매입원가를 뺀 금액입니다. 폐기 반영 손익에서는 폐기분의 매입원가도 차감합니다.<br>할인액은 정상가와의 차이로 매출에 이미 반영됩니다. 인건비와 폐기 처리비는 계산에서 제외했습니다.</p>
+  <footer class="src">※ 28일 발주 실험과 별도의 가상 조건입니다. 정상가로 10개만 팔린다고 가정하며, 할인율에 따른 판매량을 예측하지 않습니다.</footer>
+ </div>
+
     <div role="dialog" aria-modal="true" aria-labelledby="md-refhead" class="md-ref">
       <button id="md-close" aria-label="기존 사례 닫기">×</button>
       <span class="kick">기존 사례 · 대형마트의 부진재고 마크다운</span>
@@ -1340,17 +1811,17 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
         </div>
       </div>
       <p class="md-origin">진열도(POG)별 매출 분석 → 진열 제외 상품 자동 추출 → 단계별 가격 인하 → 매주 결과 점검</p>
-      <p class="md-idea"><b>신선식품 적용 제안</b>주차 대신 품목별 잔여 판매가능기간과 판매 속도를 기준으로 할인 시점을 정합니다. POS 판매 실적은 다음 발주에 반영합니다.</p>
+      <p class="md-idea"><b>신선식품 적용 제안</b>주차 대신 품목별 잔여 판매가능기간과 판매 속도를 기준으로 할인 시점을 정합니다. 정상가 판매와 할인 판매를 구분해 다음 수요예측에 반영합니다.</p>
       <footer class="src">출처 · 신성훈, 「부진재고 마크다운」 21쪽. 평균 할인율은 기존 사례의 수치로, 신선식품 모의실험 결과와 별개입니다.</footer>
     </div>
   </div>
 </section>
 
-<!-- 27. Q&A -->
+<!-- 28. Q&A -->
 <section class="slide" id="s-qa" data-title="예상 질문과 답변">
   <header class="hd">
-    <span class="kick">Q&amp;A · 예상 질문 17선</span>
-    <h2>질문을 누르면 <em>결론 → 근거 → 한계</em> 순으로 답변합니다</h2>
+    <span class="kick">Q&amp;A · 예상 질문 18선</span>
+    <h2><em>기한 반영과 보충주기</em>에 관한 주요 질문</h2>
   </header>
   <div class="body">
     <div class="qa-wrap">
@@ -1360,20 +1831,21 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   </div>
 </section>
 
-<!-- 28. 마무리 -->
+<!-- 29. 마무리 -->
 <section class="slide dark thanks" id="s-thanks" data-title="Thank you">
   <h1 class="rise">Thank you</h1>
-  <p class="rise" style="--i:1">박은비 · 정건욱 · 신성훈</p>
+  <p class="rise" style="--i:1"><span class="team-line"><b>박은비 <small>(202551017)</small></b><b>정건욱 <small>(202652004)</small></b><b>신성훈 <small>(202653003)</small></b></span></p>
   <div class="th-src rise" style="--i:2">
-    <b>주요 출처</b><br>
-    국가데이터처, 「2026년 10월 온라인쇼핑동향」(2026. 12. 1)<br>
-    PCFWC, Using Artificial Intelligence to Reduce Food Waste in Grocery Retail (2022)<br>
-    RELEX Solutions, Conad Nord Ovest 보도자료 (2025. 7 · 2025. 11)<br>
-    GS1 Australia / Woolworths, 2D barcodes case study (2022)<br>
-    컬리 기술 블로그 (2023. 1) · 컬리 Company Presentation 2Q24 (2024. 8)<br>
-    Haijema &amp; Minner (2019) · Bakker 외 (2012) · Shaabani (2022) · Lee 외 (1997)<br>
-    <b>자료의 범위</b><br>
-    공개 사례, 작성자의 가상 모의실험, 별도의 가상 투자 시나리오를 구분하여 사용하였습니다. 모의실험은 매장 1곳·포장 샐러드 1 SKU·28일의 결정적 계산이며 실제 기업의 내부 데이터나 현장 실측치가 아닙니다.
+    <div><b>공개 통계와 기업 사례</b><br>
+    <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791690" target="_blank" rel="noopener noreferrer">국가데이터처, 2026년 10월 온라인쇼핑동향</a><br>
+    <a href="https://foodwastepact.refed.org/uploads/pcfwc-case-study-ai-final.pdf" target="_blank" rel="noopener noreferrer">PCFWC, 식품 소매점의 AI 발주 사례 연구 (2022)</a><br>
+    RELEX, Conad Nord Ovest <a href="https://www.relexsolutions.com/it/news/conad-nord-ovest-riduce-gli-sprechi-nel-fresco-con-il-supporto-di-relex/" target="_blank" rel="noopener noreferrer">센터 보충 (2025. 7)</a> 및 <a href="https://www.relexsolutions.com/news/conad-nord-ovest-expands-collaboration-with-relex-to-optimize-store-level-promotional-forecasting/" target="_blank" rel="noopener noreferrer">행사 예측 (2025. 11)</a><br>
+    <a href="https://asset.gs1.org/v2/system/files/case-study-woolworths-gs1australia_2.pdf" target="_blank" rel="noopener noreferrer">GS1 Australia, Woolworths 2D 바코드 도입 사례 (2022)</a><br>
+    컬리 <a href="https://helloworld.kurly.com/blog/introduce_datascience_team/" target="_blank" rel="noopener noreferrer">기술 블로그 (2023. 1)</a> 및 <a href="https://ir.kurly.com/api/files/Kurly_Company-Presentation_Kor_2Q24-vS.pdf" target="_blank" rel="noopener noreferrer">2024년 2분기 기업설명자료</a></div>
+    <div><b>연구 문헌과 분석 범위</b><br>
+    <a href="https://research.wur.nl/en/publications/improved-ordering-of-perishables-the-value-of-stock-age-informati/" target="_blank" rel="noopener noreferrer">Haijema &amp; Minner (2019)</a>, <a href="https://research.rug.nl/files/134425024/Review_of_inventory_systems_with_deterioration_since_2001.pdf" target="_blank" rel="noopener noreferrer">Bakker 외 (2012)</a>, <a href="https://himolde.brage.unit.no/himolde-xmlui/bitstream/11250/3137996/2/Cristin-id_2026426_shaabani.pdf" target="_blank" rel="noopener noreferrer">Shaabani (2022)</a>, <a href="https://pubsonline.informs.org/doi/10.1287/mnsc.43.4.546" target="_blank" rel="noopener noreferrer">Lee 외 (1997)</a><br>
+    매장 한 곳의 샐러드 한 품목을 대상으로 28일간 발주 정책을 비교했습니다. 20개 점포 투자 시나리오와 할인 손익은 각각 별도 가정으로 계산했습니다.<br>
+    납품약속 관리는 정건욱의 「이커머스 풀필먼트 SCM 구조 비교 및 고도화 전략 분석」 Ⅳ장, 마크다운 사례는 신성훈의 「부진재고 마크다운」 21쪽 자료입니다.</div>
   </div>
   <button class="btn rise" style="--i:3" data-nav="first">↺ 처음으로</button>
 </section>
@@ -1645,6 +2117,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     go: function (n) {
       n = Math.max(0, Math.min(slides.length - 1, n | 0));
       if (n === cur) return;
+      $('#qaReturn').hidden=true;
       var prev = slides[cur], next = slides[n];
       if (prev) {
         prev.classList.remove('active');
@@ -1728,7 +2201,13 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.key === 'Escape') { closeToc(); return; }
     var tag = e.target && e.target.tagName;
-    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    if(toc.classList.contains('open') && !['t','T','ㅅ'].includes(e.key))return;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') {
+      if(e.target.type==='range' && (e.key==='PageDown'||e.key==='PageUp')){
+        e.target.blur();if(e.key==='PageDown')Deck.next();else Deck.prev();e.preventDefault();
+      }
+      return;
+    }
     switch (e.key) {
       case 'ArrowRight': case 'PageDown': Deck.next(); e.preventDefault(); break;
       case 'ArrowLeft': case 'PageUp': Deck.prev(); e.preventDefault(); break;
@@ -1745,7 +2224,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   /* 터치 스와이프 */
   var tx = null, ty = null, stage = $('#stage');
   stage.addEventListener('touchstart', function (e) {
-    if (e.target.closest('input,button,.qa-list')) { tx = null; return; }
+    if (e.target.closest('input,button,.qa-list,.md-modal,[role=button]')) { tx = null; return; }
     tx = e.touches[0].clientX; ty = e.touches[0].clientY;
   }, { passive: true });
   stage.addEventListener('touchend', function (e) {
@@ -1777,7 +2256,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 
   function segBind(seg, fn) {
     seg.addEventListener('click', function (e) {
-      var b = e.target.closest('button'); if (!b || !seg.contains(b)) return;
+      var b = e.target.closest('button'); if (!b || b.disabled || !seg.contains(b)) return;
       $$('button', seg).forEach(function (x) { x.classList.toggle('on', x === b); });
       fn(b.getAttribute('data-v'), b);
     });
@@ -1872,58 +2351,63 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       peekBtn.textContent = on ? '🙈 라벨 가리기' : '🔍 기한 라벨 확인';
     }
     peekBtn.addEventListener('click', function () { peek(!boxes.classList.contains('peek')); });
-    range.addEventListener('input', function () { qEl.textContent = range.value; });
-
+    var quick = $$('#gmQuick button');
+    function active(q) {
+      quick.forEach(function (btn) { btn.setAttribute('aria-pressed', String(+btn.dataset.gm === q)); });
+    }
     function blank() {
-      T.clear(); daysEl.innerHTML = '';
-      for (var d = 0; d < 4; d++) daysEl.appendChild(h('div', 'gm-day', '<h5>D' + d + '</h5><dl><dt>판매 전 재고</dt><dd>–</dd><dt>판매</dt><dd>–</dd><dt>품절</dt><dd>–</dd><dt>폐기</dt><dd>–</dd><dt>마감 재고</dt><dd>–</dd></dl>'));
+      T.clear(); daysEl.innerHTML = ''; active(null);
+      for (var d = 0; d < 4; d++) daysEl.appendChild(h('div', 'gm-day', '<h5>D' + d + '</h5><dl><dt>판매 전 재고</dt><dd>–</dd><dt>판매</dt><dd>–</dd><dt>미충족</dt><dd>–</dd><dt>폐기</dt><dd>–</dd><dt>마감 재고</dt><dd>–</dd></dl>'));
       ver.className = 'gm-verdict idle';
-      ver.innerHTML = '<i>🤔</i><span>발주량을 정하고 [발주 확정]을 누르면 D0~D3의 결과가 순서대로 나타납니다.</span>';
+      ver.innerHTML = '<span><strong>수량을 정하고 ‘발주 확정’을 누르세요.</strong>‘바로 비교’에서 수량을 선택하면 4일간의 결과를 즉시 볼 수 있습니다.</span>';
     }
-    function run(q) {
+    range.addEventListener('input', function () { qEl.textContent = range.value; blank(); });
+    function run(q, instant) {
+      // D0 외의 모든 발주일에는 기한을 반영하는 정책 B를 그대로 사용한다.
+      T.clear(); range.value = String(q); qEl.textContent = range.value; q = +range.value; active(q);
       var days = F.simulate('B', F.scenarioConfig('normal', { days: 6, forceOrders: { 0: q } })).days.slice(0, 4);
-      T.clear(); daysEl.innerHTML = '';
-      var unmet = 0, waste = 0;
+      var d2 = days[2], d3 = days[3], cls = '', msg, heading = 'D0 발주 ' + q + '개 확정';
+      daysEl.innerHTML = '';
+      ver.className = 'gm-verdict idle';
+      ver.innerHTML = '<span><strong>' + heading + '</strong>날짜별 판매와 남은 재고를 확인합니다.</span>';
+      function show(ms, fn) { if (instant || CAP) fn(); else T.after(ms, fn); }
       days.forEach(function (r, idx) {
-        unmet += r.unmet; waste += r.waste;
-        var rq = r.receipts.reduce(function (s, x) { return s + x.qty; }, 0), tag = [];
-        if (rq > 0) tag.push('입고 ' + rq);
-        if (r.review) tag.push('발주 ' + r.order);
-        var cls = 'gm-day' + (r.unmet > 0 ? ' bad' : (idx > 0 && r.waste > 0 ? ' warn' : ''));
-        var card = h('div', cls, '<h5>D' + r.day + '<small>' + tag.join(' · ') + '</small></h5><dl>' +
+        var rq = r.receipts.reduce(function (s, x) { return s + x.qty; }, 0);
+        var tag = r.review ? (idx === 2 ? '자동 발주 ' : '발주 ') + r.order : '입고 ' + rq;
+        var card = h('div', 'gm-day wait' + (r.unmet ? ' bad' : r.waste ? ' warn' : ''), '<h5>D' + r.day + '<small>' + tag + '</small></h5><dl>' +
           '<dt>판매 전 재고</dt><dd>' + r.start + '</dd><dt>판매</dt><dd>' + r.sales + '</dd>' +
-          '<dt>품절</dt><dd class="' + (r.unmet > 0 ? 'r' : '') + '">' + r.unmet + '</dd>' +
-          '<dt>폐기</dt><dd class="' + (idx > 0 && r.waste > 0 ? 'r' : '') + '">' + r.waste + '</dd><dt>마감 재고</dt><dd>' + r.end + '</dd></dl>');
+          '<dt>미충족</dt><dd class="' + (r.unmet > 0 ? 'r' : '') + '">' + r.unmet + '</dd>' +
+          '<dt>폐기</dt><dd class="' + (r.waste > 0 ? 'r' : '') + '">' + r.waste + '</dd><dt>마감 재고</dt><dd>' + r.end + '</dd></dl>');
         daysEl.appendChild(card);
-        T.after(150 + idx * 450, function () { card.classList.add('on'); });
+        show(110 + idx * 420, function () { card.classList.remove('wait'); card.classList.add('on'); });
       });
-      var extra = waste - days[0].waste, e1 = days[1].end, e2 = days[2].end, cls, ic, msg;
-      if (unmet > 0) {
-        cls = 'bad'; ic = '😢';
-        msg = 'D2에 <b>' + unmet + '개 품절</b>이 발생하였습니다. 장부 재고 120개 중 70개는 오늘 만료되어 D1 이후에는 50개만 사용할 수 있습니다.';
-      } else if (extra > 0) {
-        cls = 'warn'; ic = '🗑️';
-        msg = '품절은 없으나 D3에 <b>' + extra + '개가 추가 폐기</b>되었습니다. 과잉 발주분은 판매기한 3일 안에 소진되지 못하였습니다.';
-      } else if (q === 40) {
-        cls = ''; ic = '🏆';
-        msg = '<b>품절 0개</b>, D2 마감 재고 ' + e2 + '개로 완충재고까지 확보하였습니다. 기한 반영 정책 B의 추천량(부족 30 + 완충 10)과 같습니다.';
-      } else if (e2 < 10) {
-        cls = 'warn'; ic = '😅';
-        msg = '품절은 없으나 D2 마감 재고가 ' + e2 + '개로 <b>완충재고 10개</b>를 확보하지 못하였습니다. 기한 반영 정책 B의 추천량은 40개입니다.';
+      if (d2.unmet) {
+        cls = 'bad';
+        msg = 'D2에는 재고가 ' + d2.start + '개뿐이어서 <b>수요 ' + d2.unmet + '개를 채우지 못합니다.</b> D2에 자동 발주한 ' + d2.order + '개는 D3 아침에 도착합니다.';
+      } else if (d3.waste) {
+        cls = 'warn';
+        msg = 'D2 수요를 모두 채우지만 D3에 <b>' + d3.waste + '개를 더 폐기</b>합니다. 오늘 주문한 상품은 D3까지만 팔 수 있습니다.';
+      } else if (d2.end === 10) {
+        msg = 'D2 수요 40개를 모두 채우고 <b>완충재고 한 상자(10개)</b>를 남깁니다. 정책 B의 추천량과 같습니다.';
+      } else if (d2.end < 10) {
+        cls = 'warn';
+        msg = 'D2 수요 40개를 모두 채우지만 <b>마감 재고가 0개</b>입니다. 완충재고 목표를 맞추려면 한 상자(10개)가 더 필요합니다.';
       } else {
-        cls = 'warn'; ic = '📦';
-        msg = '품절과 추가 폐기는 없으나 D1 마감 재고가 ' + e1 + '개로 정책 B(50개)보다 <b>' + (e1 - 50) + '개 많습니다</b>. 정책 B의 추천량은 40개입니다.';
+        cls = 'warn';
+        msg = 'D2 수요를 모두 채우고 ' + d2.end + '개가 남습니다. 완충재고 목표보다 <b>' + (d2.end - 10) + '개 많습니다.</b> D3까지 추가 폐기는 없습니다.';
       }
-      T.after(150 + 4 * 450, function () {
+      show(1710, function () {
         ver.className = 'gm-verdict ' + cls;
-        ver.innerHTML = '<i>' + ic + '</i><span>' + msg + '</span>';
+        ver.innerHTML = '<span><strong>' + heading + '　 D0 폐기 ' + days[0].waste + '개</strong>' + msg + '</span>';
       });
     }
+    quick.forEach(function (btn) { btn.addEventListener('click', function () { run(+btn.dataset.gm, true); }); });
     $('#gmGo').addEventListener('click', function () { run(+range.value); });
-    $('#gmReset').addEventListener('click', function () { range.value = 10; qEl.textContent = '10'; peek(false); blank(); });
-    blank();
-    Deck.on('s-game', { leave: function () { T.clear(); } });
-    Lab.game = function (q, pk) { range.value = q; qEl.textContent = String(q); peek(!!pk); run(q); };
+    function reset() { range.value = '10'; qEl.textContent = '10'; peek(false); blank(); }
+    $('#gmReset').addEventListener('click', reset);
+    reset();
+    Deck.on('s-game', { leave: function () { T.clear(); }, enter: function () { if (!CAP) reset(); } });
+    Lab.game = function (q, pk) { peek(!!pk); run(q, true); };
   })();
 
   /* ---------- 120개의 진실 ---------- */
@@ -1936,12 +2420,44 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       for (var j = 0; j < 4; j++) { var sl = h('div', 'st-slot' + (zi === 2 && j > 0 ? ' e' : '')); sl.style.left = (8 + j * 50) + 'px'; z.appendChild(sl); }
     });
     for (i = 0; i < 12; i++) { var b = h('div', 'st-box ' + (i < 7 ? 'n' : 'f') + (i >= 4 && i < 7 ? ' w' : '')); stage.appendChild(b); boxes.push(b); }
+    var title = $('#stTitle'), button = $('#stPlay'), playing = false, reveal = new U.Timers();
     var TXT = {
-      1: '<b>① 장부 재고</b> — 매장 재고는 120개입니다. 3일 수요 120개에 완충 10개를 더한 목표 130개와 비교하면 10개만 부족해 보입니다.',
-      2: '<b>② 기한 확인</b> — 120개 중 70개는 D0 종료 시, 50개는 D3 종료 시 만료됩니다. 수량은 같아도 사용할 수 있는 시간이 다릅니다.',
-      3: '<b>③ 일자별 배정</b> — D0 수요 40개를 먼저 배정하면 임박 재고 70개 중 30개는 이후에 사용할 수 없습니다. 유효 공급량은 40 + 50 = 90개입니다.',
-      4: '<b>④ 발주량 비교</b> — 같은 재고를 보고도 발주량이 30개 달라집니다. 추가 발주 30개는 D0 폐기를 줄이는 것이 아니라 D2 결품을 예방합니다.'
+      1: '사흘 수요 120개에 완충재고 한 상자(10개)를 더하면 목표는 <b>130개</b>입니다.',
+      2: '오늘 판매기한이 끝나는 샐러드는 <b>70개</b>입니다. 이 중 40개를 팔면 몇 개를 폐기할까요?',
+      3: '오늘 남은 30개는 폐기합니다. 나머지 50개 중 내일 40개를 팔고 나면 <b>모레 팔 수 있는 수량은 10개</b>입니다.',
+      4: '수량만 보는 A는 10개를 주문합니다. 기한을 반영한 B는 <b>부족한 30개에 완충용 10개</b>를 더해 40개를 주문합니다.'
     };
+    function count(title, value, items) {
+      var html = '<div class="st-count"><span>' + title + '</span><b>' + value + '개</b></div><div class="st-units" aria-hidden="true">';
+      items.forEach(function (a) { for (var n = 0; n < a[1]; n++) html += '<i class="' + a[0] + '"></i>'; });
+      return html + '</div>';
+    }
+    function illustrate(s) {
+      var result;
+      if (s === 1) {
+        result = count('매장 재고', 120, [['',12]]) + count('사흘 수요와 완충재고',130,[['sale',12],['reserve',1]]) +
+          '<p>수량만 보는 정책 A는 목표 130개에서 장부 재고 120개를 빼고 <b>10개</b>를 주문합니다.</p>';
+      } else if (s === 2) {
+        result = count('오늘(D0)까지 판매 가능',70,[['old',7]]) + count('D3까지 판매 가능',50,[['good',5]]) +
+          '<p>오늘 수요는 네 상자입니다. 기한이 더 짧은 일곱 상자부터 배정합니다.</p>';
+      } else if (s === 3) {
+        result = count('사흘 동안 기존 재고에서 판매',90,[['sale',9]]) + count('수요 부족분',30,[['gap',3]]) +
+          '<p>오늘 발주한 상품은 내일 아침에 도착합니다. 모레 부족분은 보충할 수 있지만 오늘 폐기할 세 상자는 그대로입니다.</p>';
+      } else {
+        var rows = '';
+        [10,30,40].forEach(function (q, i) {
+          var d = F.simulate('B', F.scenarioConfig('normal', {days:6, forceOrders:{0:q}})).days[2], boxes = '';
+          for (var j = 0; j < 4; j++) boxes += '<i class="' + (j * 10 < d.sales ? 'sale' : 'gap') + '"></i>';
+          boxes += '<i class="' + (d.end ? 'reserve' : 'none') + '"></i>';
+          rows += '<tr class="' + (i === 2 ? 'best' : '') + '"><th scope="row">' + q + '개' + [' (A)', '', ' (B)'][i] +
+            '</th><td><span class="st-minibox" aria-label="판매 ' + d.sales + '개">' + boxes + '</span></td><td class="' +
+            (d.unmet ? 'loss' : '') + '">' + d.unmet + '개</td><td class="' + (d.end ? 'surplus' : '') + '">' + d.end + '개</td></tr>';
+        });
+        return '<h4>오늘 발주량에 따른 모레(D2) 결과</h4><table class="st-matrix"><thead><tr><th>D0 발주</th><th style="text-align:left">수요 4상자 + 완충 1상자</th><th>미충족</th><th>마감 재고</th></tr></thead><tbody>' + rows + '</tbody></table>' +
+          '<div class="st-legend"><span><i class="sale"></i>판매</span><span><i class="gap"></i>미충족</span><span><i class="reserve"></i>완충재고</span>한 칸은 10개</div>';
+      }
+      return '<div class="st-step-fig">' + result + '</div>';
+    }
     function set(s) {
       step = s;
       stage.className = 'panel st-stage s' + s;
@@ -1956,38 +2472,63 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
         b.innerHTML = s >= 2 ? (k < 7 ? 'D0<br>만료' : 'D3<br>만료') : '';
       });
       zones.forEach(function (z, zi) { $('p', z).textContent = s >= 3 ? ZT[zi] : ''; });
-      cap.innerHTML = s === 1 ? '매장 재고 120개<small>상자 1개 = 10개</small>' : (s === 2 ? '기한별 재고 구성<small>빨강 = 오늘 만료</small>' : '기존 재고의 일자별 배정<small>기한이 빠른 재고부터 사용</small>');
-      $$('button', steps).forEach(function (x) { x.classList.toggle('on', +x.getAttribute('data-s') === s); });
-      text.innerHTML = TXT[s];
-      cmp.classList.toggle('on', s === 4);
+      cap.innerHTML = (s === 1 ? '매장 재고 120개' : s === 2 ? '기한별 재고 구성' : '기존 재고의 일자별 배정') + '<small>상자 1개 = 샐러드 10개</small>';
+      $$('button', steps).forEach(function (x) {
+        var hit = +x.getAttribute('data-s') === s;
+        x.classList.toggle('on', hit); x.setAttribute('aria-pressed', String(hit));
+      });
+      $('#stNext').textContent = ['','기한 확인하기 ▶','날짜별로 배정하기 ▶','발주량 비교하기 ▶','↻ 처음부터 보기'][s];
+      reveal.clear();
+      title.innerHTML = '지금 있는 샐러드 120개 중 <em>사흘 동안 몇 개</em>를 팔 수 있을까요?';
+      function render() {
+        text.innerHTML = '<span>' + TXT[s] + '</span>';
+        cmp.classList.toggle('on', s === 4);
+        cmp.innerHTML = illustrate(s);
+        if (s >= 3) {
+          title.innerHTML = '기존 재고 120개 중 사흘 동안 팔 수 있는 수량은 <em>90개</em>입니다';
+          $('#stNeed').textContent = s === 3 ? 'D2 수요 40개 중 10개만 충족' : '부족 30개 + 완충 10개';
+          $('#stNeedQ').textContent = s === 3 ? '세 상자(30개) 부족' : '정책 B 발주량 40개';
+          stage.classList.add('resolved');
+        }
+      }
+      if (s === 3 && !CAP && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        text.innerHTML = '<span>오늘 판매기한이 끝나는 상자부터 배정합니다.</span>';
+        cmp.innerHTML = illustrate(2);
+        reveal.after(820, render);
+      } else render();
     }
-    steps.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; T.clear(); set(+b.getAttribute('data-s')); });
-    $('#stNext').addEventListener('click', function () { T.clear(); set(step >= 4 ? 1 : step + 1); });
-    $('#stPlay').addEventListener('click', function () {
-      T.clear(); set(1);
-      [2, 3, 4].forEach(function (s, k) { T.after(1700 * (k + 1), function () { set(s); }); });
+    function stop() {
+      T.clear(); playing = false; button.textContent = '▶ 자동 재생'; button.setAttribute('aria-pressed','false');
+    }
+    steps.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; stop(); set(+b.getAttribute('data-s')); });
+    $('#stNext').addEventListener('click', function () { stop(); set(step >= 4 ? 1 : step + 1); });
+    button.addEventListener('click', function () {
+      if (playing) { stop(); return; }
+      stop(); playing = true; button.textContent = 'Ⅱ 재생 멈춤'; button.setAttribute('aria-pressed','true');
+      set(1);
+      [2,3,4].forEach(function (s,k) { T.after([3000,6200,10600][k], function () { set(s); if (s === 4) stop(); }); });
     });
     set(1);
-    Deck.on('s-stock', { enter: function () { if (!CAP) set(1); }, leave: function () { T.clear(); } });
-    Lab.stock = function (s) { T.clear(); set(s); };
+    Deck.on('s-stock', { enter: function () { if (!CAP) set(1); }, leave: function () { stop(); reveal.clear(); } });
+    Lab.stock = function (s) { stop(); set(s); };
   })();
 
   /* ---------- AS-IS 문제 발생 구조 ---------- */
   (function () {
     var C = [
-      { n: 1, node: 0, t: '예측 갱신 지연·행사정보 누락', e: '감소한 수요에 발주 지속', r: '폐기 및 할인 손실 증가', f: '예측편향 감시·행사 종료 반영' },
-      { n: 2, node: 1, t: '총수량 중심 재고인식', e: '미래 판매 불가능 재고도 차감', r: '임박 폐기와 이후 결품 병존', f: '로트별 일자 배정' },
-      { n: 3, node: 1, t: '로트·기한 누락·품질상태 미연계', e: '적격 재고 과대 표시', r: '잘못된 주문 약속·회수·재작업', f: '데이터 검증·보류 동기화' },
-      { n: 4, node: 3, t: '납품 ETA 변경 미반영', e: '필요일에 재고 미도착', r: '미충족·긴급조달·잔여기간 부족', f: 'ETA 재계산·지연 예외' },
-      { n: 5, node: 2, t: '부서별 성과·수정권한 분리', e: '추천발주 수정 이유 확인 불가', r: '반복 과잉발주·책임 공백', f: '공동 KPI·승인 로그' },
-      { n: 6, node: 2, t: '빈도 확대 비용 미집계', e: '배송·입고 작업 증가', r: '폐기절감보다 큰 비용 발생 가능', f: '증분 총비용 비교' }
+      { n: 1, node: 0, t: '행사 종료 정보 누락', e: '행사가 끝나도 이전과 같은 수량을 발주', r: '폐기와 할인 손실 증가', f: '행사 종료일에 맞춰 수요 예측 갱신' },
+      { n: 2, node: 1, t: '총수량만 보고 발주', e: '오늘 팔고 남을 30개를 모레 수요에 잘못 배정', r: '오늘 30개를 폐기하고 모레 20개가 부족', f: '기한에 맞춰 재고를 배정하고 오늘 40개 발주' },
+      { n: 3, node: 1, t: '기한 또는 품질 정보 누락', e: '검사 중인 상품도 판매 가능 수량에 포함', r: '주문 취소나 재작업 발생', f: '로트별 기한을 확인하고 보류 상품은 제외' },
+      { n: 4, node: 3, t: '입고 예정일 변경 누락', e: '제때 도착하지 못하는 물량도 가용 재고에 포함', r: '품절이 생기거나 긴급 조달비가 증가', f: '입고 예정일을 갱신하고 대체 공급처 확인' },
+      { n: 5, node: 2, t: '발주량 수정 이력 누락', e: '추천량을 바꾼 이유를 확인하기 어려움', r: '과잉 발주가 반복될 위험', f: '부서별 목표를 맞추고 수정 사유와 승인자 기록' },
+      { n: 6, node: 2, t: '추가 발주 비용 누락', e: '발주를 자주 하면서 배송과 입고 작업이 증가', r: '추가 비용이 폐기 절감액을 초과할 위험', f: '발주 주기별로 추가 비용과 절감액 비교' }
     ];
     var chips = $('#asChips'), nodes = $$('#asNodes .as-node'), det = $('#asDetail'), T = new U.Timers(), btns = {}, curN = 1, k;
     for (k = 0; k < 5; k++) {
       var col = h('div');
       C.filter(function (c) { return c.node === k; }).forEach(function (c) {
         var b = h('button', 'as-c', '<b>' + c.n + '</b><span>' + c.t + '</span>');
-        b.addEventListener('click', function () { T.clear(); pick(c.n, true); });
+        b.addEventListener('click', function () { stopCycle(); pick(c.n, true); });
         col.appendChild(b); btns[c.n] = b;
       });
       if (k === 4) { col.appendChild(h('div', 'as-res', '🗑️ 임박 재고 폐기')); col.appendChild(h('div', 'as-res', '😢 이후 결품·긴급조달')); }
@@ -1996,17 +2537,26 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     function pick(n, anim) {
       curN = n;
       var c = C[n - 1];
-      Object.keys(btns).forEach(function (x) { btns[x].classList.toggle('on', +x === n); });
+      Object.keys(btns).forEach(function (x) { btns[x].classList.toggle('on', +x === n); btns[x].setAttribute('aria-pressed',String(+x === n)); });
       nodes.forEach(function (nd, i) { nd.classList.toggle('hot', i === c.node); });
       $('#asE').textContent = c.e; $('#asR').textContent = c.r; $('#asF').textContent = c.f;
       if (anim && !CAP) { det.classList.remove('sw'); void det.offsetWidth; det.classList.add('sw'); }
     }
+    var play = $('#asPlay'), cycling = false;
+    function stopCycle() {
+      T.clear(); cycling = false; play.setAttribute('aria-pressed', 'false'); play.textContent = '▶ 자동 재생';
+    }
+    play.addEventListener('click', function () {
+      if (cycling) { stopCycle(); return; }
+      cycling = true; play.setAttribute('aria-pressed', 'true'); play.textContent = 'Ⅱ 재생 멈춤';
+      T.every(6000, function () { pick(curN % C.length + 1, true); });
+    });
     pick(2, false);
     Deck.on('s-asis', {
-      enter: function () { T.clear(); T.every(2600, function () { pick(curN % 6 + 1, true); }); },
-      leave: function () { T.clear(); }
+      enter: function () { stopCycle(); if (!CAP) pick(2, false); },
+      leave: stopCycle
     });
-    Lab.asis = function (n) { T.clear(); pick(n, false); };
+    Lab.asis = function (n) { stopCycle(); pick(n, false); };
   })();
 
   /* ---------- 사례 카드 ---------- */
@@ -2015,7 +2565,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       { ic: '🏬', c: '이탈리아 · 소매 협동조합', n: '[Conad Nord Ovest]', a: '수요예측과 센터 보충 연결, 17개 센터·15,000개 초과 SKU 지원', pre: '', v: 33, dec: 0, suf: '%', l: '재고보유형 신선상품 폐기 감소 (2025년 1분기)', s: 'RELEX Solutions, 2025', lim: '공급사 발표 수치이며 비교 산식·투자비·다른 개선의 기여 비공개', imp: '예측을 실제 보충에 연결하고 추천량·실행량·비용을 함께 검증' },
       { ic: '🤖', c: '미국 · 식품 소매체인 2곳', n: '[PCFWC]', a: 'AI 발주 솔루션 실증, 1,300개 초과 매장 참여', pre: '', v: 14.8, dec: 1, suf: '%', l: '매장당 평균 폐기 감소', s: 'PCFWC, 2022', lim: '체인별 기간(18개월·8주)·대상이 달라 단일 통제실험으로 보기 어려움', imp: '데이터 책임자, 발주 수정권한, 수정 사유 기록을 함께 설계' },
       { ic: '🏷️', c: '호주 · 식품 소매기업', n: '[Woolworths]', a: '2D 바코드로 상품·로트·소비기한 정보 연결, 육류·가금류부터 적용', pre: '최대 ', v: 40, dec: 0, suf: '%', l: '완전 전환 상품의 폐기 감소', s: 'GS1 Australia, 2022', lim: '전사 평균이 아닌 완전 전환 상품의 최대값', imp: '입고 시 기한을 포착하고 품질상태와 결합하여 판매 적격성 판단' },
-      { ic: '📈', c: '한국 · 온라인 식품 유통', n: '[컬리]', a: 'D+30·D+7·D+1·당일 시간지평별 수요예측, 발주·인력·부자재 준비에 활용', pre: '', v: 0.5, dec: 1, suf: '% 내외', l: 'GMV 대비 폐기율 (감소율 아님)', s: '컬리 Company Presentation, 2Q24', lim: '매입원가 대비 폐기율·감소율과 다르며 알고리즘별 효과 미확인', imp: '발주뿐 아니라 입고·작업·자재 계획까지 같은 예측정보 공유' }
+      { ic: '📈', c: '한국 · 온라인 식품 유통', n: '[컬리]', a: 'D+30·D+7·D+1·당일 시간지평별 수요예측, 발주·인력·부자재 준비에 활용', pre: '', v: 0.5, dec: 1, suf: '% 내외', l: '총거래액(GMV) 대비 폐기율', s: '컬리 Company Presentation, 2Q24', lim: '매입원가 대비 폐기율·감소율과 다르며 알고리즘별 효과 미확인', imp: '발주뿐 아니라 입고·작업·자재 계획까지 같은 예측정보 공유' }
     ];
     var grid = $('#csGrid'), nums = [], tw = [];
     CS.forEach(function (d) {
@@ -2039,7 +2589,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   (function () {
     var TB = [
       ['📦', '재고 정의', '현 시점의 총수량', '수요 발생·고객 도착 시점에 적격한 공급량'],
-      ['🧮', '발주 계산', '목표재고 − 현재수량 − 입고예정량', '일자별 배정 후 부족량 + 말기 완충부족'],
+      ['🧮', '발주 계산', '목표재고 − 보유수량 − 입고예정량', '새 주문이 도착한 뒤의 부족량 + 완충재고 부족분'],
       ['⏰', '기한 사용', '현장 출고 시 FEFO에 활용', '발주·주문약속·피킹의 공통 조건에 활용'],
       ['🚚', '납품 지연', '입고 부족 이후 대응', '변경 ETA로 적격성·부족일 재계산'],
       ['🔁', '주기 결정', '품목 공통의 정기 발주', '폐기위험·서비스·증분비용별 차등'],
@@ -2061,14 +2611,41 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   })();
 
   /* ---------- 시스템 연계 ---------- */
-  (function () {
-    var steps = $$('#syMod .sy-step'), T = new U.Timers(), idx = -1;
-    function light(i) { idx = i; steps.forEach(function (s, k) { s.classList.toggle('on', k === i); }); }
-    Deck.on('s-sys', {
-      enter: function () { T.clear(); light(0); T.every(1000, function () { light((idx + 1) % steps.length); }); },
-      leave: function () { T.clear(); }
+  (function(){
+    const steps=$$('#syMod .sy-step'), panel=$('#s-sys .sy-wrap'),msg=$('#sysStatus'),auto=$('#sysAuto');
+    const normal=steps.map(e=>e.innerHTML);
+    const explain=['원천 시스템에서 같은 상품과 매장, 로트의 수량과 기한을 확인합니다.',
+     '품질보류 상품은 제외하고, 고객이 받을 때 판매 가능한 로트를 남깁니다.',
+     '먼저 만료되는 상품부터 날짜별 예상 수요에 배정합니다.',
+     '입고 후 부족할 수량과 완충재고 부족분을 더하고 포장 단위로 올립니다.',
+     '담당자가 추천량과 변경 사유를 확인한 뒤 승인한 수량만 ERP로 보냅니다.'];
+    let k=0,timer=null,blocked=false;
+    function stop(){clearInterval(timer);timer=null;auto.textContent='자동 재생';panel.classList.add('paused')}
+    function show(i){
+      k=i;steps.forEach((e,j)=>{e.classList.toggle('on',i===j);e.setAttribute('aria-pressed',i===j)});
+      msg.textContent=blocked?'자동 발주를 멈춥니다. 물류 담당자가 라벨과 원장을 대조하고 기한을 정정한 뒤 재검증합니다.':explain[k];
+    }
+    function play(){
+      if(timer){stop();return}
+      if(k===4)show(0);
+      panel.classList.remove('paused');auto.textContent='일시정지';
+      timer=setInterval(()=>{show(k+1);if(k===4)stop()},2700);
+    }
+    function choose(mode){
+      stop();blocked=mode==='missing';panel.classList.toggle('stopped',blocked);
+      U.segSet($('#sysMode'),mode);
+      steps[0].innerHTML=blocked?'<b>!</b><span>기한 정보 누락</span><small>해당 로트의 추천 중단</small>':normal[0];
+      steps.forEach(e=>{e.tabIndex=blocked?-1:0;e.setAttribute('aria-disabled',blocked)});
+      auto.disabled=blocked;show(0);
+    }
+    steps.forEach((e,i)=>{
+      e.setAttribute('role','button');
+      e.onclick=()=>{if(!blocked){stop();show(i)}};
+      e.onkeydown=ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();ev.stopPropagation();e.click()}};
     });
-    Lab.sys = function (i) { T.clear(); light(i); };
+    U.segBind($('#sysMode'),choose);auto.onclick=play;
+    Deck.on('s-sys',{enter:()=>choose('ok'),leave:stop});
+    Lab.sys=i=>{choose('ok');show(i)};
   })();
 
   /* ---------- 모의실험 설계 ---------- */
@@ -2076,7 +2653,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     var SC = [
       ['정상수요', '28일 내내 실제 수요 40개/일', 'normal'],
       ['수요감소', 'D7~D13 실제 수요 20개/일 (예측은 40개 유지)', 'drop'],
-      ['납품지연', 'D6·D20 발주분 입고 1일 지연 (빨강 = 미입고 발생일)', 'delay']
+      ['납품지연', 'D6, D20 발주분이 하루 늦게 도착합니다. 빨강은 입고가 밀린 D7, D21입니다.', 'delay']
     ];
     var wrap = $('#dsScn'), bars = [];
     SC.forEach(function (s) {
@@ -2089,7 +2666,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       wrap.appendChild(card);
     });
     var cond = $('#dsCond');
-    ['매장 1곳 · 포장 샐러드 1 SKU', '28일 (D0~D27)', '초기재고 120개 = D0 만료 70 + D3 만료 50', '일별 예측 40개', '완충재고 10개', '10개 단위 발주', '리드타임 1일', '신규 로트 3일간 판매', '결품 수요는 소실', 'FEFO 판매']
+    ['매장 1곳 · 포장 샐러드 1 SKU', '28일 (D0~D27)', '초기재고 120개 = D0 만료 70 + D3 만료 50', '일별 예측 40개', '완충재고 10개', '10개 단위 발주', '발주 다음 날 입고', '신규 로트 판매기간은 정상 입고 시 3일, 하루 지연 시 2일', '미충족 수요는 이월하지 않음', '모든 정책에서 기한이 빠른 순으로 판매']
       .forEach(function (t) { cond.appendChild(h('span', 'chip gray', t)); });
     function play() {
       bars.forEach(function (b) { b.el.style.height = '0%'; });
@@ -2104,7 +2681,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     var KEYS = ['A', 'B', 'C'];
     var POL = { A: ['수량 중심 · 2일 주기', '현행 방식'], B: ['기한 반영 · 2일 주기', '기본체계 제안'], C: ['기한 반영 · 1일 주기', '선택 적용 제안'] };
     var SCN = { normal: '정상수요 시나리오', drop: '수요감소 시나리오', delay: '납품지연 시나리오' };
-    var sim = { scn: 'normal', day: 0, ph: 0, playing: false, speed: 1, timer: null, cache: {} };
+    var sim = { scn: 'normal', day: 0, ph: 0, playing: false, speed: 1, timer: null, cache: {}, pauseEvents: true };
     var board = $('#simBoard'), lanes = {}, tl = $('#simTl'), cells = [], phs = $$('#simPh span'), range = $('#simRange'), playBtn = $('#simPlay');
 
     function runs() { return sim.cache[sim.scn] || (sim.cache[sim.scn] = F.runAll(sim.scn, null, KEYS)); }
@@ -2119,7 +2696,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       lanes[k] = el;
     });
     for (var t = 0; t < 28; t++) (function (d) {
-      var c = h('i'); c.title = 'D' + d;
+      var c = h('i'); c.title = 'D' + d + ' 마감'; c.setAttribute('aria-hidden', 'true');
       c.addEventListener('click', function () { stop(); sim.day = d; sim.ph = 3; render(); });
       tl.appendChild(c); cells.push(c);
     })(t);
@@ -2161,22 +2738,24 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       $('.ln-boxes', el).innerHTML = html;
       $('.ln-shelf .cap1', el).innerHTML = '재고 <b>' + stock + '</b>개' + (todayExp > 0 ? '<s>오늘 만료 ' + todayExp + '개</s>' : '');
 
-      /* 고객 */
-      var cust = $('.ln-cust', el), faces = '', n = rec.demand / 10, okN = rec.sales / 10, i2;
-      for (i2 = 0; i2 < n; i2++) {
-        if (ph < 2) faces += '<span>🙂</span>';
-        else if (i2 < okN) faces += '<span class="ok' + (ph === 2 ? ' a' : '') + '">😋</span>';
-        else faces += '<span class="no' + (ph === 2 ? ' a' : '') + '">😢</span>';
+
+      /* 실제 수요는 판매 단계부터 확인할 수 있다. */
+      var cust = $('.ln-cust', el), faces = '', exposed = ph >= 2;
+      if (exposed) {
+        for (var i2 = 0; i2 < rec.demand / 10; i2++) {
+          var served = i2 < rec.sales / 10;
+          faces += '<span class="' + (served ? 'ok' : 'no') + (ph === 2 ? ' a' : '') + '">' + (served ? '😋' : '😢') + '</span>';
+        }
       }
-      $('.cap2', cust).innerHTML = '오늘 수요 <b>' + rec.demand + '</b>개';
+      $('.cap2', cust).innerHTML = exposed ? '실제 수요 <b>' + rec.demand + '</b>개' : '수요 예측 <b>' + F.BASE.forecast + '</b>개';
       $('.ln-faces', cust).innerHTML = faces;
-      cust.className = 'ln-cust' + (ph >= 2 ? (rec.unmet > 0 ? ' no' : ' ok') : '');
-      $('.st', cust).textContent = ph < 2 ? '판매 대기' : (rec.unmet > 0 ? '품절 ' + rec.unmet + '개' : '전량 판매');
+      cust.className = 'ln-cust' + (exposed ? (rec.unmet > 0 ? ' no' : ' ok') : ' wait');
+      $('.st', cust).textContent = !exposed ? '판매 전' : (rec.unmet > 0 ? '미충족 ' + rec.unmet + '개' : '수요 ' + rec.sales + '개 충족');
 
       /* 폐기 */
       var bin = $('.ln-bin', el), hot = ph >= 3 && rec.waste > 0;
       bin.className = 'ln-bin' + (hot ? ' hot' : '');
-      bin.innerHTML = '<span class="tk">🗑️</span><span>' + (hot ? '폐기' : (ph >= 3 ? '폐기 없음' : '폐기')) + '</span>' + (hot ? '<b>' + rec.waste + '개</b>' : '');
+      bin.innerHTML = '<span class="tk">🗑️</span><span>' + (hot ? '오늘 폐기' : (ph >= 3 ? '폐기 없음' : '마감 전')) + '</span>' + (hot ? '<b>' + rec.waste + '개</b>' : '');
 
       /* 누적 지표 */
       var cp = prev ? prev.cum : { sales: 0, unmet: 0, waste: 0, orders: 0, demand: 0 };
@@ -2187,10 +2766,10 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       var fill = dem > 0 ? sales / dem * 100 : null;
       $('.ln-kpi', el).innerHTML =
         '<div class="' + (fill === null ? '' : (fill >= 100 ? 'good' : 'bad')) + '"><small>충족률</small><b>' + (fill === null ? '–' : (fill >= 100 ? '100%' : fill.toFixed(2) + '%')) + '</b></div>' +
-        '<div class="' + (unmet > 0 ? 'bad' : '') + '"><small>미충족</small><b>' + unmet + '</b></div>' +
-        '<div><small>폐기</small><b>' + waste + '</b></div>' +
+        '<div class="' + (unmet > 0 ? 'bad' : '') + '"><small>누적 미충족</small><b>' + unmet + '</b></div>' +
+        '<div><small>누적 폐기</small><b>' + waste + '</b></div>' +
         '<div><small>평균재고</small><b>' + (avg === null ? '–' : avg.toFixed(1)) + '</b></div>' +
-        '<div><small>발주횟수</small><b>' + orders + '</b></div>';
+        '<div><small>발주(회)</small><b>' + orders + '</b></div>';
     }
 
     function group(fn) {
@@ -2198,36 +2777,59 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       KEYS.forEach(function (k) { var v = fn(R[k].days[sim.day]); if (v) { if (!m[v]) { m[v] = []; order.push(v); } m[v].push(k); } });
       return order.map(function (v) { return m[v].join('·') + ' ' + v + '개'; }).join(', ');
     }
-    function tip() {
-      var R = runs(), d = sim.day, ph = sim.ph, s = sim.scn;
-      if (d === 0 && ph === 0) return '초기재고 120개 = 오늘 만료 70개 + D3 만료 50개';
-      if (d === 0 && ph >= 1) return 'A는 장부 120개를 기준으로 ' + R.A.days[0].order + '개, B는 기한을 반영해 ' + R.B.days[0].order + '개 발주';
-      if (d === 2 && ph >= 2 && R.A.days[2].unmet > 0) return 'A는 재고 ' + R.A.days[2].start + '개로 수요 ' + R.A.days[2].demand + '개를 채우지 못함';
-      if (s === 'drop' && d === 7) return '실제 수요가 20개로 감소 (예측은 40개 유지)';
-      if (s === 'drop' && ph >= 3 && R.B.days[d].waste > R.C.days[d].waste) return '2일치를 한 번에 받은 A·B는 판매기한 안에 소진하지 못함';
-      if (s === 'delay' && R.B.days[d].delayed > 0) return '매일 검토하는 C에서도 품절 발생, 주기 단축만으로는 미해결';
-      return '';
-    }
-    function narrate() {
-      var ph = sim.ph, parts = [];
-      var dl = group(function (r) { return r.delayed; }), rc = group(function (r) { return r.receipts.reduce(function (s, x) { return s + x.qty; }, 0); });
-      if (dl) parts.push('<span class="r">입고 지연 ' + dl + '</span>');
-      parts.push(rc ? '입고 ' + rc : (dl ? '' : '입고 없음'));
-      if (ph >= 1) { var od = group(function (r) { return r.review ? r.order : 0; }); parts.push(od ? '발주 ' + od : '발주 없음'); }
-      if (ph >= 2) { var un = group(function (r) { return r.unmet; }); parts.push(un ? '<span class="r">품절 ' + un + '</span>' : '품절 없음'); }
-      if (ph >= 3) { var ws = group(function (r) { return r.waste; }); parts.push(ws ? '<span class="r">폐기 ' + ws + '</span>' : '폐기 없음'); }
-      var tp = tip();
-      $('#simNar').innerHTML = '<b>D' + sim.day + '</b>' + parts.filter(Boolean).join(' → ') + (tp ? ' &nbsp;💡 <b>' + tp + '</b>' : '');
-    }
 
+    function narrate() {
+      var R = runs(), d = sim.day, ph = sim.ph, a = R.A.days[d], b = R.B.days[d], c = R.C.days[d];
+      var msg = '', marks = ['입고', '발주', '판매', '마감'];
+      var delayed = group(function (r) { return r.delayed; });
+      if (ph === 0) {
+        var receipts = group(function (r) { return r.receipts.reduce(function (s, x) { return s + x.qty; }, 0); });
+        if (d === 0) msg = '초기 재고 120개 중 70개는 오늘, 50개는 D3에 만료됩니다. 매일 수요를 40개로 예측합니다.';
+        else if (delayed) msg = '오늘 도착할 예정이던 ' + delayed + '가 아직 도착하지 않았습니다.';
+        else msg = (receipts ? '오늘 입고량은 ' + receipts + '입니다.' : '오늘은 입고가 없습니다.') + ' 기한별 재고를 확인한 뒤 발주량을 정합니다.';
+      } else if (ph === 1) {
+        var orders = group(function (r) { return r.order; });
+        msg = (orders ? '오늘 발주량은 ' + orders + '입니다.' : '오늘 발주량은 모두 0개입니다.') + ' 세 정책 모두 하루 40개를 기준으로 발주량을 계산합니다.';
+      } else if (ph === 2) {
+        var unmet = group(function (r) { return r.unmet; });
+        msg = '오늘 실제 수요는 ' + b.demand + '개입니다. ' + (unmet ? '미충족 수량은 ' + unmet + '입니다.' : '세 정책 모두 오늘 수요를 충족했습니다.');
+      } else if (d === 27) {
+        msg = '28일간 ' + (sim.scn === 'drop' ? 'B는 ' + b.cum.waste + '개, C는 ' + c.cum.waste + '개를 폐기했습니다.' :
+          sim.scn === 'delay' ? 'B와 C는 각각 ' + b.cum.unmet + '개의 수요를 충족하지 못했습니다.' :
+          'A의 미충족은 ' + a.cum.unmet + '개, B와 C는 0개입니다.') + ' A와 B의 매장 재고는 50개씩이고, C는 매장에 10개, 운송 중에 40개가 있습니다.';
+      } else if (d === 0) {
+        msg = '모두 40개를 판매하고 30개를 폐기했습니다. 오늘 주문한 물량은 내일 입고됩니다.';
+      } else if (d === 2) {
+        msg = 'A는 수요 ' + a.demand + '개 중 ' + a.start + '개만 팔아 ' + a.unmet + '개가 부족했습니다. B와 C는 수요를 모두 충족하고 10개씩 남겼습니다.';
+      } else if (b.delayed > 0) {
+        msg = '납품이 하루 늦어 오늘 세 정책 모두 30개씩 부족했습니다. B와 C의 누적 미충족은 각각 ' + b.cum.unmet + '개입니다.';
+      } else if (sim.scn === 'drop' && d === 7) {
+        msg = '실제 수요는 20개로 줄었습니다. 오늘 아침의 발주 판단에는 예측 수요 40개를 사용했습니다.';
+      } else if (b.waste || c.waste) {
+        msg = '오늘 폐기량은 B ' + b.waste + '개, C ' + c.waste + '개입니다. 첫날부터 누적한 폐기량은 B ' + b.cum.waste + '개, C ' + c.cum.waste + '개입니다.';
+      } else {
+        msg = '오늘은 세 정책 모두 수요를 충족했고 폐기가 없었습니다. 마감 재고는 A ' + a.end + '개, B ' + b.end + '개, C ' + c.end + '개입니다.';
+      }
+      $('#simNar').innerHTML = '<b>D' + d + ' ' + marks[ph] + '</b><span>' + msg + '</span>';
+    }
     function render() {
-      var R = runs(), c = F.scenarioConfig(sim.scn), dem = F.demandOf(c, sim.day);
+      var R = runs(), c = F.scenarioConfig(sim.scn), revealed = sim.ph >= 2;
       $('#simDay').textContent = 'D' + sim.day;
-      $('#simDem').innerHTML = '실제 수요 <b class="' + (dem < c.forecast ? 'lo' : '') + '">' + dem + '개</b> / 예측 ' + c.forecast + '개<br>' + SCN[sim.scn];
+      var top = '예측 <b>' + c.forecast + '개</b>';
+      if (revealed) {
+        var dem = F.demandOf(c, sim.day);
+        top += ' / 실제 <b class="' + (dem < c.forecast ? 'lo' : '') + '">' + dem + '개</b>';
+      }
+      $('#simDem').innerHTML = top + '<br>' + SCN[sim.scn];
       cells.forEach(function (cell, i) {
-        var dm = F.demandOf(c, i);
-        cell.style.setProperty('--h', (dm / c.forecast * 100) + '%');
-        cell.className = (dm < c.forecast ? 'lo ' : '') + (i < sim.day ? 'past ' : '') + (i === sim.day ? 'now ' : '') + (R.B.days[i].delayed > 0 ? 'dl' : '');
+        var seen = i < sim.day || (i === sim.day && revealed);
+        var dm = seen ? F.demandOf(c, i) : null;
+        cell.style.setProperty('--h', seen ? (dm / c.forecast * 100) + '%' : '0%');
+        cell.className = (seen ? (dm < c.forecast ? 'lo ' : '') : 'unseen ') + (i < sim.day ? 'past ' : '') + (i === sim.day ? 'now ' : '') + (seen && R.B.days[i].delayed > 0 ? 'dl' : '');
+      });
+      $$('#simJumps [data-sim-jump]').forEach(function (btn) {
+        var matched = (btn.dataset.simJump === 'current' || btn.dataset.simJump === sim.scn) && sim.day === +btn.dataset.day && sim.ph === 3;
+        btn.setAttribute('aria-current', String(matched));
       });
       phs.forEach(function (p, i) { p.classList.toggle('on', i === sim.ph); });
       KEYS.forEach(renderLane);
@@ -2239,6 +2841,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       if (sim.ph < 3) sim.ph++;
       else if (sim.day < 27) { sim.day++; sim.ph = 0; }
       else { stop(); render(); return; }
+      if (sim.ph === 3 && (sim.day === 27 || (sim.pauseEvents && isEvent()))) stop();
       render();
     }
     function stop() { sim.playing = false; if (sim.timer) { clearInterval(sim.timer); sim.timer = null; } }
@@ -2248,6 +2851,26 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       sim.timer = setInterval(tick, 560 / sim.speed);
       render();
     }
+
+    function isEvent() {
+      var d = sim.day;
+      return d === 2 || (sim.scn === 'delay' && (d === 7 || d === 21)) ||
+        (sim.scn === 'drop' && (d === 7 || d === 9 || d === 13));
+    }
+    $$('#simJumps [data-sim-jump]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        stop();
+        if (btn.dataset.simJump !== 'current') sim.scn = btn.dataset.simJump;
+        sim.day = +btn.dataset.day; sim.ph = 3;
+        U.segSet($('#simScn'), sim.scn);
+        render();
+      });
+    });
+    $('#simPauseEvents').addEventListener('click', function () {
+      sim.pauseEvents = !sim.pauseEvents;
+      this.setAttribute('aria-pressed', String(sim.pauseEvents));
+      this.textContent = '주요 장면 자동 정지 ' + (sim.pauseEvents ? '켜짐' : '꺼짐');
+    });
     playBtn.addEventListener('click', function () { if (sim.playing) { stop(); render(); } else play(); });
     $('#simStep').addEventListener('click', function () { stop(); tick(); });
     $('#simBack').addEventListener('click', function () {
@@ -2284,7 +2907,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     var grid = $('#scGrid'), bars = [];
     var DESC = { normal: '28일 내내 40개/일', drop: 'D7~D13 수요 20개/일', delay: 'D6·D20 발주분 1일 지연' };
     var ICON = { normal: '🟢', drop: '📉', delay: '🚧' };
-    var NOTE = { normal: '주기 단축의 추가 편익 없음', drop: '잔여재고를 다음 날 발주에 반영', delay: '' };
+    var NOTE = { normal: 'B와 C는 판매량과 폐기량이 같습니다.', drop: 'C는 남은 재고를 다음 날 발주에 반영합니다.', delay: 'B와 C 모두 미충족 60개가 남습니다.' };
     var all = {}, mx = { unmet: 1, waste: 1, avgStock: 1, orders: 1 };
     ['normal', 'drop', 'delay'].forEach(function (s) {
       all[s] = F.runAll(s, null, ['A', 'B', 'C']);
@@ -2297,20 +2920,21 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
         '<div class="th"></div><div class="th">충족률</div><div class="th">미충족</div><div class="th">폐기</div><div class="th">평균재고</div><div class="th">발주</div>';
       ['A', 'B', 'C'].forEach(function (k) {
         var m = R[k].summary;
-        function cell(v, txt, w, cls) { return '<div class="v ' + (cls || '') + '"><i data-w="' + w.toFixed(1) + '"></i><span>' + txt + '</span></div>'; }
+        function cell(v, txt, w, cls) { return '<div class="v ' + (cls || '') + '"><i data-w="' + w.toFixed(2) + '"></i><span>' + txt + '</span></div>'; }
         html += '<div class="pk ' + k.toLowerCase() + '">' + k + '</div>' +
-          cell(m.fill, m.fill >= 100 ? '100%' : m.fill.toFixed(2) + '%', (m.fill - 90) * 10, m.fill >= 100 ? 'good' : 'bad') +
+          cell(m.fill, m.fill >= 100 ? '100%' : m.fill.toFixed(2) + '%', m.fill, '') +
           cell(m.unmet, m.unmet + '개', m.unmet / mx.unmet * 100, m.unmet > 0 ? 'bad' : 'good') +
           cell(m.waste, m.waste + '개', m.waste / mx.waste * 100, wmax !== wmin ? (m.waste === wmax ? 'bad' : (m.waste === wmin ? 'good' : '')) : '') +
-          cell(m.avgStock, m.avgStock.toFixed(1), m.avgStock / mx.avgStock * 100, '') +
+          cell(m.avgStock, m.avgStock.toFixed(1) + '개', m.avgStock / mx.avgStock * 100, '') +
           cell(m.orders, m.orders + '회', m.orders / mx.orders * 100, '');
       });
+
+      var ab = '미충족 ' + a.unmet + '개에서 ' + b.unmet + '개로 감소';
+      var bc = (b.waste !== c.waste ? '폐기 ' + (b.waste - c.waste) + '개 감소, ' : '폐기 동일, ') + '발주 ' + (c.orders - b.orders) + '회 증가';
       html += '</div><div class="sc-d">' +
-        '<p><span class="chip green">B−A</span>미충족 ' + diffTxt(a.unmet - b.unmet) + ' · 폐기 ' + diffTxt(a.waste - b.waste) + '</p>' +
-        '<p><span class="chip' + (b.waste - c.waste > 0 ? ' green' : ' gray') + '">C−B</span>폐기 ' + diffTxt(b.waste - c.waste) + ' · 발주 ' + (c.orders - b.orders) + '회 증가</p>' +
-        (b.unmet > 0 && b.unmet === c.unmet
-          ? '<p><span class="chip red">잔존</span>B·C 모두 미충족 ' + b.unmet + '개</p>'
-          : '<p><span class="chip gray">해석</span>' + NOTE[s] + '</p>') + '</div>';
+        '<p class="' + (s === 'drop' ? '' : 'key') + '"><span class="chip">A와 B</span>' + ab + '</p>' +
+        '<p class="' + (s === 'drop' ? 'key' : '') + '"><span class="chip green">B와 C</span>' + bc + '</p>' +
+        '<p class="' + (s === 'delay' ? 'late' : '') + '">' + NOTE[s] + '</p></div>';
       grid.appendChild(h('div', 'panel sc-card', html));
     });
     bars = $$('.v i', grid);
@@ -2319,6 +2943,10 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       void grid.offsetWidth;
       bars.forEach(function (b) { b.style.width = Math.max(0, Math.min(100, +b.getAttribute('data-w'))) + '%'; });
     }
+    segBind($('#scView'), function (v) {
+      grid.classList.toggle('sc-focus', v === 'focus');
+      $$('#scView button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === v)); });
+    });
     Deck.on('s-score', { enter: play });
   })();
 
@@ -2341,7 +2969,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       var b = h('button', i === 0 ? 'on' : '', EX[k].n); b.setAttribute('data-v', k); facSeg.appendChild(b);
     });
     MET.forEach(function (m) {
-      var col = h('div', 'ex-m', '<h5>' + m[1] + '<small>단위 : ' + m[2] + '</small></h5><div class="ex-bars"></div><div class="ex-x"><span>A</span><span>B</span><span>C</span><span>D</span></div>');
+      var col = h('div', 'ex-m', '<h5>' + m[1] + '<small>단위 ' + m[2] + '</small></h5><div class="ex-bars"></div><div class="ex-x"><span>A</span><span>B</span><span>C</span><span>D</span></div>');
       var wrap = $('.ex-bars', col); barEls[m[0]] = {};
       KEYS.forEach(function (k) {
         var bar = h('div', 'ex-bar p' + k, '<b>0</b><i></i>'); wrap.appendChild(bar);
@@ -2376,18 +3004,48 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
         });
       });
       var a = R.A.summary, b = R.B.summary, c = R.C.summary, d = R.D.summary, li = [];
-      var same = c.unmet === d.unmet && c.waste === d.waste && c.orders === d.orders;
-      li.push(same ? 'D와 C의 미충족·폐기·발주횟수 동일' : 'D와 C의 결과 상이 : 미충족 D ' + d.unmet + '개 · C ' + c.unmet + '개');
-      li.push('2일 주기의 기한 반영 (B−A) : 미충족 ' + diffTxt(a.unmet - b.unmet) + ', 폐기 ' + diffTxt(a.waste - b.waste));
-      var av = d.avgStock - c.avgStock;
-      li.push('1일 주기의 기한 반영 (C−D) : 미충족 ' + diffTxt(d.unmet - c.unmet) + ', 평균재고 ' + (Math.abs(av) < 0.05 ? '차이 없음' : (av > 0 ? av.toFixed(1) + '개 감소' : (-av).toFixed(1) + '개 증가')));
-      li.push('주기 단축 (C−B) : 폐기 ' + diffTxt(b.waste - c.waste) + ', 발주 ' + (c.orders - b.orders) + '회 증가');
+
+      $('#exPair').innerHTML = '<span>C 기한 반영 <b>' + c.unmet + '개</b></span><span>D 수량 중심 <b class="' + (d.unmet > c.unmet ? 'alert' : '') + '">' + d.unmet + '개</b></span>';
+      var near = st.fac === 'near', dailyGap = d.unmet - c.unmet;
+      if (dailyGap > 0) {
+        li.push('D는 첫날 총재고 120개를 보고 발주하지 않았습니다. C는 당일 만료분 ' + EX.near.lv[st.lev][2].initNear + '개를 고려해 ' + R.C.days[0].order + '개를 발주했습니다.');
+      } else if (st.fac === 'base' && st.lev === 2) {
+        li.push('납품이 늦어지면 두 정책 모두 미충족이 남습니다. 평균 매장재고는 C ' + c.avgStock.toFixed(1) + '개, D ' + d.avgStock.toFixed(1) + '개입니다.');
+      } else if (st.fac === 'dd' && st.lev === 4) {
+        li.push('7일간 수요가 없어도 예측은 하루 40개로 고정해 C도 총 ' + c.waste + '개를 폐기했습니다.');
+      } else if (st.fac === 'shelf') {
+        li.push('신규 로트의 판매기간이 ' + EX.shelf.lv[st.lev][2].shelf + '일이면 B는 ' + b.waste + '개, C는 ' + c.waste + '개를 폐기합니다.');
+      } else {
+        li.push('C와 D의 미충족, 폐기, 발주 횟수가 같습니다. 둘 다 첫날 마감 후 남은 재고를 다음 발주에 반영합니다.');
+      }
+      if (a.unmet === b.unmet && a.waste === b.waste) {
+        li.push('이틀마다 검토하는 A와 B도 미충족과 폐기량이 같습니다.');
+      } else {
+        li.push('B는 A보다 미충족이 ' + (a.unmet - b.unmet) + '개 줄었고, 폐기량은 ' + (a.waste === b.waste ? '같습니다.' : (a.waste - b.waste) + '개 줄었습니다.'));
+      }
+      if (b.waste === c.waste) {
+        li.push('C는 B와 폐기량이 같고 발주 횟수는 ' + (c.orders - b.orders) + '회 늘었습니다.');
+      } else {
+        li.push('C는 B보다 폐기량이 ' + (b.waste - c.waste) + '개 줄고 발주 횟수는 ' + (c.orders - b.orders) + '회 늘었습니다.');
+      }
+      $$('#s-explore [data-near]').forEach(function (btn) {
+        var same = (near && st.lev === +btn.dataset.near) || (st.fac === 'base' && st.lev === 1 && +btn.dataset.near === 2);
+        btn.setAttribute('aria-pressed', String(same));
+      });
       $('#exIns').innerHTML = li.map(function (x) { return '<li>' + x + '</li>'; }).join('');
       $('#exBase').textContent = st.fac === 'base' ? '기준 조건 · ' + EX.base.lv[st.lev][0] + ' 시나리오' : '수요감소 시나리오 · 나머지 조건은 기준값 고정';
     }
     segBind(facSeg, function (v) { st.fac = v; st.lev = EX[v].def; levels(); render(); });
     segBind(levSeg, function (v) { st.lev = +v; render(); });
     levels(); render();
+    function chooseExperiment(fac, lev) {
+      st.fac = fac; st.lev = lev;
+      segSet(facSeg, fac); levels(); render();
+    }
+    $('#exReset').addEventListener('click', function () { chooseExperiment('base', EX.base.def); });
+    $$('#s-explore [data-near]').forEach(function (btn) {
+      btn.addEventListener('click', function () { chooseExperiment('near', +btn.dataset.near); });
+    });
     Deck.on('s-explore', { enter: render });
     Lab.explore = function (fac, li) { st.fac = fac; st.lev = li; segSet(facSeg, fac); levels(); render(); };
   })();
@@ -2402,7 +3060,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     var st = { scn: 'drop', fee: 500, cost: 2000, margin: 1000 };
     var fee = $('#bpFee'), cost = $('#bpCost'), svg = $('#bpSvg'), cache = {};
     svg.setAttribute('viewBox', '0 0 720 360'); svg.removeAttribute('preserveAspectRatio');
-    var X0 = 84, X1 = 688, Y0 = 38, Y1 = 318, FMAX = 20000, VMIN = -280000, VMAX = 300000;
+    var X0 = 84, X1 = 688, Y0 = 50, Y1 = 304, FMAX = 20000, VMIN = -300000, VMAX = 300000;
     function px(f) { return X0 + (X1 - X0) * f / FMAX; }
     function py(v) { return Y1 - (Y1 - Y0) * (v - VMIN) / (VMAX - VMIN); }
     function runs(s) { return cache[s] || (cache[s] = F.runAll(s, null, ['A', 'B', 'C'])); }
@@ -2414,29 +3072,35 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       $('#bpSale').textContent = ba.addSales + '개'; $('#bpBA').textContent = (ba.net >= 0 ? '+' : '−') + won(Math.abs(ba.net)) + '원';
       $('#bpT1').innerHTML = won(cb.wasteBenefit) + '<span>원</span>';
       $('#bpT2').innerHTML = won(cb.orderCost) + '<span>원</span>';
-      $('#bpT3').innerHTML = (cb.net >= 0 ? '+' : '−') + won(Math.abs(cb.net)) + '<span>원</span>';
-      $('#bpT3w').className = 'tile ' + (cb.net >= 0 ? 'hi' : 'neg');
+      var sign = cb.net > 0 ? '+' : (cb.net < 0 ? '−' : '');
+      $('#bpT3').innerHTML = sign + won(Math.abs(cb.net)) + '<span>원</span>';
+      $('#bpT3w').className = 'tile ' + (cb.net > 0 ? 'hi' : (cb.net < 0 ? 'neg' : 'neutral'));
       var bep = cb.wasteCut > 0 && cb.addOrders > 0 ? cb.wasteBenefit / cb.addOrders : null;
-      $('#bpFormula').innerHTML = bep !== null
-        ? '손익분기 = 폐기 감소 ' + cb.wasteCut + '개 × ' + won(st.cost) + '원 ÷ 추가 발주 ' + cb.addOrders + '회 = <b>약 ' + won(bep) + '원/회</b> · 실제 증분비용이 이보다 낮으면 C가 유리'
-        : SN[st.scn] + '에서는 C−B의 폐기·판매 차이가 0이므로 <b>추가 발주 ' + cb.addOrders + '회의 비용만큼 불리</b> · 처리비가 0원이 아닌 한 순편익은 음수';
       var note = $('#bpNote');
-      if (bep !== null) {
-        note.className = 'calc-note' + (cb.net >= 0 ? '' : ' neg');
-        note.innerHTML = '<span><b>' + SN[st.scn] + '</b> 시 1일 주기 C는 2일 주기 B보다 폐기를 ' + cb.wasteCut + '개 줄입니다.</span>' +
-          '<span>회당 처리비가 <b>약 ' + won(bep) + '원</b>보다 낮으면 C가 유리합니다.</span>';
-      } else {
-        note.className = 'calc-note neg';
-        note.innerHTML = '<span><b>' + SN[st.scn] + '</b>에서는 C와 B의 판매·폐기가 같습니다.</span>' +
-          '<span>발주만 ' + cb.addOrders + '회 늘어 처리비만큼 <b>순편익이 감소</b>합니다.</span>';
-      }
+      note.className = 'calc-note' + (cb.net > 0 ? '' : (cb.net < 0 ? ' neg' : ' neutral'));
+      var result = cb.net > 0 ? '매일 발주하는 C가 유리합니다.' : (cb.net < 0 ? '이틀마다 발주하는 B가 유리합니다.' : '두 정책의 순편익이 같습니다.');
+      var detail = bep !== null
+        ? 'C는 B와 판매량이 같고 폐기는 ' + cb.wasteCut + '개 줄었습니다.'
+        : 'B와 C의 판매량과 폐기량이 같습니다.';
+      note.innerHTML = '<span><b>' + result + '</b></span><span>' + detail + ' 발주는 C가 ' + cb.addOrders + '회 더 많습니다.</span>';
+      $('#bpLead').innerHTML = bep !== null
+        ? SN[st.scn] + ' 상황에서 매입원가가 개당 ' + won(st.cost) + '원이면 매일 발주하는 C의 손익분기점은 <b>추가 발주 1회당 약 ' + won(bep) + '원</b>입니다.'
+        : SN[st.scn] + ' 상황에서는 두 정책의 판매량과 폐기량이 같아 추가 처리비가 0원일 때만 순편익이 같습니다.';
+      $('#bpFormula').innerHTML = bep !== null
+        ? '손익분기 처리비 = 폐기 감소 ' + cb.wasteCut + '개 × ' + won(st.cost) + '원 ÷ 추가 발주 ' + cb.addOrders + '회 = <b>약 ' + won(bep) + '원/회</b>'
+        : 'C의 증분 순편익 = 폐기 절감 0원 − 추가 발주 ' + cb.addOrders + '회 × ' + won(st.fee) + '원 = <b>' + sign + won(Math.abs(cb.net)) + '원</b>';
+      $$('#s-bep [data-bp-fee]').forEach(function (b) {
+        b.setAttribute('aria-pressed', String(+b.dataset.bpFee === st.fee));
+      });
+      FMAX = (bep > 19000 || st.fee > 20000) ? 25000 : 20000;
+      VMIN = cb.wasteBenefit - cb.addOrders * FMAX < -280000 ? -350000 : -300000;
       /* 차트 */
       var g = '', v0 = cb.wasteBenefit, vEnd = v0 - cb.addOrders * FMAX, zero = py(0), ticks = [-200000, -100000, 0, 100000, 200000], i;
       for (i = 0; i < ticks.length; i++) {
         g += '<line x1="' + X0 + '" x2="' + X1 + '" y1="' + py(ticks[i]) + '" y2="' + py(ticks[i]) + '" stroke="' + (ticks[i] === 0 ? '#76869E' : '#E3E9F2') + '" stroke-width="' + (ticks[i] === 0 ? 1.5 : 1) + '"/>' +
           '<text x="' + (X0 - 10) + '" y="' + (py(ticks[i]) + 5) + '" text-anchor="end" font-size="14" fill="#7A869A" ' + FONT + '>' + (ticks[i] === 0 ? '0' : (ticks[i] > 0 ? '+' : '−') + Math.abs(ticks[i]) / 10000 + '만') + '</text>';
       }
-      for (i = 0; i <= 4; i++) g += '<text x="' + px(i * 5000) + '" y="' + (Y1 + 22) + '" text-anchor="middle" font-size="14" fill="#7A869A" ' + FONT + '>' + won(i * 5000) + '</text>';
+      for (i = 0; i <= FMAX / 5000; i++) g += '<text x="' + px(i * 5000) + '" y="' + (Y1 + 22) + '" text-anchor="middle" font-size="14" fill="#7A869A" ' + FONT + '>' + won(i * 5000) + '</text>';
       g += '<text x="' + X1 + '" y="' + (Y1 + 40) + '" text-anchor="end" font-size="13" fill="#7A869A" font-weight="700" ' + FONT + '>회당 추가 처리비 (원)</text>';
       g += '<text x="14" y="22" font-size="13" fill="#7A869A" font-weight="700" ' + FONT + '>C−B 증분 순편익 (원/28일)</text>';
       /* 양수·음수 영역 */
@@ -2452,15 +3116,20 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       if (bep !== null && bep <= FMAX) {
         var bl = px(bep) > X1 - 210;
         g += '<line x1="' + px(bep) + '" x2="' + px(bep) + '" y1="' + (Y0 + 2) + '" y2="' + Y1 + '" stroke="#009999" stroke-width="2" stroke-dasharray="6 5"/>' +
-          '<text x="' + (px(bep) + (bl ? -8 : 8)) + '" y="' + (Y0 + 16) + '" text-anchor="' + (bl ? 'end' : 'start') + '" font-size="15" font-weight="800" fill="#008A6E" ' + HALO + ' ' + FONT + '>손익분기 약 ' + won(bep) + '원/회</text>';
+          '<text x="' + (px(bep) + (bl ? -8 : 8)) + '" y="' + (Y0 - 10) + '" text-anchor="' + (bl ? 'end' : 'start') + '" font-size="15" font-weight="800" fill="#008A6E" ' + HALO + ' ' + FONT + '>손익분기 약 ' + won(bep) + '원/회</text>';
       }
       var cx = px(st.fee), cy = py(cb.net), right = cx > (X0 + X1) / 2;
+      var labelY = cy < Y0 + 32 ? cy + 34 : (cy > Y1 - 34 ? cy - 22 : cy + (right ? 32 : -22));
       g += '<line x1="' + cx + '" x2="' + cx + '" y1="' + cy + '" y2="' + zero + '" stroke="' + (cb.net >= 0 ? '#006DFF' : '#E02020') + '" stroke-width="1.5" stroke-dasharray="3 3"/>' +
         '<circle cx="' + cx + '" cy="' + cy + '" r="9" fill="' + (cb.net >= 0 ? '#006DFF' : '#E02020') + '" stroke="#fff" stroke-width="3"/>' +
-        '<text x="' + (cx + (right ? -16 : 16)) + '" y="' + (cy + (right ? 30 : -14)) + '" text-anchor="' + (right ? 'end' : 'start') + '" font-size="17" font-weight="800" fill="' + (cb.net >= 0 ? '#006DFF' : '#E02020') + '" ' + HALO + ' ' + FONT + '>' +
-        '현재 ' + won(st.fee) + '원 → ' + (cb.net >= 0 ? '+' : '−') + won(Math.abs(cb.net)) + '원</text>';
+        '<text x="' + (cx + (right ? -16 : 16)) + '" y="' + labelY + '" text-anchor="' + (right ? 'end' : 'start') + '" font-size="17" font-weight="800" fill="' + (cb.net >= 0 ? '#006DFF' : '#E02020') + '" ' + HALO + ' ' + FONT + '>' +
+        '회당 ' + won(st.fee) + '원, 순편익 ' + sign + won(Math.abs(cb.net)) + '원</text>';
       svgEl(svg, g);
     }
+    $$('#s-bep [data-bp-fee]').forEach(function (b) {
+      b.addEventListener('click', function () { fee.value = st.fee = +b.dataset.bpFee; render(); });
+    });
+    $('#bpReset').addEventListener('click', function () { Lab.bep('drop', 500, 2000); });
     fee.addEventListener('input', function () { st.fee = +fee.value; render(); });
     cost.addEventListener('input', function () { st.cost = +cost.value; render(); });
     segBind($('#bpScn'), function (v) { st.scn = v; render(); });
@@ -2490,6 +3159,9 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     function payTxt(p) { return p === null ? null : (Math.abs(p - Math.round(p)) < 1e-9 ? String(Math.round(p)) : p.toFixed(1)); }
     function render() {
       var o = calc(st.cut, st.rea), pt = payTxt(o.pay);
+      $$('#s-invest [data-iv]').forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.dataset.iv === (st.cut + ',' + st.rea)));
+      });
       $('#ivCutV').textContent = st.cut + '%'; $('#ivReaV').textContent = st.rea + '%';
       $('#ivT1').innerHTML = man(o.benefit) + '<span>만원</span>';
       $('#ivT2').innerHTML = (o.net >= 0 ? (o.net > 0 ? '+' : '') : '−') + man(Math.abs(o.net)) + '<span>만원</span>';
@@ -2502,7 +3174,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       var note = $('#ivNote'), pr = Math.round(prod * 10) / 10;
       note.className = 'calc-note' + (o.net > 0 ? '' : ' neg');
       note.innerHTML = o.net > 0
-        ? '<span>감소율 × 실현율 = <b>' + pr + '%</b> &gt; 12%</span><span>월 순편익 <b>' + man(o.net) + '만원</b>으로 초기 투자를 <b>' + pt + '개월</b>에 회수합니다.</span>'
+        ? '<span>감소율 × 실현율 = <b>' + pr + '%</b> &gt; 12%</span><span>월 순편익 <b>' + man(o.net) + '만원</b>으로 안정화 후 <b>' + pt + '개월</b>이면 회수합니다.</span>'
         : (o.net === 0
           ? '<span>감소율 × 실현율 = <b>12%</b></span><span>편익이 월 운영비와 같아 <b>초기 투자를 회수할 수 없습니다.</b></span>'
           : '<span>감소율 × 실현율 = <b>' + pr + '%</b> &lt; 12%</span><span>편익이 월 운영비 1,200만원보다 작아 <b>운영 손실</b>이 발생합니다.</span>');
@@ -2547,11 +3219,11 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   /* ---------- O/X 퀴즈 ---------- */
   (function () {
     var QZ = [
-      ['FEFO(먼저 만료되는 재고를 먼저 출고)를 하고 있다면 기한을 반영한 발주도 하고 있는 것이다.', 'X', 'FEFO는 <b>출고 규칙</b>입니다. 제안 방식은 그 규칙을 발주 전의 미래 수요 배정까지 확장합니다.'],
-      ['기한 반영 발주(B)는 기준 조건에서 수량 중심 발주(A)보다 폐기를 줄였다.', 'X', 'B는 A보다 <b>미충족을 20개</b> 줄였으나 폐기는 같았습니다. 이미 입고된 임박재고와 고정 과대예측은 그대로 남습니다.'],
-      ['매일 발주하는 1일 주기(C)는 어떤 상황에서도 2일 주기(B)보다 유리하다.', 'X', '정상수요·납품지연에서는 폐기·판매가 같고 <b>발주만 13회</b> 늘어 순편익이 −6,500원입니다.'],
-      ['발주 검토주기를 줄이면 납품지연으로 생기는 결품을 해결할 수 있다.', 'X', '납품지연에서는 B와 C 모두 <b>미충족 60개</b>가 남았습니다. 공급 신뢰도는 별도로 관리해야 합니다.'],
-      ['초기 임박재고 비중이 높을수록 기한정보의 가치가 커진다.', 'O', 'D0 만료 재고가 100·120개이면 수량 중심 D는 <b>미충족 20·40개</b>가 발생하고 기한 반영 C는 0개입니다.']
+      ['기한이 임박한 상품부터 출고하면 발주량에도 기한 정보가 자동으로 반영된다.', 'X', '<b>선기한선출(FEFO)</b>은 출고 순서를 정합니다. 발주하려면 각 날짜의 수요에 어떤 재고를 쓸 수 있는지 따로 계산해야 합니다.'],
+      ['기준 실험의 세 상황 모두에서 B는 A보다 미충족 수요를 20개 줄였고, 폐기량은 같았다.', 'O', '당일 만료 재고가 70개인 기준 실험에서 두 정책 모두 이틀마다 발주했습니다. <b>B가 기한을 고려해 초기 결품 20개를 막았습니다.</b>'],
+      ['수요가 감소한 기준 실험에서 C가 B보다 폐기를 70개 줄인 이유는 C만 기한을 고려했기 때문이다.', 'X', 'B와 C 모두 기한을 고려합니다. <b>검토 주기를 2일에서 1일로 줄여</b> 남은 재고를 다음 주문에 더 빨리 반영했습니다.'],
+      ['납품이 지연된 실험에서 매일 발주하는 C도 미충족 수요가 60개 남았다.', 'O', '<b>B와 C 모두 60개</b>를 충족하지 못했습니다. 발주 주기를 단축해도 제때 도착하지 않은 물량은 그날 팔 수 없습니다.'],
+      ['수요감소 실험에서 당일 만료 재고가 100개일 때 C는 D보다 미충족 수요를 20개 줄였다.', 'O', '총재고 120개 중 100개가 당일 만료되면 <b>미충족 수요는 D가 20개, C가 0개</b>입니다. 당일 만료가 70개일 때는 두 정책 모두 0개입니다.']
     ];
     var qEl = $('#qzQ'), btns = $('#qzBtns'), exp = $('#qzExp'), prog = $('#qzProg'), next = $('#qzNext');
     var st = { i: 0, ans: [], done: false };
@@ -2567,10 +3239,11 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       });
       btns.classList.toggle('done', a != null);
       exp.classList.toggle('on', a != null);
+      if (a == null) { $('i', exp).textContent = ''; $('span', exp).textContent = ''; }
       if (a != null) { $('i', exp).textContent = a === q[1] ? '🎉' : '🧐'; $('span', exp).innerHTML = (a === q[1] ? '정답입니다. ' : '정답은 ' + q[1] + '입니다. ') + q[2]; }
       var score = st.ans.filter(function (x, k) { return x === QZ[k][1]; }).length, answered = st.ans.filter(function (x) { return x != null; }).length;
       $('#qzScore').textContent = score + ' / ' + QZ.length;
-      $('#qzMsg').textContent = answered < QZ.length ? 'O 또는 X를 눌러 답해 주세요.'
+      $('#qzMsg').textContent = answered < QZ.length ? (a == null ? 'O 또는 X를 눌러 답해 주세요.' : '해설을 확인하고 다음 문제로 이동하세요.')
         : (score === QZ.length ? '모두 맞혔습니다. 실험 결과를 정확히 읽었습니다.' : (score >= 3 ? '틀린 문항은 시뮬레이터에서 다시 확인해 보시기 바랍니다.' : '시뮬레이터와 탐색기를 한 번 더 살펴보시기 바랍니다.'));
       next.disabled = a == null || st.i >= QZ.length - 1;
       next.textContent = st.i >= QZ.length - 1 ? '마지막 문제' : '다음 문제 ▶';
@@ -2590,26 +3263,34 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     var Q = [
       ['기한·로트·수요 데이터를 신뢰할 수 있습니까?', '필수 로트·기한 완전성, 수량 대사, 결품 구분 여부'],
       ['판매시점 적격성과 납품 가능성이 확보됩니까?', '기한이 다음 입고·판매 시점까지 충분한지, 약속일 준수율'],
-      ['감소·임박 위험이 크고 C의 증분 순편익이 양수입니까?', '실제 폐기절감·추가판매 편익과 추가 실행비용 비교']
+      ['수요 급감이나 기한 임박 위험이 크고, C의 추가 편익이 비용을 넘습니까?', '실제 폐기절감·추가판매 편익과 추가 실행비용 비교']
     ];
     var RES = {
       wait: ['🧭', '질문에 순서대로 답해 주세요', '데이터·품질 적격성, 공급 신뢰도, 비용편익의 순서로 판단합니다.', ''],
       n1: ['🧾', '원장 정비·수동 승인', '오류가 있는 상태에서 B·C를 자동화하지 않습니다. 자동확정을 보류하고 로트·기한·수요 원장을 먼저 정비합니다.', '근거 수준 : 운영 통제 제안'],
       n2: ['🚧', '품질 차단·ETA/공급 대응', '주기 단축만으로 해결하지 않습니다. 적격성 차단, ETA 조기경보, 공급사 개선을 우선하고 대체조달·안전재고는 별도 시험합니다.', '근거 수준 : 납품지연 실험 (B·C 모두 미충족 60개 잔존)'],
-      n3: ['🅱', 'B·현 주기 유지 후보', 'C·D의 서비스 편익이 없으면 추가 실행비 지출을 보류합니다. 기한 반영 발주 B와 현재 주기를 유지합니다.', '근거 수준 : 정상수요 실험 (C−B 순편익 −6,500원/28일)'],
+      n3: ['🅱', 'B·현 주기 유지 후보', '기한을 고려해 이틀마다 발주하는 B를 우선 검토합니다. 수요와 비용이 달라지면 매일 발주하는 C와 다시 비교합니다.', '근거 수준 : 정상수요 실험 (C−B 순편익 −6,500원/28일)'],
       y3: ['✅', '적합 품목에 C 제한 시험', '서비스·품질·실제 비용을 확인한 뒤 승인합니다. 폐기절감·추가판매 편익이 추가비용보다 큰 경우에 채택합니다.', '근거 수준 : 수요감소 실험 (C−B 순편익 +133,500원/28일) · 실제 임계값은 현장 검증 필요']
     };
     var wrap = $('#trQs'), res = $('#trRes'), ans = [null, null, null], rows = [];
     Q.forEach(function (q, i) {
       var r = h('div', 'tr-q', '<b class="n">' + (i + 1) + '</b><div><h5>' + q[0] + '</h5><p>' + q[1] + '</p></div><div class="seg"><button data-v="y">예</button><button data-v="n">아니오</button></div>');
-      segBind($('.seg', r), function (v) { ans[i] = v === 'y'; for (var k = i + 1; k < 3; k++) ans[k] = null; render(true); });
+      segBind($('.seg', r), function (v) { if (!ans.slice(0, i).every(function (v) { return v === true; })) { render(false); return; } ans[i] = v === 'y'; for (var k = i + 1; k < 3; k++) ans[k] = null; render(true); });
       wrap.appendChild(r); rows.push(r);
     });
     function render(anim) {
       rows.forEach(function (r, i) {
-        var en = i === 0 || ans[i - 1] === true;
+        var en = ans.slice(0, i).every(function (v) { return v === true; });
+        if (!en) ans[i] = null;
+        r.setAttribute('aria-disabled', String(!en));
         r.className = 'tr-q' + (en ? '' : ' off') + (ans[i] === true ? ' yes' : (ans[i] === false ? ' nope' : ''));
-        $$('.seg button', r).forEach(function (b) { b.classList.toggle('on', ans[i] !== null && (b.getAttribute('data-v') === 'y') === ans[i]); });
+        $$('.seg button', r).forEach(function (b) {
+          var picked = ans[i] !== null && (b.getAttribute('data-v') === 'y') === ans[i];
+          b.disabled = !en;
+          b.classList.toggle('on', picked);
+          b.setAttribute('aria-pressed', String(picked));
+          b.setAttribute('aria-label', '질문 ' + (i + 1) + ', ' + b.textContent);
+        });
       });
       var key = ans[0] === false ? 'n1' : (ans[1] === false ? 'n2' : (ans[2] === false ? 'n3' : (ans[2] === true ? 'y3' : 'wait')));
       var R = RES[key];
@@ -2623,14 +3304,14 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   /* ---------- 90일 로드맵 ---------- */
   (function () {
     var RM = [
-      { p: 'D1~D15', s: '대상·기준선·데이터 진단', a: '대상·기준선 확정, 데이터 진단, 책임·의사결정권 합의', b: 'SCM PM / 영업·구매·물류·품질·재무·IT', c: '대상 목록, KPI 사전 정의, 원천 데이터 대사와 누락 목록', st: 'prep' },
+      { p: 'D1~D15', s: '대상과 기준선 확정', a: '실행 2곳과 비교 2곳에서 점포별 20~40개 품목을 선정하고 도입 전 실적을 확인합니다.', b: 'SCM PM / 영업·구매·물류·품질·재무·IT', c: '대상 목록, KPI 사전 정의, 원천 데이터 대사와 누락 목록', st: 'prep' },
       { p: 'D16~D30', s: '기한 데이터 정비', a: '로트·단위·기한 정비, 인터페이스 설계, 비용 측정', b: 'IT·물류 / 품질·구매·재무', c: '데이터 계약, 원가·작업비 기준, 적격성 규칙', st: 'prep' },
       { p: 'D31~D45', s: '모의운영', a: '추천 발주를 실행하지 않는 모의운영, 과거 데이터 재생', b: 'SCM·IT / 현장 담당자', c: '추천량·실제량 비교, 중복·보류·지연 경계조건 시험', st: 'prep' },
       { p: 'D46~D60', s: 'B 제한 실행', a: 'B 제한 실행, 승인·오류복구·현장 교육', b: '구매·매장 / 물류·품질·SCM', c: '일일 승인 로그, 예외처리, 안전한 수동 전환 확인', st: 'pilot' },
       { p: 'D61~D75', s: '위험 품목 C 비교', a: '위험 품목 C 비교, 추가 작업·배송비 계측', b: 'SCM·물류 / 재무·비교점포', c: '정책별 서비스·폐기·실제 구매·비용 집계', st: 'pilot' },
-      { p: 'D76~D90', s: '확대 심의', a: '비교군·계절 요인 검토, 정책 수정, 확대 심의', b: 'SCM PM·재무 / 전 부서', c: '효과 보고서, 미해결 리스크, 확대·보류·중단 결정', st: 'pilot' },
-      { p: '1차 확대', s: '누적 8개 실행 후보', a: '검증 후 기존 실행 2곳 + 추가 6곳 (비교점포 전환 2곳 포함 가능)', b: '신규 유형·노선의 비용과 데이터 품질 재검증', c: '확대 심의에서 승인된 범위만 전환', st: 'x8', ex: true },
-      { p: '2차 확대', s: '누적 20개', a: '남은 12개 점포를 준비도별 순차 전환', b: '8개 범위의 서비스·품질·순편익 확인 후 승인', c: 'D90에 20개 일괄 전환을 약속하지 않음', st: 'x20', ex: true }
+      { p: 'D76~D90', s: '확대 심의', a: '실행 점포의 전후 변화에서 비교 점포의 전후 변화를 빼고 계절과 행사 영향을 점검합니다.', b: 'SCM PM·재무 / 전 부서', c: '다섯 가지 기준을 심의합니다. 관측이 부족하면 시범운영을 연장합니다.', st: 'pilot' },
+      { p: '1차 승인 시', s: '8곳 실행 후보', a: '검증 후 기존 실행 2곳 + 추가 6곳 (비교점포 전환 2곳 포함 가능)', b: '신규 유형·노선의 비용과 데이터 품질 재검증', c: '확대 심의에서 승인된 범위만 전환', st: 'x8', ex: true },
+      { p: '2차 승인 시', s: '20곳 순차 전환', a: '남은 12개 점포를 준비도별 순차 전환', b: '8개 범위의 서비스·품질·순편익 확인 후 승인', c: '준비를 마친 점포부터 전환하며 노선별 추가 비용을 확인합니다.', st: 'x20', ex: true }
     ];
     var STT = { prep: ['4곳', '참여 (실행 2 + 비교 2 예정)'], pilot: ['4곳', '실행 2곳 · 비교 2곳'], x8: ['8곳', '누적 실행 후보'], x20: ['20곳', '누적 전환'] };
     var tl = $('#rmTl'), det = $('#rmDet'), grid = $('#rmGrid'), T = new U.Timers(), idx = 0, btns = [], stores = [], i;
@@ -2642,6 +3323,11 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     for (i = 0; i < 20; i++) { var s = h('i', '', '🏬'); grid.appendChild(s); stores.push(s); }
     function set(k, anim) {
       idx = k; var r = RM[k];
+      $('#rmPrev').disabled = k === 0;
+      $('#rmNext').disabled = k === 5 || k === RM.length - 1;
+      $('#rmNext').textContent = k === 5 ? '90일 심의' : (k === RM.length - 1 ? '확대 예시 끝' : '다음 ▶');
+      $('#rmReview').classList.toggle('pri', k === 5);
+      $('#rmPlay').textContent = k >= 5 ? '▶ 90일 다시 보기' : '▶ 90일 자동 재생';
       btns.forEach(function (b, j) { b.classList.toggle('on', j === k); b.classList.toggle('done', j < k); });
       det.innerHTML = '<h4><small>' + r.p + '</small>' + r.s + '</h4><dl>' +
         '<dt>' + (r.ex ? '전환 대상' : '추진 과제') + '</dt><dd>' + r.a + '</dd>' +
@@ -2662,7 +3348,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     $('#rmNext').addEventListener('click', function () { T.clear(); set(Math.min(RM.length - 1, idx + 1), true); });
     $('#rmPlay').addEventListener('click', function () {
       T.clear(); set(0, true);
-      for (var k = 1; k < RM.length; k++) (function (j) { T.after(1500 * j, function () { set(j, true); }); })(k);
+      for (var k = 1; k <= 5; k++) (function (j) { T.after(2400 * j, function () { set(j, true); }); })(k);
     });
     set(0, false);
     Deck.on('s-roadmap', { leave: function () { T.clear(); } });
@@ -2672,40 +3358,68 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   /* ---------- 확대 판단 게이트 ---------- */
   (function () {
     var G = [
-      ['🗂️', '데이터', '필수 기한·로트 완전성 99% 이상(예시), 정확성 표본 대사 병행', '누락 품목 자동화 제외, 원천 수정'],
-      ['🤝', '서비스', '비교군 조정 후 충족률 악화 없음 (예시 허용폭 −0.5%p 이내)', '원인·표본오차 확인 후 정책 보류·수정'],
-      ['🧪', '품질', '만료·품질보류 재고의 잘못된 출고 0건', '해당 흐름 중단, 품질 조사·재검증'],
-      ['💰', '경제성', '실제 구매절감·추가비용을 포함한 순편익 양수', 'C 적용 축소, 주기 조정, 투자 재검토'],
-      ['🔁', '운영', '추천 근거·승인·수정 사유·복구 절차 재현 가능', '교육·권한·시스템 보완 후 재심의']
+      ['🗂️', '데이터', '로트·기한 정보 완전성 99% 이상, 표본 정확성 확인', '누락 품목은 자동 발주를 멈추고 원본을 수정합니다.'],
+      ['🤝', '서비스', '비교군을 반영한 수량충족률 변화가 −0.5%p 이상', '수요 누락과 결품 원인을 확인합니다.'],
+      ['🧪', '품질', '기한이 지났거나 품질보류 중인 상품의 출고 0건', '해당 출고를 중단하고 원인을 조사한 뒤 재검증합니다.'],
+      ['💰', '경제성', '실제 매입절감과 추가 비용을 반영한 순편익이 양수이며 불리한 조건에서도 검토 완료', '발주 주기와 투자 범위를 다시 검토합니다.'],
+      ['🔁', '운영', '추천 근거와 승인·수정 이력을 추적하고 장애 시 수동 복구 가능', '승인 권한과 복구 절차를 보완합니다.']
     ];
-    var KPI = ['수량충족률', '폐기수량·원가', '폐기원가율', '평균 매장재고', '추가 실행비용', '기한정보 완전성', '품질·잔여기간 준수', '실현 순편익', '예측편향'];
-    var list = $('#gtList'), res = $('#gtRes'), val = [null, null, null, null, null], rows = [];
+    var list = $('#gtList'), res = $('#gtRes'), rows = [], val = Array(5).fill(null), example = '';
+    var sample = {
+      quality: [true, true, false, true, true],
+      short: [true, null, true, true, true],
+      cost: [true, true, true, false, true],
+      pass: [true, true, true, true, true]
+    };
     G.forEach(function (g, i) {
       var r = h('div', 'gt', '<span class="ic">' + g[0] + '</span><h5>' + g[1] + '</h5><p>' + g[2] + '</p><div class="seg"><button data-v="p">통과</button><button data-v="f">미충족</button></div>');
-      segBind($('.seg', r), function (v) { val[i] = v === 'p'; render(); });
+      segBind($('.seg', r), function (v) { val[i] = v === 'p'; example = ''; render(); });
       list.appendChild(r); rows.push(r);
     });
     function render() {
       rows.forEach(function (r, i) {
         r.className = 'gt' + (val[i] === true ? ' pass' : (val[i] === false ? ' fail' : ''));
-        $$('.seg button', r).forEach(function (b) { b.classList.toggle('on', val[i] !== null && (b.getAttribute('data-v') === 'p') === val[i]); });
+        $$('.seg button', r).forEach(function (b) {
+          var on = val[i] !== null && (b.getAttribute('data-v') === 'p') === val[i];
+          b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on));
+          b.setAttribute('aria-label', G[i][1] + ' ' + b.textContent);
+        });
       });
-      var fails = [], open = 0;
+      $$('#s-gate [data-gt-example]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.gtExample === example)); });
+      var fails = [], open = 0, title, lines, detail = '', quality = val[2] === false;
       val.forEach(function (v, i) { if (v === false) fails.push(i); if (v === null) open++; });
-      var kpi = '<div class="gt-kpi">' + KPI.map(function (k) { return '<span>' + k + '</span>'; }).join('') + '</div>', html;
       if (fails.length) {
-        html = '<small>확대 심의 판정</small><h4>' + (fails.indexOf(2) >= 0 ? '⛔ 해당 흐름 중단' : '⏸ 확대 보류') + '</h4><ul>' +
-          fails.map(function (i) { return '<li><b>' + G[i][1] + '</b> — ' + G[i][3] + '</li>'; }).join('') + '</ul>';
+        title = quality ? '해당 출고 중단' : '확대 보류';
+        if (quality) fails = [2].concat(fails.filter(function (i) { return i !== 2; }));
+        lines = fails.map(function (i) { return '<b>' + G[i][1] + '</b>　' + G[i][3]; });
+        if (example === 'quality') detail = '<strong>품질 위반 1건</strong>다른 네 조건을 모두 충족해도 해당 출고를 재개하려면 품질 담당자의 확인이 필요합니다.';
+        if (example === 'cost') detail = '<strong>추가 비용이 절감액을 초과</strong>배송 횟수와 입고 작업시간을 점검하고 매일 발주할 품목을 줄여 다시 비교합니다.';
+      } else if (example === 'short') {
+        title = '확대 보류 및 관측 연장';
+        lines = ['행사와 계절 영향을 구분할 만큼 관측 자료가 충분하지 않습니다.', '비슷한 점포 쌍에서 같은 기간을 더 관측한 뒤 서비스 조건을 다시 심의합니다.'];
+        detail = '<strong>서비스 판정 대기</strong>자료가 부족한 상태에서는 개선 폭을 확정하지 않습니다.';
       } else if (open) {
-        html = '<small>확대 심의 판정</small><h4>🚦 판정 대기</h4><ul><li>다섯 조건의 통과 여부를 모두 입력하면 확대·보류·중단 판정이 나타납니다.</li><li>남은 조건 <b>' + open + '개</b></li></ul>';
+        title = '판정 대기';
+        lines = ['가상 사례를 선택하거나 각 항목의 심의 결과를 직접 입력하세요.', '남은 조건 <b>' + open + '개</b>'];
+        detail = '<strong>비교군을 반영하는 방법</strong>실행 점포의 충족률이 1.0%p 오르고 비교 점포도 0.6%p 올랐다면, 두 변화의 차이는 <b>+0.4%p</b>입니다.';
       } else {
-        html = '<small>확대 심의 판정</small><h4>✅ 확대 승인</h4><ul><li>서비스·품질·순편익이 함께 충족된 범위부터 다음 단계로 확대합니다.</li><li>다음 범위 : <b>누적 8개 매장 실행 후보</b></li></ul>';
+        title = '1차 확대 승인';
+        lines = ['기존 실행 2곳에 6곳을 추가해 총 <b>8곳</b>을 실행 후보로 검토합니다.', '추가 노선의 물류비와 데이터 품질을 확인한 점포부터 전환합니다.'];
+        detail = '<strong>20곳까지 확대하려면</strong>8곳의 서비스와 품질, 실제 순편익을 다시 확인한 뒤 별도로 심의합니다.';
       }
-      res.className = 'gt-res' + (!fails.length && !open ? ' go' : '');
-      res.innerHTML = html + kpi;
+      res.className = 'gt-res' + (quality ? ' halt' : (!fails.length && !open ? ' go' : ''));
+      var indicators = ['수량충족률', '폐기수량·원가', '폐기원가율', '평균 매장재고', '추가 실행비용', '기한정보 완전성', '품질·잔여기간 준수', '실현 순편익', '예측편향'];
+      var kpis = '<div class="gt-kpi"><b class="title">시범운영에서 측정할 지표</b>' + indicators.map(function (k) { return '<span>' + k + '</span>'; }).join('') + '</div>';
+      res.innerHTML = '<small>가상 심의 결과</small><h4>' + title + '</h4><ul>' +
+        lines.map(function (line) { return '<li>' + line + '</li>'; }).join('') + '</ul>' +
+        (detail ? '<div class="gt-example">' + detail + '</div>' : '') + (open === 5 ? kpis : '');
     }
+    $$('#s-gate [data-gt-example]').forEach(function (b) {
+      b.addEventListener('click', function () { example = b.dataset.gtExample; val = sample[example].slice(); render(); });
+    });
+    $('#gtClear').addEventListener('click', function () { example = ''; val = Array(5).fill(null); render(); });
     render();
-    Lab.gate = function (a) { val = a.slice(); render(); };
+    Lab.gate = function (a) { example = ''; val = a.slice(); render(); };
   })();
 
   /* ---------- 예상 질문 ---------- */
@@ -2722,12 +3436,13 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       ['지연이 있으면 안전재고를 늘리면 됩니까?', '가능한 대응이지만 기한이 짧으면 폐기가 늘 수 있습니다. 본 실험은 안전재고 변경을 검증하지 않았습니다. ETA·납품신뢰도·대체조달과 함께 추가 비교합니다.'],
       ['20개 매장 투자효과는 어떻게 산정했습니까?', '1 SKU 결과를 확대하지 않았습니다. 월매입 20억원·기존 폐기율 5%·감소율 20%·실현율 100%·월 운영비 1,200만원의 독립 가정입니다. 실현율 80%이면 순편익 400만원·회수 10개월입니다.'],
       ['왜 실제 폐기 감소와 매입절감이 다릅니까?', '남은 상품이 재고나 할인판매로 이동하면 회계상 폐기는 줄어도 구매액은 즉시 줄지 않을 수 있습니다. 매입 감소를 별도로 대사하고 편익 중복을 제거해야 합니다.'],
-      ['계산을 어떻게 신뢰할 수 있습니까?', '별도 코드로 9개 조합을 재현하여 결과 63건을 대조하고 일별 252건·기간말 9건의 수량 보존과 경계시험을 통과하였습니다. 코드·일별 데이터·검증 결과를 제공합니다.'],
+      ['계산을 어떻게 신뢰할 수 있습니까?', '별도 코드로 9개 조합을 재현하여 결과 63건을 대조하고 일별 252건·기간말 9건의 수량 보존과 경계시험을 통과하였습니다. 같은 조건의 계산을 검증한 것으로, 현장 성과는 별도 확인이 필요합니다.'],
       ['LG CNS와 같은 구현 파트너가 맡을 일은 무엇입니까?', '기존 ERP·WMS·OMS 연결, 데이터 계약·검증, 배정·추천 근거와 승인·예외 로그, 성과 대시보드 구현을 지원할 수 있습니다. 특정 업체의 보유 제품이나 제공능력을 확인한 것은 아닙니다.'],
       ['90일 안에 효과를 확정할 수 있습니까?', '단계별 운영을 시작하고 검증하는 계획입니다. 계절·행사·지연 표본이 부족하면 확대 결론을 보류하고 추가 관측해야 합니다.'],
       ['기존 솔루션과 무엇이 다릅니까?', '기한 고려 보충은 이미 연구·상용 제품에 있습니다. 본 제안은 신규 기술 발명이 아니라 기능 적합성, 품목 선택, 승인·예외, 비용 검증과 4→8→20 확대 조건을 연결한 실행안입니다.'],
       ['D와 C의 서비스·폐기가 같으면 기한정보는 필요 없습니까?', '기준 조건에서는 일별 발주가 임박재고 제거 후 빠르게 재주문하여 서비스·폐기가 같았습니다. 그러나 초기 임박재고 100·120개에서는 D에 미충족 20·40개가 발생하고 C에는 없었습니다. 기한정보의 가치는 재고 구성·주기에 의존합니다.'],
-      ['4개 점포로 20개 매장 효과를 보장할 수 있습니까?', '아닙니다. 운영환경별 2쌍을 실행 2곳·비교 2곳으로 시작하는 관리 범위입니다. 통계적 대표성은 보장되지 않으며 변동성과 실행기간을 확인한 후 8개, 20개 확대를 별도 심의합니다.']
+      ['4개 점포로 20개 매장 효과를 보장할 수 있습니까?', '아닙니다. 운영환경별 2쌍을 실행 2곳·비교 2곳으로 시작하는 관리 범위입니다. 통계적 대표성은 보장되지 않으며 변동성과 실행기간을 확인한 후 8개, 20개 확대를 별도 심의합니다.'],
+      ['단계별 시각을 남기면 지연이 줄어듭니까?', '시각 기록만으로 지연이 줄어든다고 주장하지 않습니다. 지연이 시작된 단계와 책임 주체를 가려 공급사 개선 요청과 22쪽 정책 선택의 근거로 씁니다. 효과는 90일 시범운영에서 약속 납품 준수율로 측정합니다.']
     ];
     var list = $('#qaList'), ans = $('#qaA'), btns = [];
     QA.forEach(function (q, i) {
@@ -2737,10 +3452,28 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     });
     function pick(i, anim) {
       btns.forEach(function (b, k) { b.classList.toggle('on', k === i); });
+      var evidence=[14,12,8,18,14,18,16,11,15,19,19,16,13,23,13,17,23,26];
+      var take=['매일 40개로 예측을 고정했습니다.','출고 우선순위와 미래 수요 배정을 구분합니다.','D2 미충족 20개를 예방했습니다.','정상수요에서 추가 처리비는 6,500원입니다.','예측은 같고 발주 계산과 주기만 달라집니다.','기본 원가에서 손익분기는 약 10,769원입니다.','B는 매장 50개, C는 매장 10개와 미입고 40개입니다.','사례별 대상과 측정 기준이 다릅니다.','지연 시 B와 C 모두 60개를 충족하지 못했습니다.','기준 5개월, 매입절감 실현율 80%일 때 10개월입니다.','실제 매입액과 추가 비용을 대조해야 합니다.','기존 9개 조합에서 결과 63건을 대조했습니다.','기한 정보가 누락된 주문은 자동확정을 중단합니다.','시범운영 46일째부터 실제 발주를 시험합니다.','기존 기능을 확인한 후 부족한 부분만 보완합니다.','당일 만료 100개에서 미충족은 C 0개, D 20개입니다.','두 쌍에서 실행 2곳과 비교 2곳을 선정합니다.','지연이 시작된 단계와 책임 주체를 가리는 근거입니다.'];
       var parts = QA[i][1].replace(/다\. /g, '다.|').split('|');
       ans.innerHTML = '<small>Q' + (i + 1) + ' / ' + QA.length + '</small><h4>' + QA[i][0] + '</h4><ol>' +
         parts.map(function (p, k) { return '<li><b>' + (k + 1) + '</b><span>' + p + '</span></li>'; }).join('') +
-        '</ol><div class="ft">답변 구성 : 결론 → 근거 → 적용 한계</div>';
+        '</ol><div class="ft"><button class="btn sm" id="qaDetails" aria-expanded="false">답변 전체 보기</button><button class="btn sm" id="qaEvidence">근거 보기 · '+evidence[i]+'장</button></div>';
+      var full=$('ol',ans).innerHTML;
+      var compact='<li><b>1</b><span>'+parts[0]+'</span></li><li><b>2</b><span>'+take[i]+'</span></li>';
+      $('ol',ans).innerHTML=compact;
+      $('#qaDetails').onclick=function(){
+        const open=this.getAttribute('aria-expanded')==='true';
+        this.setAttribute('aria-expanded',String(!open));this.textContent=open?'답변 전체 보기':'핵심만 보기';
+        $('ol',ans).innerHTML=open?compact:full;
+      };
+      $('#qaEvidence').onclick=()=>{
+        Deck.go(evidence[i]-1);
+        if(i===2)Lab.stock(4);
+        if(i===8)Lab.sim('delay',21,3);
+        if(i===15)Lab.explore('near',3);
+        if(i===13||i===16)Lab.roadmap(5);
+        const back=$('#qaReturn');back.hidden=false;back.textContent='Q'+(i+1)+'로 돌아가기';
+      };
       if (anim && !CAP) { ans.classList.remove('sw'); void ans.offsetWidth; ans.classList.add('sw'); }
     }
     pick(0, false);
@@ -2752,7 +3485,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 (()=>{
   const root=document.getElementById('s-markdown'),$=s=>root.querySelector(s),id=s=>$('#md-'+s);
   const video=$('.md-film'),hero=id('hero'),customer=id('customer'),screen=id('screen'),fallback=id('backup'),shade=id('cover'),end=id('final'),alert=id('alert'),modal=$('.md-modal'),cap=window.DeckUtil.CAP;
-  const atlas=new Image();atlas.src='assets/markdown-3d/atlas.webp';
+  const atlas=new Image();atlas.src='assets/markdown-3d/atlas.webp';const mdxApples=new Image();mdxApples.src='assets/markdown-3d/apples.webp';const mdxSalad=new Image();mdxSalad.src='assets/markdown-3d/salad-pack.webp';
   function loadMarket(){
     if(window.createMarket)return Promise.resolve();
     return new Promise((resolve,reject)=>{
@@ -2779,7 +3512,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     [27.5,'POS 결제','POS 결제','할인 가격을 적용하고 판매 수량을 기록합니다.',29.29],
     [31,'','결제 완료','POS에서 판매한 수량만큼 재고를 차감합니다.'],
     [32.5,'완판','판매 완료','판매 가능한 재고가 모두 소진됐습니다.',33.6],
-    [35,'재진열','재진열','판매 실적을 다음 발주에 반영하고 새로 입고한 상품을 진열합니다.',38.35],
+    [35,'재진열','재진열','정상가 판매와 할인 판매를 구분해 기록하고, 새로 입고한 상품을 진열합니다.',38.35],
     [39,'제안','','',43]
   ];
   const chapters=tracks.filter(t=>t[1]),buttons=chapters.map(([at,name,b,c,seek])=>{
@@ -2883,18 +3616,44 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     if(engine&&!poster)engine.resize();if(onPage)draw();
   }
   $('.md-expand').onclick=()=>expand(!root.classList.contains('big'));
-  id('case').onclick=()=>{wasPlaying=running;toggle(false);modal.hidden=false;id('close').focus()};
+  id('case').onclick=null;
+  const math=id('math'),ref=$('.md-ref[aria-labelledby="md-refhead"]'),closeMath=$('.mathClose');
+  const money=n=>(n<0?'−':'')+Math.abs(n).toLocaleString('ko-KR')+'원';
+  function calcSale(){
+    const rate=Number(id('rate').value),sold=Number(id('sold').value),price=3000-rate*30,needed=Math.ceil(30000/price);
+    id('rateOut').textContent=rate+'% 할인 · 개당 '+money(price);
+    id('soldOut').textContent=sold+'개';
+    id('rows').innerHTML=[['정상가 유지',0],['할인 후 완판',20],['할인 후 일부 남음',sold]].map(([title,q])=>{
+      const revenue=30000+q*price,profit=revenue-60000;
+      return '<tr>'+[title,'10개',q+'개',(20-q)+'개',money(revenue),money(q*(3000-price)),money(revenue-(10+q)*2000),'<b style="color:'+(profit<0?'#b23930':'#006958')+'">'+money(profit)+'</b>'].map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+    }).join('');
+    const text=needed<=20?'할인 상품을 <b>'+needed+'개 이상</b> 팔면 전체 매입원가를 회수합니다.':'남은 20개를 모두 팔아도 전체 매입원가를 회수하기 어렵습니다.';
+    id('delta').innerHTML=(sold?'현재 '+sold+'개를 할인 판매하면 정상가 유지 대비 손익이 <b>'+money(price*sold)+'</b> 개선됩니다. ':'할인 상품이 팔리지 않으면 정상가 유지와 손익이 같습니다. ')+text;
+  }
+  id('rate').oninput=calcSale;id('sold').oninput=calcSale;calcSale();
+  let opener=id('case');
+  function openCase(calc){
+   opener=calc?id('calc'):id('case');wasPlaying=running;toggle(false);
+   modal.hidden=false;math.hidden=!calc;ref.hidden=calc;
+   (calc?closeMath:id('close')).focus();
+  }
+  id('case').onclick=()=>openCase(false);id('calc').onclick=()=>openCase(true);
   function closeCase(){
     if(modal.hidden)return;modal.hidden=true;
-    if(onPage){id('case').focus();if(wasPlaying)toggle(true)}
+    if(onPage){opener.focus();if(wasPlaying)toggle(true)}
   }
-  modal.onclick=e=>{if(e.target===modal)closeCase()};id('close').onclick=closeCase;
+  modal.onclick=e=>{if(e.target===modal)closeCase()};id('close').onclick=closeCase;closeMath.onclick=closeCase;
+
   document.addEventListener('visibilitychange',()=>{prior=null;if(poster){if(document.hidden)fallback.pause();else syncVideo()}});
   document.addEventListener('keydown',e=>{
     if(!onPage)return;
     if(!modal.hidden){
       if(e.key==='Escape')closeCase();
-      if(e.key==='Tab'||e.key==='Escape')e.preventDefault();
+      if(e.key==='Escape')e.preventDefault();
+      if(e.key==='Tab'){
+       const controls=[...(math.hidden?ref:math).querySelectorAll('button,input')],i=controls.indexOf(document.activeElement);
+       controls[(i+(e.shiftKey?-1:1)+controls.length)%controls.length].focus();e.preventDefault()
+      }
       e.stopPropagation();return
     }
     if(e.key==='Escape'&&root.classList.contains('big')){expand(false);e.stopPropagation();return}
@@ -2914,6 +3673,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   async function init(){
     try{
      await Promise.all([atlas.decode(),document.fonts.ready,hero.firstChild.decode(),customer.firstChild.decode()]);
+     try{await Promise.all([mdxApples.decode(),mdxSalad.decode()]);window.MDX={apples:mdxApples,salad:mdxSalad}}catch(e){console.warn('3D 사진 질감 로드 실패',e)}
      const gl=window.location.search.includes('video=1')?null:screen.getContext('webgl2',{alpha:true,antialias:true,powerPreference:'high-performance'});
      const dbg=gl&&gl.getExtension('WEBGL_debug_renderer_info');
      if(!gl||dbg&&/llvmpipe|swiftshader|basic render/i.test(gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL)))useFallback();
@@ -2935,6 +3695,82 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   });
   window.addEventListener('resize',()=>{if(onPage&&engine&&!poster){engine.resize();draw()}});
   
+})();
+
+/* 판매 경로에 따른 적격성 비교 */
+(()=>{
+ const root=document.getElementById('s-diff'),get=q=>root.querySelector(q);
+ let hrs=0,hold=false;
+ const choices=[...root.querySelectorAll('[data-hour]')];
+ function render(){
+   const left=36-hrs, ok=!hold && (!hrs || left>=24);
+   choices.forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.hour)===hrs));
+   get('#chHold').setAttribute('aria-pressed',hold);
+   get('#chHold').textContent=hold?'품질보류 해제':'품질보류 적용';
+   get('#chHours').textContent=hrs;get('#chLeft').textContent=left;
+   get('#chWhen').textContent=hrs?'도착 시 남은 시간':'판매 시 남은 시간';
+   get('.ch-line span').style.width=(left/36*100)+'%';
+   get('.ch-right').classList.toggle('fail',!ok);
+   const message=hold?['품질보류로 배정 중단','품질 담당자가 보류를 해제할 때까지 모든 판매 경로에서 제외합니다.']:
+     hrs===0?['매장에서 지금 판매할 수 있습니다','품질 검사를 통과했고 판매기한까지 36시간이 남았습니다.']:
+     ok?['온라인 주문에 배정할 수 있습니다','도착 시 24시간이 남아 고객에게 약속한 최소 시간을 충족합니다.']:
+     ['다음 날 배송할 수 없습니다','약속한 시간보다 12시간 부족합니다. 기한이 더 긴 로트를 배정합니다.'];
+   get('#chDecision b').textContent=message[0];get('#chDecision p').textContent=message[1];
+ }
+ choices.forEach(b=>b.onclick=()=>{hrs=Number(b.dataset.hour);render()});
+ get('#chHold').onclick=()=>{hold=!hold;render()};
+ const base=[get('h2').innerHTML,get('.lead').textContent,get('#chFoot').textContent];
+ function compare(on){
+  get('#chCompare').hidden=!on;get('#chDemo').hidden=on;
+  get('#compareGoods').textContent=on?'배송 조건 시연':'상품별 운영 비교';
+  get('h2').innerHTML=on?'신선식품은 <em>판매 가능한 시간</em>까지 관리합니다':base[0];
+  get('.lead').textContent=on?'상품 유형을 바꿔 재고 관리와 배송 기준이 어떻게 달라지는지 비교합니다.':base[1];
+  get('#chFoot').textContent=on?'※ 장기보관 상품에도 기한과 품질 제약이 있습니다. 여기서는 신선식품의 시간 제약에 초점을 맞췄습니다.':base[2];
+ }
+ get('#compareGoods').onclick=()=>compare(get('#chCompare').hidden);
+ render();
+})();
+/* 참여형 도입 */
+(()=>{
+ const buttons=document.querySelectorAll('#s-hook .tri button');
+ buttons.forEach(b=>b.onclick=()=>{document.querySelector('#s-hook .tri').classList.add('revealed')});
+ Deck.on('s-hook',{enter:()=>document.querySelector('#s-hook .tri').classList.remove('revealed')});
+})();
+/* 목차와 각 장의 바로가기 */
+(()=>{
+ function keyboard(el){
+   el.tabIndex=0;el.setAttribute('role','button');
+   el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();el.click()}});
+ }
+ const jump=[['s-market','s-diff','s-game','s-stock','s-asis'],['s-cases','s-tobe','s-sim','s-explore','s-bep','s-quiz'],['s-tree','s-roadmap','s-gate','s-concl','s-qa']];
+ document.querySelectorAll('.divider .dv-chips').forEach((r,k)=>r.querySelectorAll('span').forEach((el,i)=>{if(jump[k][i])el.dataset.goto=jump[k][i]}));
+ document.querySelectorAll('.dv-chips span[data-goto],.ag-list li,#toc li,.cs-card').forEach(keyboard);
+})();
+
+/* 보완 제안 ① 납품약속 관리 */
+(()=>{
+ const root=document.getElementById('s-promise'),U=window.DeckUtil;
+ const seg=root.querySelector('#pmSeg'),card=root.querySelector('#pmCard'),steps=[...root.querySelectorAll('#pmFlow li')];
+ const at={sup:1,dc:2,tr:3};
+ const base=['D6 발주','D6 출고 예정','D7 새벽 입고 예정','D7 아침 도착 예정'];
+ const info={
+  sup:['공급사','약속 납품 준수율','개선 요청 · 대체 공급사 점검','22쪽 질문 2의 답이 ‘아니오’라면 매일 발주(C) 확대를 보류합니다.'],
+  dc:['물류센터','입고부터 출고까지 처리 시간','검수 인력 · 마감 시각 조정','바코드를 스캔한 시각을 검수 완료 시각으로 기록합니다(위킵 방식 응용).'],
+  tr:['운송사','정시 도착률','배차 · 노선 조정','차량 비용은 따로 계측합니다. 18쪽의 회당 500원은 차량 운송비가 아닙니다.']
+ };
+ function render(v){
+  const k=at[v];
+  steps.forEach((li,i)=>{
+   li.className=!v?'':i<k?'ok':i===k?'late':'chain';
+   li.querySelector('small').textContent=!v?base[i]:i===3?'D7 → D8 도착':i<k?'정시':i===k?'하루 지연':'연쇄 지연';
+  });
+  seg.querySelectorAll('button').forEach(b=>{const on=b.dataset.v===v;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on))});
+  card.innerHTML=!v?'<p class="pm-wait">지연이 시작된 단계를 고르면 책임 주체와 관리 지표가 나타납니다.</p>':
+   '<div><small>책임 주체</small><b>'+info[v][0]+'</b></div><div><small>관리 지표</small><b>'+info[v][1]+'</b></div><div><small>조치</small><b>'+info[v][2]+'</b></div><p>'+info[v][3]+'</p>';
+ }
+ U.segBind(seg,v=>render(v));
+ Deck.on('s-promise',{enter:()=>{if(!U.CAP)render(null)}});
+ render(null);
 })();
 
   Deck.start();
